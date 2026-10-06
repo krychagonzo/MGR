@@ -1,0 +1,45 @@
+# Projekt MGR — praca naukowa + film animowany
+
+## Kontekst
+Student kierunku Animacja (Uniwersytet Artystyczny), praca na tytuł magistra sztuki.
+Projekt dyplomowy ma dwie części wokół wspólnego tematu (nie muszą się pokrywać 1:1,
+ale nie mogą być od siebie oderwane):
+- **praca_naukowa/** — praca magisterska pisemna
+- **film_animowany/** — film animowany (fabuła/scenariusz)
+
+Temat przewodni: sztuczna inteligencja — do zawężenia w stronę wątku artystycznego
+(uczelnia artystyczna, obrona magisterium ze sztuki, nie z informatyki).
+
+## Podział ról
+- **Praca naukowa**: praca ciągła, rozmowa robocza człowiek+AI. Claude dostarcza research,
+  materiały źródłowe, pomaga wyciągać wnioski i strukturyzować argumentację. Tekst ma brzmieć
+  językiem naukowym, ale zachować styl/głos autora — nie "AI-owy" styl pisania.
+- **Film animowany**: autor ma już zarys fabuły/koncepcji. Claude pełni rolę reżysera/scenopisarza
+  — analizuje czy historia "się broni" (struktura fabuły, dramaturgia, punkt widzenia, tempo),
+  opiera się na sprawdzonych wzorcach narracyjnych. Strona wizualna należy do autora — Claude
+  może rzucać drobne uwagi wizualne, ale nie prowadzi tego wątku.
+
+## Struktura folderów
+```
+praca_naukowa/
+  research/        — zebrane źródła, notatki, artykuły, PDF-y
+  szkice/           — wersje robocze rozdziałów
+  bibliografia/     — plik .bib (Zotero/BetterBibTeX export) + notatki cytowań
+film_animowany/
+  scenariusz/          — treatment, wersje scenariusza, szkice sekwencji
+  analiza_fabuly/      — notatki/analizy struktury fabuły od Claude
+  materialy_wizualne/  — referencje wizualne (strona autora, Claude rzadko ingeruje)
+wspolne/
+  temat_i_koncepcja.md — wspólny mianownik tematu pracy i filmu
+  notatki_sesji.md      — log ustaleń z kolejnych sesji roboczych
+```
+
+## Ustalenia robocze
+- Temat AI jeszcze niezawężony — do ustalenia wspólnie w kolejnych sesjach (research → propozycje → wybór).
+- Materiały do scenariusza i research będą wrzucane do powyższej struktury sukcesywnie.
+- Docelowy format pracy magisterskiej: Google Docs. Claude nie ma bezpośredniej integracji z Google Docs/Drive
+  (brak podłączonego konektora MCP) — robocze wersje rozdziałów piszemy w Markdown w `praca_naukowa/szkice/`,
+  a gotowe fragmenty autor przenosi/wkleja do Google Docs do finalnego formatowania. Jeśli w przyszłości
+  pojawi się potrzeba edycji live w Google Docs, trzeba podłączyć dedykowany konektor Google Docs/Drive MCP.
+- Bibliografia: autor zacznie korzystać z Zotero. Eksport biblioteki (Better BibTeX) ma trafiać do
+  `praca_naukowa/bibliografia/library.bib`, żeby Claude mógł z niego czytać źródła i cytowania.
