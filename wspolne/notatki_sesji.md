@@ -17,3 +17,5 @@
 - Rekomendacja: temat 1 („Iluzja życia bez animatora”) jako główny, z tematem 2 (rotoskop → mocap → AI)
   lub 6 (AI jako bohater animacji) jako wariantem.
 - Do zrobienia: rozmowa z promotorem 2026-10-07, potem zarys fabuły filmu, żeby dopasować temat.
+- Autor skłania się ku tematowi 4 (estetyka błędu w animacji). Rozwinięcie: praca_naukowa/research/temat_estetyka_bledu.md
+  (tytuły robocze, pitch, teza, typologia błędu ręka/medium/maszyna, plan rozdziałów, źródła, powiązanie z filmem).
