@@ -11,3 +11,9 @@
 - Bibliografia: autor zacznie korzystać z Zotero, export .bib trafi do praca_naukowa/bibliografia/.
 - Temat AI: autor jeszcze nie zdecydował kierunku zawężenia — do ustalenia wspólnie, z researchem jako
   punktem wyjścia.
+
+## 2026-10-06 — propozycje tematów
+- Przygotowano 7 propozycji zawężenia tematu: praca_naukowa/research/propozycje_tematow.md.
+- Rekomendacja: temat 1 („Iluzja życia bez animatora”) jako główny, z tematem 2 (rotoskop → mocap → AI)
+  lub 6 (AI jako bohater animacji) jako wariantem.
+- Do zrobienia: rozmowa z promotorem 2026-10-07, potem zarys fabuły filmu, żeby dopasować temat.
