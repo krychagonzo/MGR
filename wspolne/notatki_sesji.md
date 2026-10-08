@@ -27,3 +27,12 @@
 - Luka badawcza: błąd AI w czasie (migotanie/morfing między klatkami) czytany przez teorię animacji.
   Przed ogłoszeniem luki przeczytać Mihailova (JCMS 64(1)).
 - Część DOI/stron niezweryfikowana (proxy blokował bazy) — sprawdzić przed cytowaniem.
+
+## 2026-10-08 — film: koncept v0 + research warsztatu scenariuszowego
+- Autor przedstawił koncept filmu (czarna skrzynka/kostka niszcząca świat przez medium, kolaż technik, groteska):
+  film_animowany/scenariusz/koncept_v0.md; pierwsza analiza: film_animowany/analiza_fabuly/analiza_koncept_v0.md.
+- Research (8 wątków) o zabiegach fabularnych w najlepszych filmach XXI w.:
+  film_animowany/analiza_fabuly/research_zabiegi_fabularne.md (notatki w research_notes/).
+- Kluczowe: jedna czytelna reguła, kontrola wiedzy widza, jedno przełamanie, które kosztuje; każdy parametr medium
+  ma jedno znaczenie; antagonista przez reguły i ślady, nie psychologię; animatik jako właściwy scenariusz.
+- Następny krok: dyskusja konceptu w oparciu o raport (pytania kontrolne) + storyboard autora.
