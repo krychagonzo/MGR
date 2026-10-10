@@ -49,3 +49,7 @@
   7 kierunków z raportu odrzucone. Claude przyznał, że teza była za mocna (research skrzywiony w stronę kina
   fabularnego) — istnieją inne silniki: rytm/akumulacja, reguła+eskalacja, doświadczenie widza, „film jako organizm”.
   Następny krok: ustalić z autorem, co mu nie pasowało i jakie doświadczenie widza chce wywołać.
+- Autor odrzucił też „degradację jako ulepszenie” i 7 alternatywnych komentarzy (za codzienne). Poprosił o bazę inspiracji.
+- Baza inspiracji (6 wątków, ok. 150 pozycji, 12 rodzin impulsów, lista „zacznij tutaj”):
+  film_animowany/materialy_wizualne/baza_inspiracji_medium_jako_forma.md (notatki w research_notes/Baza inspiracji medium jako forma/).
+- Następny krok: autor przegląda inspiracje i wraca z tym, co go poruszyło.
