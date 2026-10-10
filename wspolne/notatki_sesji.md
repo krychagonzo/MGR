@@ -45,3 +45,7 @@
   F Nekroewolucja/Lem, G Zatruta klatka). Najmocniejsze wg raportu: A+B; alternatywnie C jako struktura + F jako finał.
 - Precedens do odróżnienia się: Balance (1989). Lem (Summa, Niezwyciężony) jako mocne polskie odniesienie.
 - Następny krok: autor wybiera/miesza kierunki, potem logline + animatik.
+- Reakcja autora: nie przekonuje go teza „ingerencja w medium działa fabularnie tylko jako strata postaci”;
+  7 kierunków z raportu odrzucone. Claude przyznał, że teza była za mocna (research skrzywiony w stronę kina
+  fabularnego) — istnieją inne silniki: rytm/akumulacja, reguła+eskalacja, doświadczenie widza, „film jako organizm”.
+  Następny krok: ustalić z autorem, co mu nie pasowało i jakie doświadczenie widza chce wywołać.
