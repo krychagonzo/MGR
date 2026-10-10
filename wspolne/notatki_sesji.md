@@ -36,3 +36,12 @@
 - Kluczowe: jedna czytelna reguła, kontrola wiedzy widza, jedno przełamanie, które kosztuje; każdy parametr medium
   ma jedno znaczenie; antagonista przez reguły i ślady, nie psychologię; animatik jako właściwy scenariusz.
 - Następny krok: dyskusja konceptu w oparciu o raport (pytania kontrolne) + storyboard autora.
+
+## 2026-10-10 — research: jak ubrać koncept kostki w historię (10 wątków)
+- Autor obawia się, że film stanie się efekciarskim pokazem efektów.
+- Raport: film_animowany/analiza_fabuly/kierunki_historii_czarna_kostka.md (notatki w research_notes/Historia dla filmu o czarnej kostce/).
+- Główna teza: każda ingerencja w medium musi być stratą konkretnej postaci; „to nie jest film o końcu świata, tylko o ___”.
+- 7 kierunków (A Poprawki/Midas, B Ostatni sprzątacz, C Kopia kopii/model collapse, D Urząd, E Rejestrator,
+  F Nekroewolucja/Lem, G Zatruta klatka). Najmocniejsze wg raportu: A+B; alternatywnie C jako struktura + F jako finał.
+- Precedens do odróżnienia się: Balance (1989). Lem (Summa, Niezwyciężony) jako mocne polskie odniesienie.
+- Następny krok: autor wybiera/miesza kierunki, potem logline + animatik.
