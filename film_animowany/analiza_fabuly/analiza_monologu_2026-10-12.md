@@ -38,3 +38,13 @@ nie w niewiedzy. To dokładnie zasada czarnej skrzynki, którą warto przenieś�
 - Czy notujący i zwierzający się to ta sama osoba, czy wiele osób?
 - Czy słyszymy treść zwierzeń (słowa), czy tylko głos bez słów?
 - Czy wędrujący na końcu jest sam? Czy kostka wciąż „słucha”?
+
+## Czy kostka to dobra materializacja? (dopisek)
+- Za: jedyna forma, która naturalnie staje się kwadratem Malewicza (3D→2D to kręgosłup filmu); czarna skrzynka dosłownie;
+  nieantropomorficzna (bez oczu/twarzy/robota); czytelna w każdej skali; czerń fizycznie pochłania światło; idealna
+  geometria kontra ludzki błąd (link do pracy).
+- Przeciw: monolit z *2001*, *Balance* (1989), *Cube* (1997), sześcian Borg; skojarzenia religijne (Kaaba) — ostrożnie;
+  zimna, statyczna — trudno o intymność.
+- Wniosek: zostać przy kostce, ale ją „uczłowieczyć zachowaniem”, nie twarzą: proporcje 1:1:1 (nie 1:4:9 jak monolit),
+  mała i intymna na początku, reaguje na głos (powierzchnia drga jak membrana głośnika, ciepło, dźwięk), matowa czerń
+  wyglądająca jak dziura (Kapoor).
