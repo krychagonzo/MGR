@@ -71,3 +71,8 @@
 - Ref01: najbliżej Blender Geometry Nodes na skanie (fotogrametria / RealityScan); ref02: kompozyt 2D (pixel stretch, pixel sorting, UI, maski, domalówki).
   Drogi analogowe (skaner płaski, ksero „copy motion”) najmocniej łączą się z pracą pisemną. Autorów referencji nie ustalono.
 - Następny krok: 7-dniowy plan testów techniki (w raporcie).
+
+## 2026-10-12 — monolog autora o filmie
+- Transkrypcja: film_animowany/scenariusz/monolog_2026-10-12_transkrypcja.md; analiza: film_animowany/analiza_fabuly/analiza_monologu_2026-10-12.md.
+- Nowe: kostka karmiona ludzką intymnością (zwierzenia, głos, emocje), rola psychologa, uzależnienie; metafora uniwersalna.
+- Wątpliwość autora: „wyjście spod kontroli” = klisza → propozycja: przerośnięcie zamiast ucieczki.
