@@ -53,3 +53,13 @@
 - Baza inspiracji (6 wątków, ok. 150 pozycji, 12 rodzin impulsów, lista „zacznij tutaj”):
   film_animowany/materialy_wizualne/baza_inspiracji_medium_jako_forma.md (notatki w research_notes/Baza inspiracji medium jako forma/).
 - Następny krok: autor przegląda inspiracje i wraca z tym, co go poruszyło.
+
+## 2026-10-12 — koncept v1 + research (4 wątki)
+- Koncept v1: codzienność (blok, huśtawki, lotka, pociąg) → osoba w sterylnym pokoju zapisuje coś przy małej kostce →
+  [luka: dlaczego kostka rośnie] → symboliczne ujęcia pochłaniania (polska szkoła plakatu, badminton przez drut kolczasty)
+  → redukcja medium (kolor, klatkaż, dźwięk, 3D→2D, perspektywa) → czarny kwadrat Malewicza → osoba wędruje po kwadracie.
+  Plik: film_animowany/scenariusz/koncept_v1.md.
+- Raport: film_animowany/analiza_fabuly/research_koncept_v1_od_codziennosci_do_kwadratu.md.
+- Propozycje: luka zamykana aktem zapisu (nazywanie świata = zamiana w dane, potem znika); lotka jako ujęcie referencyjne
+  przez całą redukcję; spękania kwadratu z kolorami otwarcia (odkrycie Trietiakowskiej 2015). Korekta: Malewicz urodził się
+  w Kijowie w rodzinie polskiego pochodzenia (nie „uważał się za Polaka”).
