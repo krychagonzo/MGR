@@ -63,3 +63,11 @@
 - Propozycje: luka zamykana aktem zapisu (nazywanie świata = zamiana w dane, potem znika); lotka jako ujęcie referencyjne
   przez całą redukcję; spękania kwadratu z kolorami otwarcia (odkrycie Trietiakowskiej 2015). Korekta: Malewicz urodził się
   w Kijowie w rodzinie polskiego pochodzenia (nie „uważał się za Polaka”).
+
+## 2026-10-12 — technika: referencje wizualne
+- Autor przysłał 2 referencje: ref01 (skan 3D głowy rozciągnięty w pionowe kolumny), ref02 (łąka z glitchem, kolaż UI).
+  Zapisane w film_animowany/materialy_wizualne/referencje/.
+- Raport techniczny: film_animowany/materialy_wizualne/technika_referencji_glitch.md (notatki w research_notes/Technika efektu rozciągniętego skanu/).
+- Ref01: najbliżej Blender Geometry Nodes na skanie (fotogrametria / RealityScan); ref02: kompozyt 2D (pixel stretch, pixel sorting, UI, maski, domalówki).
+  Drogi analogowe (skaner płaski, ksero „copy motion”) najmocniej łączą się z pracą pisemną. Autorów referencji nie ustalono.
+- Następny krok: 7-dniowy plan testów techniki (w raporcie).
