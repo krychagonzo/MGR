@@ -32,8 +32,10 @@ Przykładem jest gra w badmintona przez drut kolczasty na granicy.
 Kostka wpływa nie tylko na świat przedstawiony, ale na sam film. Stopniowo odbiera mu materialność: dźwięk,
 kolor, płynność ruchu (klatkaż), trójwymiarowość i perspektywę. Redukcja prowadzi aż do czerni i bieli, co
 w kontekście sztucznej inteligencji odczytuję jako zero-jedynkowość. Na końcu kostka staje się dwuwymiarowym
-czarnym kwadratem na białym tle, czyli odniesieniem do *Czarnego kwadratu* Malewicza, który sam w sobie
-symbolizował koniec i nowy początek.
+czarnym kwadratem na białym tle, czyli odniesieniem do *Czarnego kwadratu* Malewicza. Sam Malewicz nazywał go
+„zerem formy”, punktem, od którego miało zacząć się nowe. Kwadrat był jednak też zakończeniem, nową ikoną i
+zakryciem tego, co było pod spodem. Ta dwuznaczność końca i początku jest dla mnie ważniejsza niż jednoznaczne
+odczytanie.
 
 W ostatniej scenie człowiek wchodzi na czarną płaszczyznę kwadratu i po niej wędruje. To obraz przystosowania
 się do nowej rzeczywistości.

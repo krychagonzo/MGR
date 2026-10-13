@@ -48,3 +48,15 @@ nie w niewiedzy. To dokładnie zasada czarnej skrzynki, którą warto przenieś�
 - Wniosek: zostać przy kostce, ale ją „uczłowieczyć zachowaniem”, nie twarzą: proporcje 1:1:1 (nie 1:4:9 jak monolit),
   mała i intymna na początku, reaguje na głos (powierzchnia drga jak membrana głośnika, ciepło, dźwięk), matowa czerń
   wyglądająca jak dziura (Kapoor).
+
+## Krytycznie: czy Czarny kwadrat symbolizuje nowy początek? (2026-10-13)
+- Tak w deklaracji: Malewicz nazywał go „zerem formy”, punktem wyjścia suprematyzmu.
+- Ale równie mocno jest końcem: koniec malarstwa naśladowczego; „trumna słońca” (Spalding, opera 1913); kwadrat na
+  trumnie i grobie Malewicza; zawieszony w miejscu ikony = nowe bóstwo, nie neutralny start.
+- Pod czernią leżą wcześniejsze kolorowe kompozycje (2015): początek, który zakrywa poprzedni świat.
+- Historycznie „nowy początek” się nie spełnił: Malewicz pod koniec życia wrócił do figuracji, awangarda została
+  stłumiona (w 1930 r. był przesłuchiwany). [ogólna wiedza — zweryfikować przed cytowaniem w pracy]
+- Oryginał jest ręcznie malowany, spękany i (wg powszechnych opisów) nie jest idealnym kwadratem [do weryfikacji]
+  — „maszynowa” ikona nosi ślad ręki i błędu.
+- Wniosek: nie pisać „symbolizuje nowy początek”, tylko „Malewicz ogłaszał go punktem zerowym; jest jednocześnie
+  końcem, ikoną i zakryciem”. Dwuznaczność wzmacnia finał (osoba idzie po czymś, co jest i grobem, i podłogą).
