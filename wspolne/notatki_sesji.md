@@ -76,3 +76,10 @@
 - Transkrypcja: film_animowany/scenariusz/monolog_2026-10-12_transkrypcja.md; analiza: film_animowany/analiza_fabuly/analiza_monologu_2026-10-12.md.
 - Nowe: kostka karmiona ludzką intymnością (zwierzenia, głos, emocje), rola psychologa, uzależnienie; metafora uniwersalna.
 - Wątpliwość autora: „wyjście spod kontroli” = klisza → propozycja: przerośnięcie zamiast ucieczki.
+
+## 2026-10-27 — research do części teoretycznej + prezentacja (10 wątków)
+- Raport: praca_naukowa/research/teksty_do_czesci_teoretycznej_i_prezentacja.md (notatki w research_notes/Teksty do części teoretycznej/).
+- Zawiera: trigger (czarna skrzynka: Ashby, Lem, Flusser), temat, pytania, tezę roboczą, doprecyzowaną lukę (Mihailova 2024),
+  8 filarów z tabelami tekstów, linię argumentu, 3 konspekty (rekomendacja B, ok. 30 stron), 5 studiów przypadku,
+  12 slajdów z treścią, 20 korekt, listę weryfikacji i 10 lektur priorytetowych.
+- Cytaty niesprawdzone w oryginałach — do weryfikacji przed pisaniem.
