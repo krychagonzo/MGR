@@ -122,7 +122,7 @@ dotyczy *samego modelu*, a nie ludzi, którzy go ukrywają.
   tajemnica państwowa, historia sztuki i systemów informacyjnych. — [James Bridle, about](https://www.jamesbridle.com/about); [ZKM](https://zkm.de/en/node/26459)
 - **Polskiego wydania „Nowa ciemna epoka” nie znaleziono** (wyszukiwanie bez wyniku). **[DO WERYFIKACJI]** w katalogu BN
   i u wydawców (Karakter, Krytyka Polityczna). Do tego czasu traktować jako nieprzetłumaczoną.
-- **[DO WERYFIKACJI]** Bridle jest też autorem *Something Fishy / Elsagate*-owego eseju „Something is wrong on the internet”
+- **[DO WERYFIKACJI]** Bridle jest też autorem eseju „Something is wrong on the internet”
   (2017) o automatycznie generowanych filmach dla dzieci na YouTube. To ewentualny ciekawy przypadek „animacji bez autora”.
 
 ### Inferences
@@ -207,7 +207,7 @@ i jej automatyzacji (Pasquinelli). Shumailov i in. pokazują, co się dzieje, gd
 **Kate Crawford, Trevor Paglen, „Excavating AI: The Politics of Images in Machine Learning Training Sets”, 2019 (excavating.ai)** [ZWERYFIKOWANE]
 - Pytania wyjściowe: skąd pochodzą zdjęcia, dlaczego ludzie zostali opisani tak, a nie inaczej, i jaka polityka działa,
   gdy obrazy łączy się z etykietami i używa do trenowania systemów technicznych. — [SSRC MediaWell](https://just-tech.ssrc.org/citation/excavating-ai-the-politics-of-images-in-machine-learning-training-sets/);
-  [przedruk w *The Brooklyn Rail / Biennial* (PDF)](https://archive.biennial.com/journal/issue-9/pdf/excavating-ai-the-politics-of-images-in-machine-learning-training-sets)
+  [przedruk w *The Biennial Journal* (PDF)](https://archive.biennial.com/journal/issue-9/pdf/excavating-ai-the-politics-of-images-in-machine-learning-training-sets)
 - Przedmiot: kategoria „person” w ImageNecie, czyli zdjęcia ściągnięte z internetu i etykietowane przez nisko opłacanych
   pracowników Amazon Mechanical Turk. Towarzyszący projekt artystyczny *ImageNet Roulette* stał się viralem. Po nim
   ImageNet ogłosił usunięcie kategorii osób (w prasie: ok. 600 tys. zdjęć). — [Artforum](https://www.artforum.com/news/image-database-purges-600k-photos-after-trevor-paglen-project-reveals-biases-80829);
