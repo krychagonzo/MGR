@@ -2,8 +2,8 @@
 
 **Temat:** Estetyka błędu w animacji. Ślad ręki a ślad maszyny
 **Objętość orientacyjna:** ok. 30 stron (do potwierdzenia z promotorem)
-Lektury z `praca_naukowa/wazne_lektury/TOP5_lektury.md`: [M] Mihailova, [F] Frank, [Fl] Flusser,
-[Me] Menkman, [S] Steyerl; rezerwa: Virilio, Lem, Torre, Eisenstein, Hicks i in., Wójtowicz.
+Lektury z `praca_naukowa/wazne_lektury/TOP6_lektury.md`: [M] Mihailova, [F] Frank, [Fl] Flusser,
+[Me] Menkman, [S] Steyerl; [V] Virilio; rezerwa: Lem, Torre, Eisenstein, Hicks i in., Wójtowicz.
 
 ---
 
@@ -19,7 +19,7 @@ Lektury z `praca_naukowa/wazne_lektury/TOP5_lektury.md`: [M] Mihailova, [F] Fran
 1.1. Błąd, usterka, przypadek — rozróżnienia pojęciowe
 1.2. Glitch: błąd, który ujawnia strukturę medium [Me]
 1.3. Błąd prawdziwy i udawany (glitch i glitch-alike)
-1.4. Każda technologia wynajduje własny wypadek (Virilio)
+1.4. Każda technologia wynajduje własny wypadek [V]
 
 ## Rozdział 2. Ślad ręki (ok. 6 s.)
 2.1. Animacja jako ruch „pomiędzy klatkami” (McLaren)

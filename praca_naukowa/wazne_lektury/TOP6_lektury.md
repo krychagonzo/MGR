@@ -1,10 +1,10 @@
-# Najważniejsze lektury do części teoretycznej (selekcja, 2026-10-27)
+# Najważniejsze lektury do części teoretycznej (selekcja, aktualizacja 2026-11-04)
 
 Wybór z ok. 100 pozycji zebranych w research_notes/. Dane zweryfikowane w kilku niezależnych źródłach
 (katalogi, strony wydawców, repozytoria); pełnych tekstów nie otwarto (blokada sieci). Szczegóły:
 research_notes/Teksty do części teoretycznej/11_weryfikacja_top.md.
 
-## TOP 5
+## TOP 6
 
 | # | Tekst | Dane | Dostęp | Dlaczego |
 |---|---|---|---|---|
@@ -13,15 +13,15 @@ research_notes/Teksty do części teoretycznej/11_weryfikacja_top.md.
 | 3 | Vilém Flusser, *Ku filozofii fotografii* | przeł. Jacek Maniecki, red. Piotr Zawojski, ASP Katowice 2004, 75 s. | biblioteki | Aparat jako „czarna skrzynka”, człowiek jako „funkcjonariusz” programu. Teoretyczne źródło triggera; po polsku i krótkie. |
 | 4 | Rosa Menkman, *The Glitch Moment(um)* | Institute of Network Cultures, Network Notebooks 04, 2011, ISBN 978-90-816021-6-7 | darmowy PDF (INC, mediarep) | Podstawowa teoria glitchu: błąd ujawnia ukrytą strukturę medium; definicja obejmuje też błąd symulowany. Filar „błąd technologii”. |
 | 5 | Hito Steyerl, „Mean Images” | *New Left Review* 140/141, 2023 (s. 81–97 wg jednego źródła); przedruk w *Medium Hot*, Verso 2025 | NLR (częściowo płatne) | Obraz AI jako statystyczna średnia — przeciwieństwo idiosynkratycznego śladu ręki. Filar „błąd AI”. |
+| 6 | Paul Virilio, *Wypadek pierworodny* | przeł. Krystyna Szeżyńska-Maćkowiak, Sic!, Warszawa 2007 | biblioteki, po polsku | Każda technologia wynajduje własny wypadek → halucynacja AI to wypadek wpisany w technologię, nie usterka. Rama dla rozdz. 1.4. Uwaga: zdanie o statku i katastrofie pochodzi z *Politics of the Very Worst* (1999), nie z tej książki. |
 
 Razem pokrywają trzy rodzaje błędu z tematu (ręka – Frank; technologia – Menkman; AI – Steyerl, Mihailova)
-oraz trigger (Flusser).
+oraz trigger (Flusser); Virilio daje ramę „błąd wpisany w technologię”.
 
 ## Warte zachowania (rezerwa z uzasadnieniem)
 
 | Tekst | Dane | Po co |
 |---|---|---|
-| Paul Virilio, *Wypadek pierworodny* | przeł. Krystyna Szeżyńska-Maćkowiak, Sic!, Warszawa 2007 | Po polsku. Każda technologia wynajduje własny wypadek → halucynacja AI jako wypadek wpisany w technologię, nie usterka. |
 | Stanisław Lem, *Summa technologiae*, rozdz. IV „Intelektronika”, podrozdz. „Czarna skrzynka” | 1964; wyd. Pro Auctore 2019 | Polski autor i dosłowny trigger: czarna skrzynka 60 lat przed AI. Mocne na obronie. |
 | Dan Torre, „Boiling Lines and Lightning Sketches: Process and the Animated Drawing” | *Animation* 10(2), 2015, s. 141–153, DOI 10.1177/1746847715589060 | Jedyny recenzowany tekst o drgającej linii — błąd ręki w czasie. Kluczowy dla luki „między klatkami”. Brak OA (biblioteka/SAGE). |
 | Sergei Eisenstein, *Eisenstein on Disney* | red. Jay Leyda, przeł. A. Upchurch, Methuen/Seagull 1986 | Pojęcie plazmatyczności (płynna metamorfoza formy) — do porównania z morfingiem AI. |
