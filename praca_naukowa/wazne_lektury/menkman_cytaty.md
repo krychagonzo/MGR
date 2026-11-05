@@ -11,6 +11,10 @@ je jako „tłum. własne” i w przypisie oryginał.
 
 Cytaty sprawdzone bezpośrednio w przesłanym PDF (2026-11-05).
 
+**Zasada:** przy każdym cytacie jest **Kontekst** — co autorka mówi w otaczającym fragmencie i czy wycinek
+oddaje jej myśl. Tam, gdzie łączę cytat z Twoim tematem dalej, niż sięga autorka, jest to oznaczone jako
+Twoja interpretacja.
+
 ---
 
 ## 1.1. Czym jest błąd / glitch — definicja
@@ -30,6 +34,8 @@ technicznej usterki.”
 
 *Do czego:* definicja do 1.1; słowa „(rzeczywiste i/lub symulowane)” od razu otwierają 1.3.
 
+**Kontekst:** definicja zamyka wstęp, w którym autorka mówi, że wychodzi od technicznego (Shannon) rozumienia szumu, ale celowo poszerza pojęcie glitchu na wymiar kulturowy. Cytat oddaje jej intencję wiernie: to jej własna, programowa definicja całej książki.
+
 **s. 27 — glitch a zwykła awaria**
 > „In short, failure is a phenomenon to overcome, while a glitch is incorporated further into
 > technological or interpretive processes.”
@@ -39,6 +45,8 @@ włączony w dalsze procesy technologiczne lub interpretacyjne.”
 
 *Do czego:* rozróżnienie błąd/awaria/glitch w 1.1. Z tej samej strony: jeśli przyczynę błędu da się
 poznać, glitch staje się „zwykłym raportem o błędzie”; jeśli nie — staje się przedmiotem interpretacji.
+
+**Kontekst:** zdanie podsumowuje akapit o tym, że glitch to „jeszcze nie zdefiniowane” zerwanie przepływu. Jego status zależy od tego, czy przyczyna jest znana. Przekaz jest wierny, ale warto cytować go razem z tym warunkiem, nie samo zdanie końcowe.
 
 **s. 28 — błąd zależy od wiedzy widza**
 > „It is important to realize that the difference between each of these artifacts is not rigid, as the
@@ -50,6 +58,8 @@ artefakt glitchu, może zostać zrozumiane jako artefakt kompresji lub sprzęże
 zależnie od tego, co widz wie o technologii.”
 
 *Do czego:* błąd jest błędem dla kogoś — łączy się z czarną skrzynką (nie wiemy, co się dzieje w środku).
+
+**Kontekst — uwaga:** autorka mówi tu o **klasyfikacji typów artefaktów** (kompresja, sprzężenie zwrotne, glitch), a nie o tym, czy coś w ogóle jest błędem. Uczciwie: „to, *jaki to rodzaj* błędu, zależy od wiedzy widza”. Wniosek „błąd jest zawsze błędem dla kogoś” jest już Twoją interpretacją — tak ją oznacz.
 
 ---
 
@@ -66,6 +76,8 @@ czyli artefaktami szumu.”
 
 *Do czego:* kluczowe zdanie dla 1.2.
 
+**Kontekst:** fragment należy do krytyki ideału „przezroczystego” medium (autorka powołuje się na Boltera i Grusina: kultura chce, by medium zniknęło). Mówi o artefaktach szumu w ogóle, nie tylko o glitchu. Przekaz wierny.
+
 **s. 29–30 — maszyna się ujawnia**
 > „A glitch is the most puzzling, difficult to define and enchanting noise artifact; it reveals itself to
 > perception as accident, chaos or laceration and gives a glimpse into normally obfuscated machine
@@ -78,6 +90,8 @@ zajrzeć w zwykle zakryty język maszyny. Zamiast tworzyć złudzenie przezroczy
 interfejsu, glitch chwyta maszynę w chwili, gdy sama się odsłania.”
 
 *Do czego:* 1.2 i **czarna skrzynka**: błąd jako moment, w którym skrzynka się uchyla.
+
+**Kontekst — uwaga:** w dalszym ciągu (s. 30–31) autorka podkreśla, że to odsłonięcie jest **chwilowe** i przeżywane jako szok, „pustka znaczenia”, coś bliskiego wzniosłości; gdy glitch zostanie nazwany, staje się „nowym trybem” i traci tę moc. Jeśli użyjesz go do tezy o uchylonej czarnej skrzynce, dodaj ten warunek: skrzynka uchyla się na moment, nie zostaje otwarta.
 
 **s. 11 (*Glitch Studies Manifesto*, pkt 1) — każde medium ma odcisk niedoskonałości**
 > „The dominant, continuing search for a noiseless channel has been – and will always be – no more than a
@@ -93,10 +107,14 @@ miała własne, wpisane w nią odciski palców niedoskonałości.”
 *Do czego:* „odciski palców” to wprost metafora **śladu** — most do tematu ślad ręki/ślad maszyny;
 także do AI (nawet najlepszy model ma swoje artefakty).
 
+**Kontekst — uwaga:** to **manifest** (gatunek polemiczny, nie analiza), skierowany przeciw „dogmatowi” bezszumowego kanału. „Odciski palców” oznaczają u autorki charakterystyczne niedoskonałości **medium/technologii**, a nie ślad ludzkiej ręki. Połączenie z Twoim tematem śladu ręki to Twoja interpretacja — można jej użyć, ale wyraźnie jako własnej, np.: „Menkman mówi o »odciskach palców niedoskonałości« każdego medium; w tej pracy rozszerzam tę metaforę…”.
+
 **s. 11 (Manifest, pkt 8)**
 > „Flow cannot be understood without interruption, nor function without glitching.”
 
 Tłum.: „Przepływu nie da się zrozumieć bez przerwania ani funkcjonowania bez glitchu.”
+
+**Kontekst:** ostatni punkt manifestu, uzasadnienie potrzeby „glitch studies”. Ton manifestu — cytować jako motto, nie jako tezę dowodzoną.
 
 *Do czego:* krótkie motto rozdziału 1.
 
@@ -122,6 +140,8 @@ Tabela Moradiego (s. 36): *Pure Glitch* — przypadkowy, zbieżny, przywłaszczo
 Tłum.: „Tworzenie binarnej opozycji w glitch arcie wydaje się nie tylko zbyt proste, ale też sprzeczne
 z gatunkiem, który tak często bada i stara się łamać binarne opozycje.”
 
+**Kontekst:** autorka uznaje schemat Moradiego za „użyteczny punkt wyjścia”, a krytykuje tylko jego binarność. Zamiast niej proponuje stopniowanie praktyk: od biernego przywłaszczenia znalezionego błędu, przez błąd aktywnie wywołany, po „post-proceduralny” glitch art (s. 36–37). Uczciwie: Menkman nie odrzuca Moradiego, tylko go komplikuje.
+
 **s. 35 — od afektu do efektu**
 > „These tools tend to surrender ‘affect’ (the shocking moment(um) of glitch) in favor of ‘effect’.”
 
@@ -130,10 +150,14 @@ Tłum.: „Narzędzia te [wtyczki, filtry] zwykle porzucają »afekt« (szokują
 
 *Do czego:* 1.3 — celowy błąd jako efekt; przyda się też do AI (błąd na zamówienie).
 
+**Kontekst:** autorka mówi o narzędziach automatyzujących glitch (wtyczki, filtry) i jest wobec nich krytyczna, ale nie odrzuca całej sztuki projektowanego glitchu — zaraz potem proponuje badać ją w kontekście, zamiast dzielić na prawdziwe/fałszywe.
+
 **s. 34–35 — pytanie, które warto postawić w pracy**
 > „Can the intended error be really described as erroneous?”
 
 Tłum.: „Czy błąd zamierzony można naprawdę nazwać błędnym?”
+
+**Kontekst:** pytanie pada przy omawianiu praktyki Anta Scotta i jest **dylematem**, nie tezą — autorka nie odpowiada „nie”, tylko pokazuje, że glitch istnieje w kilku systemach naraz (produkcji i odbioru). Cytuj jako pytanie otwarte.
 
 ---
 
@@ -162,6 +186,8 @@ Tłum.: „Wypadek nie jest tylko porażką; może też »ujawnić coś absolutn
 *Do czego:* Virilio pojawia się u autorki naukowej jako uznany punkt odniesienia — to dobra odpowiedź
 na wątpliwość, czy wypada go cytować. Można cytować go przez Menkman.
 
+**Kontekst:** fragment pochodzi z podrozdziału o wypadku w sztuce nowoczesnej (dada, surrealizm, Braque). Menkman bierze z Virilia jedną myśl: wypadek jest „hiperfunkcjonalny”, czyli ujawnia, jak system naprawdę działa, i ma wartość poznawczą. Nie przejmuje jego katastrofizmu. Cytuj Virilia w tym właśnie, wąskim sensie.
+
 ---
 
 ## Bonus do rozdziału 3 (datamoshing jako moda)
@@ -183,6 +209,8 @@ Dalej na s. 55: na festiwalu GLI.TC/H w 2010 r. ok. 30% zgłoszeń (ok. 80 z 240
 
 Tłum.: „Krytyka jest oczywista: zaprojektować glitch znaczy go oswoić.”
 
+**Kontekst — uwaga:** autorka **referuje** tu stanowisko „wielu krytycznych artystów” („For many critical artists, it is considered no longer a glitch…”). W następnym podrozdziale proponuje jednak traktować glitch art jako **gatunek**, który obejmuje zarówno radykalne, jak i skomercjalizowane formy. Pisz więc: „Menkman przywołuje krytykę, zgodnie z którą…”, a nie „Menkman twierdzi…”.
+
 **s. 8 i s. 45 — każdy glitch stanie się modą**
 > „Every form of glitch, whether breaking a flow or designed to look like it breaks a flow, will
 > eventually become a new fashion. That is fate.” (s. 8)
@@ -190,12 +218,16 @@ Tłum.: „Krytyka jest oczywista: zaprojektować glitch znaczy go oswoić.”
 Tłum.: „Każda forma glitchu, czy to przerywająca przepływ, czy zaprojektowana tak, by wyglądała na
 przerwanie, w końcu stanie się nową modą. Takie jest przeznaczenie.”
 
+**Kontekst:** to jej własne zdanie (wstęp). Nie jest lamentem: autorka wiąże to z „krytycznym moment(um)” glitchu, który działa w chwili pierwszego zetknięcia. Wierny przekaz: krytyczna moc glitchu jest chwilowa.
+
 **s. 46 — motto rozdziału (Paul B. Davis o klipie Kanye Westa)**
 > „…the very language I was using to critique pop content from the outside was now itself a mainstream
 > cultural reference.”
 
 Tłum.: „…sam język, którym krytykowałem popkulturę z zewnątrz, stał się teraz odniesieniem kultury
 głównego nurtu.”
+
+**Kontekst:** to słowa artysty **Paula B. Davisa** użyte przez Menkman jako motto, nie słowa Menkman. Cytować jako „Davis, cyt. za: Menkman 2011, s. 46”.
 
 ---
 
