@@ -43,3 +43,9 @@ wspolne/
   pojawi się potrzeba edycji live w Google Docs, trzeba podłączyć dedykowany konektor Google Docs/Drive MCP.
 - Bibliografia: autor zacznie korzystać z Zotero. Eksport biblioteki (Better BibTeX) ma trafiać do
   `praca_naukowa/bibliografia/library.bib`, żeby Claude mógł z niego czytać źródła i cytowania.
+
+## Praca hybrydowa (lokalnie + GitHub)
+- Kopia lokalna autora: `E:\STUDIA\MGR_TEORETYCZNY` (Windows), repo: https://github.com/krychagonzo/MGR.
+- Przed pracą: `git pull`; po większej zmianie: commit i `git push` na `main`.
+- Skany książek trzymamy lokalnie w `praca_naukowa/skany/` — folder jest w `.gitignore` (rozmiar i prawa
+  autorskie); do repo trafiają tylko notatki i cytaty z numerami stron.
