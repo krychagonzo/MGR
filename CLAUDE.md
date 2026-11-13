@@ -49,3 +49,10 @@ wspolne/
 - Przed pracą: `git pull`; po większej zmianie: commit i `git push` na `main`.
 - Skany i PDF-y źródeł trzymamy lokalnie w `TEKSTY/` (także `praca_naukowa/skany/`) — oba są w `.gitignore` (rozmiar i prawa
   autorskie); do repo trafiają tylko notatki i cytaty z numerami stron.
+
+## Zasady rzetelności (plagiat, AI)
+- Każdy cudzy fragment dosłowny: w cudzysłowie + przypis ze stroną; parafraza: własne sformułowanie + przypis.
+- Cytaty z tekstów obcojęzycznych w tłumaczeniu własnym (oznaczonym w przypisie); unikać długich bloków cytatów.
+- Szkice Claude'a w `szkice/` to materiał roboczy (struktura, argumentacja, źródła) — autor przepisuje je
+  własnym językiem i odpowiada za ostateczny tekst.
+- Użycie narzędzi AI zgłaszamy zgodnie z regulaminem uczelni / ustaleniami z promotorem; nie ukrywamy go.
