@@ -56,6 +56,5 @@ wspolne/
 - Autor pisze pracę i odpowiada za nią; Claude jest asystentem i źródłem inspiracji: dostarcza materiały
   (punkty argumentacji, cytaty ze stronami, pytania, kontrargumenty) oraz pisze robocze fragmenty tekstu
   w stylu autora (wzór stylu: `praca_naukowa/styl_autora/`), które autor przegląda i poprawia.
-- Szkice Claude.a w `szkice/` to materiał roboczy (struktura, argumentacja, źródła) — autor przepisuje je
-  własnym językiem i odpowiada za ostateczny tekst.
+- Szkice Claude'a w `szkice/` to materiał roboczy — autor je przegląda, poprawia i odpowiada za ostateczny tekst.
 - Użycie narzędzi AI zgłaszamy zgodnie z regulaminem uczelni / ustaleniami z promotorem; nie ukrywamy go.
