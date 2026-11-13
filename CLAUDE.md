@@ -47,5 +47,5 @@ wspolne/
 ## Praca hybrydowa (lokalnie + GitHub)
 - Kopia lokalna autora: `E:\STUDIA\MGR_TEORETYCZNY` (Windows), repo: https://github.com/krychagonzo/MGR.
 - Przed pracą: `git pull`; po większej zmianie: commit i `git push` na `main`.
-- Skany książek trzymamy lokalnie w `praca_naukowa/skany/` — folder jest w `.gitignore` (rozmiar i prawa
+- Skany i PDF-y źródeł trzymamy lokalnie w `TEKSTY/` (także `praca_naukowa/skany/`) — oba są w `.gitignore` (rozmiar i prawa
   autorskie); do repo trafiają tylko notatki i cytaty z numerami stron.
