@@ -53,6 +53,8 @@ wspolne/
 ## Zasady rzetelności (plagiat, AI)
 - Każdy cudzy fragment dosłowny: w cudzysłowie + przypis ze stroną; parafraza: własne sformułowanie + przypis.
 - Cytaty z tekstów obcojęzycznych w tłumaczeniu własnym (oznaczonym w przypisie); unikać długich bloków cytatów.
-- Szkice Claude'a w `szkice/` to materiał roboczy (struktura, argumentacja, źródła) — autor przepisuje je
+- Autor pisze pracę; Claude jest asystentem i źródłem inspiracji: dostarcza materiały do pisania
+  (punkty argumentacji, cytaty ze stronami, pytania, kontrargumenty), a gotową prozę tylko na wyraźną prośbę.
+- Ewentualne szkice Claude.a w `szkice/` to materiał roboczy (struktura, argumentacja, źródła) — autor przepisuje je
   własnym językiem i odpowiada za ostateczny tekst.
 - Użycie narzędzi AI zgłaszamy zgodnie z regulaminem uczelni / ustaleniami z promotorem; nie ukrywamy go.
