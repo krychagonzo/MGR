@@ -58,6 +58,9 @@ wspolne/
   dosłowne sformułowania tylko jako oznaczony cytat, gdy jest potrzebny.
 - Przy każdym fragmencie Claude sprawdza go z tekstem źródła (notatki z oryginalnymi cytatami) i dopisuje
   na końcu szkicu tabelę „Kontrola powielania”: co jest cytatem, co własnym wnioskiem, co zostało przepisane.
+- Przypisy i bibliografia wg `praca_naukowa/zasady_redakcyjne.md`. Każda wiedza z konkretnej książki = przypis
+  (także przy własnym omówieniu, np. „Zob. …”/„Por. …”). Każde użyte źródło od razu trafia do
+  `praca_naukowa/bibliografia/bibliografia.md`. Do Google Docs eksportujemy `.docx` z prawdziwymi przypisami.
 - Autor pisze pracę i odpowiada za nią; Claude jest asystentem i źródłem inspiracji: dostarcza materiały
   (punkty argumentacji, cytaty ze stronami, pytania, kontrargumenty) oraz pisze robocze fragmenty tekstu
   w stylu autora (profil stylu: `praca_naukowa/styl_autora/profil_stylu.md` — stosować przy każdym fragmencie), które autor przegląda i poprawia.

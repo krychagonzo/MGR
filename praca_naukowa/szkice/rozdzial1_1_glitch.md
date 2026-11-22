@@ -1,5 +1,6 @@
 # 1.1. Glitch, czyli błąd, który odsłania medium — szkic (2026-11-23)
 
+> Przypisy i tytuły wg `praca_naukowa/zasady_redakcyjne.md`.
 > Szkic roboczy w stylu autora (`styl_autora/profil_stylu.md`). Cytaty z Menkman sprawdzone w PDF
 > (strony wydrukowane w książce), tłumaczenia robocze. Tabela kontroli powielania na końcu.
 
@@ -9,23 +10,23 @@ Błąd w ruchomym obrazie najczęściej kojarzony jest z czymś niepożądanym. 
 rozpadający się na kwadratowe bloki kadr czy nagłe zniekształcenie dźwięku odbieramy jako sygnał, że coś
 przestało działać tak, jak powinno. Rozwój technologii obrazu można opisać jako stopniowe eliminowanie
 takich zakłóceń: każde kolejne urządzenie ma przekazywać obraz wierniej od poprzedniego, a za idealne
-uznaje się medium, którego widz w ogóle nie zauważa. W tym podrozdziale podejmę się określenia, czym
+uznaje się medium, którego widz w ogóle nie zauważa[^1]. W tym podrozdziale podejmę się określenia, czym
 jest błąd w kontekście mediów technicznych i dlaczego w sztuce przestał być traktowany wyłącznie jako
-przeszkoda. Oprę się przede wszystkim na pracy Rosy Menkman *The Glitch Moment(um)*[^1], artystki
+przeszkoda. Oprę się przede wszystkim na pracy Rosy Menkman *The Glitch Moment(um)*[^2], artystki
 i badaczki, której książka należy do podstawowych publikacji dotyczących estetyki błędu w mediach
 cyfrowych.
 
 Zainteresowanie błędem nie pojawiło się w sztuce nagle. Pod koniec XX wieku twórcy muzyki
 elektronicznej zaczęli świadomie wykorzystywać trzaski, przeskoki i usterki sprzętu jako materiał
-kompozycji. Jak pisał Kim Cascone, kompozytor i teoretyk tego nurtu, „»porażka« stała się pod koniec
+kompozycji[^3]. Jak pisał Kim Cascone, kompozytor i teoretyk tego nurtu, „»porażka« stała się pod koniec
 XX wieku istotną estetyką w wielu dziedzinach sztuki, przypominając nam, że nasza kontrola nad
-technologią jest złudzeniem”[^2]. To spostrzeżenie dobrze oddaje zmianę, która nastąpiła w podejściu do błędu: usterka,
+technologią jest złudzeniem”[^4]. To spostrzeżenie dobrze oddaje zmianę, która nastąpiła w podejściu do błędu: usterka,
 dotąd ukrywana, zaczęła być pokazywana i analizowana.
 
 Menkman nazywa ten rodzaj zakłócenia glitchem i proponuje jego definicję, która wychodzi poza czysto
 techniczne rozumienie usterki. Jak pisze autorka, glitch to „(rzeczywiste i/lub symulowane) zerwanie
 oczekiwanego lub konwencjonalnego przepływu informacji albo znaczenia w (cyfrowych) systemach
-komunikacji, które skutkuje dostrzeżonym wypadkiem lub błędem”[^3]. W tej definicji szczególnie
+komunikacji, które skutkuje dostrzeżonym wypadkiem lub błędem”[^5]. W tej definicji szczególnie
 istotne wydają się dwa elementy. Pierwszym jest to, że o istnieniu glitchu decyduje odbiorca, który
 dostrzega zerwanie, a nie wyłącznie stan urządzenia. Drugim jest dopuszczenie zerwania „symulowanego”,
 czyli takiego, które zostało świadomie zaprojektowane. Ta druga kwestia ma szczególne znaczenie
@@ -34,7 +35,7 @@ omówię ją w kolejnym podrozdziale, poświęconym różnicy między błędem p
 
 Ważne jest również odróżnienie glitchu od zwykłej awarii. Menkman ujmuje to krótko: „awaria to
 zjawisko, które trzeba przezwyciężyć, natomiast glitch zostaje włączony w dalsze procesy technologiczne
-lub interpretacyjne”[^4]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
+lub interpretacyjne”[^6]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
 zależy od tego, kto na nie patrzy i co o nim wie. Ten sam rozpadający się kadr dla technika będzie
 usterką do naprawienia, natomiast dla widza, który nie zna jego przyczyny, może stać się obrazem
 wymagającym odczytania. W animacji rysunkowej podobnie działa drgająca linia. Animator wie, że wynika
@@ -46,16 +47,16 @@ powstania.
 Z tego wynika najważniejsza dla mnie właściwość glitchu, czyli jego zdolność do odsłaniania medium.
 Skoro idealne medium ma pozostać niewidoczne, to jego charakter ujawnia się dopiero wtedy, gdy przestaje
 spełniać to zadanie. Menkman zauważa, że „to, co czyni każde medium specyficznym, to sposób, w jaki nie
-udaje mu się zniknąć”[^5]. Kadr rozpadający się na bloki uświadamia widzowi, że oglądany obraz został
+udaje mu się zniknąć”[^7]. Kadr rozpadający się na bloki uświadamia widzowi, że oglądany obraz został
 skompresowany. Rysa na taśmie przypomina, że film jest fizycznym przedmiotem. Drgająca linia pokazuje,
 że każdą klatkę narysował człowiek. W każdym z tych przypadków błąd tworzy dodatkową warstwę
 interpretacyjną: obok tego, co obraz przedstawia, widzimy również to, z czego i w jaki sposób powstał.
 
 Według autorki glitch pozwala „zajrzeć w zwykle zakryty język maszyny”, a zamiast podtrzymywać
-złudzenie sprawnie działającego interfejsu, „chwyta maszynę w chwili, gdy sama się odsłania”[^6].
-Menkman zaznacza jednak, że takie odsłonięcie ma charakter chwilowy[^7]. Dobrze widać to na przykładzie
+złudzenie sprawnie działającego interfejsu, „chwyta maszynę w chwili, gdy sama się odsłania”[^8].
+Menkman zaznacza jednak, że takie odsłonięcie ma charakter chwilowy[^9]. Dobrze widać to na przykładzie
 datamoshingu. Efekt płynnego przenikania się ujęć, który jeszcze kilkanaście lat temu zaskakiwał
-widzów teledysków, dziś jest dostępny jako gotowa wtyczka do programów montażowych. Błąd, który raz
+widzów teledysków, dziś jest dostępny jako gotowa wtyczka do programów montażowych[^10]. Błąd, który raz
 został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kolejnym efektem do wyboru.
 
 Ta obserwacja stanowi punkt wyjścia dla pytania, które towarzyszy całej mojej pracy. Współczesne
@@ -67,7 +68,7 @@ przez moment widać, że za płynnym obrazem stoi określony mechanizm.
 
 Menkman zwraca również uwagę na to, że żadne medium nie jest od błędu wolne. W manifeście dołączonym
 do książki pisze, że każda kolejna, udoskonalona technika „zawsze będzie miała własne, wpisane w nią
-odciski palców niedoskonałości”[^8]. Autorka odnosi się tu do niedoskonałości samej technologii.
+odciski palców niedoskonałości”[^11]. Autorka odnosi się tu do niedoskonałości samej technologii.
 W mojej pracy rozszerzam tę metaforę i zadaję pytanie, czym różni się odcisk pozostawiony przez rękę
 animatora od odcisku pozostawionego przez maszynę. Kolejne rozdziały są próbą odpowiedzi na to pytanie
 w odniesieniu do animacji rysunkowej, dawnych technologii obrazu oraz obrazu generowanego przez
@@ -75,16 +76,17 @@ sztuczną inteligencję.
 
 ---
 
-[^1]: R. Menkman, „The Glitch Moment(um)”, Amsterdam 2011. Wszystkie cytaty z literatury anglojęzycznej
-podaję w tłumaczeniu własnym.
-[^2]: K. Cascone, „The Aesthetics of Failure: Post-Digital Tendencies in Contemporary Computer Music”,
-Computer Music Journal 24 (4), 2000, s. 13, cyt. za: R. Menkman, op. cit., s. 33.
-[^3]: R. Menkman, op. cit., s. 9.
-[^4]: Ibidem, s. 27.
-[^5]: Ibidem, s. 14.
-[^6]: Ibidem, s. 29–30.
-[^7]: Ibidem, s. 31.
-[^8]: Ibidem, s. 11.
+[^1]: Zob. R. Menkman, *The Glitch Moment(um)*, Institute of Network Cultures, Amsterdam 2011, s. 14-15. Wszystkie cytaty z literatury anglojęzycznej podaję w tłumaczeniu własnym.
+[^2]: Ibidem.
+[^3]: Zob. K. Cascone, „The Aesthetics of Failure: Post-Digital Tendencies in Contemporary Computer Music”, „Computer Music Journal”, vol. 24, nr 4, 2000, s. 12-18.
+[^4]: Ibidem, s. 13, cyt. za: R. Menkman, op. cit., s. 33.
+[^5]: R. Menkman, op. cit., s. 9.
+[^6]: Ibidem, s. 27.
+[^7]: Ibidem, s. 14.
+[^8]: Ibidem, s. 29-30.
+[^9]: Ibidem, s. 31.
+[^10]: Por. ibidem, s. 55.
+[^11]: Ibidem, s. 11.
 
 ---
 
@@ -92,6 +94,7 @@ Computer Music Journal 24 (4), 2000, s. 13, cyt. za: R. Menkman, op. cit., s. 33
 
 | Fragment | Źródło | Status |
 |---|---|---|
+| Przypisy „Zob./Por.” przy wiedzy z książek (idealne medium s. 14-15; tło Casconego; wtyczki do datamoshingu s. 55) | Menkman, Cascone | dodane 2026-11-23 wg zasad redakcyjnych |
 | Akapit 1 (historia mediów jako eliminacja zakłóceń, cel podrozdziału) | — | własny tekst |
 | Cascone: „porażka” jako estetyka, kontrola nad technologią to złudzenie | Menkman s. 33 (motto) | **poprawione przy kontroli**: pierwsza wersja była niemal tłumaczeniem zdania bez cudzysłowu → zamienione na cytat dosłowny z przypisem; kontekst (muzyka elektroniczna, trzaski) własny |
 | Definicja glitchu | s. 9 | cytat w cudzysłowie + przypis |
