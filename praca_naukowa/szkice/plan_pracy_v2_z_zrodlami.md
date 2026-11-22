@@ -11,7 +11,7 @@ Legenda: **[Z]** dane potwierdzone w kilku źródłach; **[?]** do sprawdzenia; 
   status): „pure glitch” vs „glitch-alike” [Z]. Kontrargument: Menkman definiuje glitch jako „(actual and/or
   simulated) break”, więc podział się rozmywa [?] brzmienie.
 - **Każda technologia wynajduje własny wypadek** — Paul Virilio, *Wypadek pierworodny*, przeł.
-  K. Szeżyńska-Maćkowiak, Sic! 2007 **[Z] (TOP)**. Uwaga: zdanie o statku i katastrofie to *Politics of the Very Worst* (1999).
+  K. Szeżyńska-Maćkowiak, Sic! 2007 **[Z] (TOP)**. Cytat o statku i katastrofie jest w *The Original Accident* (s. 10 wg Menkman 2011, s. 31–32).
 - Opcjonalnie: Sean Cubitt, „Glitch”, *Cultural Politics* 13(1), 2017, s. 19–33 [Z] — glitch jako nie-ludzka praca.
 
 ## 2. Błąd w animacji klasycznej
