@@ -14,10 +14,9 @@ z podstawowych publikacji dotyczących estetyki błędu w mediach cyfrowych.
 
 ## 1.1. Błąd, awaria, glitch
 
-Menkman zauważa, że dążenie do idealnie „przezroczystego” medium, czyli takiego, które nie ingeruje
-w przekazywane treści, jest w kulturze technicznej dominujące[^2]. W tym kontekście błąd jest jedynie
-przeszkodą, którą kolejne pokolenia sprzętu i oprogramowania mają wyeliminować. Autorka proponuje
-jednak szersze ujęcie, które wykracza poza czysto techniczne rozumienie usterki. Jak pisze Menkman,
+Jeżeli celem rozwoju technologii jest medium niewidoczne dla odbiorcy, to błąd pozostaje dla niej
+jedynie przeszkodą do wyeliminowania. Menkman nazywa takie medium „przezroczystym”[^2] i właśnie
+wobec tego ideału buduje swoje rozumienie błędu, które nie ogranicza się do kwestii technicznych. Jak pisze Menkman,
 glitch to „(rzeczywiste i/lub symulowane) zerwanie oczekiwanego lub konwencjonalnego przepływu
 informacji albo znaczenia w (cyfrowych) systemach komunikacji, które skutkuje dostrzeżonym wypadkiem
 lub błędem”[^3]. Autorka dodaje, że glitch nie zawsze jest wyłącznie skutkiem technicznej usterki.
@@ -28,13 +27,15 @@ decyduje to, co dostrzega odbiorca, a nie tylko stan urządzenia. Drugim jest do
 znaczenie w kontekście animacji, w której niemal każdy element obrazu jest wynikiem decyzji twórcy.
 Szerzej omówię ją w podrozdziale 1.3.
 
-Menkman odróżnia również glitch od zwykłej awarii. Jeżeli przyczyna nieoczekiwanego zachowania
-maszyny zostaje poznana, błąd staje się według autorki jedynie „raportem o usterce” i otrzymuje swoją
-techniczną nazwę. Jeżeli przyczyna pozostaje nieznana, błąd może zostać zignorowany albo stać się
-przedmiotem interpretacji. Tak jak pisze Menkman, „awaria to zjawisko, które trzeba przezwyciężyć,
-natomiast glitch zostaje włączony w dalsze procesy technologiczne lub interpretacyjne”[^4]. Takie
-rozróżnienie pozwala zauważyć, że o tym, czy mamy do czynienia z glitchem, w dużej mierze decyduje
-nasza niewiedza na temat tego, co dzieje się wewnątrz urządzenia.
+Istotne jest również rozróżnienie między glitchem a zwykłą awarią. Jak pisze Menkman, „awaria to
+zjawisko, które trzeba przezwyciężyć, natomiast glitch zostaje włączony w dalsze procesy technologiczne
+lub interpretacyjne”[^4]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
+zależy od tego, czy potrafimy je wyjaśnić. Ten sam rozmazany kadr dla technika będzie po prostu
+usterką do naprawienia, natomiast dla widza, który nie zna jego przyczyny, może stać się obrazem
+wymagającym odczytania. W animacji rysunkowej podobnie działa drgająca linia: animator wie, skąd się
+bierze, a widz odbiera ją jako cechę rysunku, jego „życie”. O tym, czy błąd zostanie zauważony
+i zinterpretowany, decyduje więc w dużej mierze wiedza, a raczej niewiedza odbiorcy na temat procesu,
+który doprowadził do jego powstania.
 
 ## 1.2. Glitch, który odsłania medium
 
@@ -46,10 +47,11 @@ warstwę interpretacyjną obrazu.
 
 Najmocniej działa w tym względzie właśnie glitch. Według autorki pozwala on „zajrzeć w zwykle zakryty
 język maszyny” i zamiast podtrzymywać złudzenie sprawnie działającego interfejsu, „chwyta maszynę
-w chwili, gdy sama się odsłania”[^6]. Menkman zastrzega jednak, że jest to doświadczenie chwilowe.
-Pierwsze zetknięcie z glitchem odbierane jest jako szok i utrata kontroli, jednak gdy błąd zostanie
-nazwany i zrozumiany, przestaje zaskakiwać i staje się jednym z możliwych trybów działania
-urządzenia[^7].
+w chwili, gdy sama się odsłania”[^6]. Autorka zaznacza jednak, że takie odsłonięcie ma charakter chwilowy[^7]. Dobrze widać to na
+przykładzie datamoshingu: efekt, który jeszcze kilkanaście lat temu zaskakiwał widzów płynnym
+przenikaniem się obrazów, dziś jest dostępny jako gotowa wtyczka do programów montażowych. Błąd,
+który raz został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kolejnym efektem
+do wyboru.
 
 Ta obserwacja stanowi punkt wyjścia dla pytania, które towarzyszy całej mojej pracy. Współczesne
 narzędzia generatywne, w tym modele tworzące ruchomy obraz, działają w dużej mierze na zasadzie czarnej
@@ -79,6 +81,15 @@ podaję w tłumaczeniu własnym.
 [^8]: Ibidem, s. 11.
 
 ---
+
+### Kontrola powielania tekstu źródłowego (2026-11-22)
+| Fragment | Status |
+|---|---|
+| definicja glitchu (s. 9), awaria/glitch (s. 27), „nie udaje mu się zniknąć” (s. 14), „zakryty język maszyny” (s. 29–30), „odciski palców” (s. 11) | cytaty w cudzysłowie z przypisem |
+| „przezroczyste” medium (s. 14) | jedno słowo-pojęcie w cudzysłowie + przypis, reszta zdania własna |
+| opis bug report / ignorowanie / interpretacja (s. 27) | **usunięty** — był bliską parafrazą; zastąpiony własnym wnioskiem z przykładem z animacji (drgająca linia) |
+| szok → nazwanie → „nowy tryb” (s. 29–31) | **usunięty** — był bliską parafrazą; zastąpiony jednozdaniowym odwołaniem + własnym przykładem (datamoshing jako wtyczka) |
+| czarna skrzynka, rozszerzenie metafory odcisku | własna interpretacja, oznaczona jako moja |
 
 ### Co zmieniło się względem v1
 - Otwarcie w Twoim schemacie: zdanie o przedmiocie → „Aby w pełni zrozumieć…, podejmę się…” → „Oprę się…”.

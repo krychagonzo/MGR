@@ -53,6 +53,11 @@ wspolne/
 ## Zasady rzetelności (plagiat, AI)
 - Każdy cudzy fragment dosłowny: w cudzysłowie + przypis ze stroną; parafraza: własne sformułowanie + przypis.
 - Cytaty z tekstów obcojęzycznych w tłumaczeniu własnym (oznaczonym w przypisie); unikać długich bloków cytatów.
+- Nie powielamy tekstu źródeł: żadnych zdań „jak w książce” ani bliskich parafraz (przetłumaczonego zdania
+  po zdaniu). Wiedzę ze źródła przetwarzamy na własne rozumowanie, przykłady (najlepiej z animacji) i wnioski;
+  dosłowne sformułowania tylko jako oznaczony cytat, gdy jest potrzebny.
+- Przy każdym fragmencie Claude sprawdza go z tekstem źródła (notatki z oryginalnymi cytatami) i dopisuje
+  na końcu szkicu tabelę „Kontrola powielania”: co jest cytatem, co własnym wnioskiem, co zostało przepisane.
 - Autor pisze pracę i odpowiada za nią; Claude jest asystentem i źródłem inspiracji: dostarcza materiały
   (punkty argumentacji, cytaty ze stronami, pytania, kontrargumenty) oraz pisze robocze fragmenty tekstu
   w stylu autora (profil stylu: `praca_naukowa/styl_autora/profil_stylu.md` — stosować przy każdym fragmencie), które autor przegląda i poprawia.
