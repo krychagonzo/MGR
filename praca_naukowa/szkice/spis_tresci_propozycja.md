@@ -44,7 +44,7 @@ Lektury z `praca_naukowa/wazne_lektury/TOP6_lektury.md`: [M] Mihailova, [F] Fran
 *Przykłady:* czołówka *Secret Invasion* (2023), Agnieszka Polska *The Book of Flowers* (2023)
 
 ## Rozdział 5. Czarna skrzynka — opis własnego filmu (ok. 4 s.)
-5.1. Koncepcja: kostka karmiona zwierzeniami
+5.1. Koncepcja: kostka, która uczy się na podstawie tego, co zastaje
 5.2. Degradacja medium jako narracja (dźwięk, kolor, klatkaż, głębia)
 5.3. *Czarny kwadrat* Malewicza: koniec, ikona, zero formy
 5.4. Technika: zestawienie ręki i maszyny w praktyce

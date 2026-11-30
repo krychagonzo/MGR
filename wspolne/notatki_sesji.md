@@ -83,3 +83,9 @@
   8 filarów z tabelami tekstów, linię argumentu, 3 konspekty (rekomendacja B, ok. 30 stron), 5 studiów przypadku,
   12 slajdów z treścią, 20 korekt, listę weryfikacji i 10 lektur priorytetowych.
 - Cytaty niesprawdzone w oryginałach — do weryfikacji przed pisaniem.
+
+## 2026-11-30 — prezentacja 30 min + korekta konceptu
+- Prezentacja (14 slajdów, struktura autora: pomysł → impuls → teoria → praktyka → technologia):
+  praca_naukowa/prezentacja/prezentacja_mgr.pptx, tekst w notatkach prelegenta i w tekst_i_notatki.md.
+- **Korekta konceptu filmu (autor):** NIE zwierzenia. Kostka rośnie w reakcji na ludzkie zachowania — uczy się
+  na podstawie tego, co zastaje. Starsze notatki/raporty mówiące o zwierzeniach są nieaktualne w tym punkcie.

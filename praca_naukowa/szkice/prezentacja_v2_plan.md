@@ -16,7 +16,7 @@ Proponowana kolejność: pomysł → teoria → praktyka (film jako odpowiedź n
 | 6 | Teoria: książki | Menkman (glitch odsłania medium), Frank (ślady pracy w animacji), Flusser (aparat jako czarna skrzynka), Steyerl (obraz jako średnia), Mihailova (błąd AI w animacji), Virilio (wypadek wpisany w technologię) | okładki 4–6 książek + po jednym zdaniu |
 | 7 | Teza | błąd ręki = ślad obecności; błąd technologii = wypadek nośnika; błąd AI = ślad nieobecności | trzy kolumny |
 | 8 | Referencje i inspiracje | **do uzupełnienia przez autora** (np. ref01 skan głowy, ref02 łąka glitch, Malewicz, polska szkoła plakatu) | moodboard |
-| 9 | Część praktyczna: idea | czarna skrzynka karmiona ludzkimi zwierzeniami; komentarz o reprodukcji: spuścizna ludzka zestawiona z pseudoludzką; uśrednianie wyniku | kadry/szkice storyboardu |
+| 9 | Część praktyczna: idea | kostka uczy się na podstawie tego, co zastaje, rośnie w reakcji na ludzkie zachowania; komentarz o reprodukcji: spuścizna ludzka zestawiona z pseudoludzką; uśrednianie wyniku | kadry/szkice storyboardu |
 | 10 | Część praktyczna: degradacja | kostka odbiera filmowi dźwięk, kolor, klatkaż, głębię → zero-jedynkowość → *Czarny kwadrat* Malewicza (koniec, ikona, „zero formy”) | sekwencja redukcji w 4–5 kadrach |
 | 11 | Technologia i narzędzia | ręka vs maszyna w samej technice: skan 3D deformowany w Blenderze, skaner płaski, pixel stretch, rysunek; błąd prawdziwy vs zaprojektowany | testy techniczne |
 | 12 | Podsumowanie / pytania | co dalej, harmonogram | — |

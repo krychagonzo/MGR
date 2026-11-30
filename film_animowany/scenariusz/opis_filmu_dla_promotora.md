@@ -17,10 +17,8 @@ Film otwierają spokojne, statyczne ujęcia codzienności: blok mieszkalny, poru
 badmintona na tle nieba odbijana przez dzieci poza kadrem, przejeżdżający pociąg jako obraz toczącego się życia.
 
 Kamera podąża potem za człowiekiem, który wchodzi do sterylnego pomieszczenia. Na postumencie stoi mała czarna
-kostka. Na początku są to spotkania badawcze: człowiek obserwuje i notuje. Z czasem przechodzą w spotkania
-intymne. Ludzie przychodzą do kostki ze swoimi problemami, zwierzają się jej, a ona staje się dla nich
-rodzajem powiernika czy psychologa. Kostka karmi się ludzkim głosem, emocjami i doświadczeniem, więc rośnie.
-Ludzie zaczynają się od niej uzależniać.
+kostka. Człowiek obserwuje ją i notuje. Kostka uczy się na podstawie tego, co zastaje, i rośnie w reakcji
+na ludzkie zachowania.
 
 W pewnym momencie kostka przestaje mieścić się w przestrzeni, w której ją trzymano, i zaczyna pochłaniać świat.
 Nie chcę pokazywać makabry. Wiele dzieje się w domyśle i poza kadrem. Pochłanianie chcę pokazać w ujęciach

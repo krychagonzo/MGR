@@ -118,7 +118,7 @@ Na tym etapie mam roboczą tezę. Błąd ręki jest śladem obecności, bo ktoś
 
 <!-- Slide number: 9 -->
 Część praktyczna: film animowany
-Czarna kostka, która karmi się ludźmi
+Czarna kostka, która uczy się od ludzi
 9
 
 ### Notes:
@@ -126,15 +126,15 @@ Przechodzę do części praktycznej, czyli filmu animowanego.
 
 <!-- Slide number: 10 -->
 Zarys filmu
-Czarna kostka to czarna skrzynka: ludzie przychodzą do niej ze swoimi problemami i zwierzają się jej.
+Czarna kostka to czarna skrzynka: uczy się na podstawie tego, co zastaje.
 
-Kostka karmi się głosem, emocjami i doświadczeniem — rośnie.
+Rośnie w reakcji na ludzkie zachowania.
 
-Oddaje to, co dostała, ale uśrednione: ludzka spuścizna zestawiona z pseudoludzką.
+Oddaje to, czego się nauczyła, ale uśrednione: ludzka spuścizna zestawiona z pseudoludzką.
 10
 
 ### Notes:
-Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Ludzie przychodzą do niej ze swoimi problemami i zwierzają się jej, a ona pełni dla nich rolę powiernika, prawie psychologa. Kostka karmi się ludzkim głosem, emocjami i doświadczeniem, i rośnie, a ludzie zaczynają się od niej uzależniać. To dla mnie komentarz o reprodukcji: kostka oddaje to, co dostała, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co pielęgnujemy, a co w końcu nas przerasta.
+Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Kostka uczy się na podstawie tego, co zastaje wokół siebie, i rośnie w reakcji na ludzkie zachowania. Im więcej od nas bierze, tym jest większa. To dla mnie komentarz o reprodukcji: kostka oddaje to, czego się nauczyła, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co sami rozwijamy, a co w końcu nas przerasta.
 
 <!-- Slide number: 11 -->
 Kluczowe momenty
@@ -151,7 +151,7 @@ Pochłanianie
 Redukcja medium
 Czarny kwadrat
 blok, huśtawki, lotka, pociąg
-notowanie, zwierzenia
+obserwacja, notowanie
 przerasta przestrzeń
 symboliczne ujęcia
 dźwięk, kolor, klatkaż, głębia
@@ -160,7 +160,7 @@ Makabra i śmierć postaci — poza kadrem. Pochłanianie pokazane symbolicznie,
 11
 
 ### Notes:
-Film ma kilka kluczowych momentów. Zaczyna się od spokojnych, statycznych ujęć codzienności: blok mieszkalny, poruszające się huśtawki, lotka do badmintona odbijana przez dzieci poza kadrem, przejeżdżający pociąg. Potem kamera prowadzi nas za człowiekiem do sterylnego pomieszczenia, w którym na postumencie stoi mała czarna kostka. Najpierw są to spotkania badawcze, notowanie, a potem coraz bardziej intymne zwierzenia. Kostka rośnie i w końcu przerasta przestrzeń, w której ją trzymano. Pochłanianie świata chcę pokazać symbolicznie, w duchu polskiej szkoły plakatu, na przykład jako grę w badmintona przez drut kolczasty na granicy. Nie chcę pokazywać makabry, dużo dzieje się w domyśle i poza kadrem. Następnie kostka zaczyna odbierać filmowi kolejne warstwy: dźwięk, kolor, płynność ruchu i głębię. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni.
+Film ma kilka kluczowych momentów. Zaczyna się od spokojnych, statycznych ujęć codzienności: blok mieszkalny, poruszające się huśtawki, lotka do badmintona odbijana przez dzieci poza kadrem, przejeżdżający pociąg. Potem kamera prowadzi nas za człowiekiem do sterylnego pomieszczenia, w którym na postumencie stoi mała czarna kostka. Człowiek obserwuje ją i coś notuje. Kostka uczy się z tego, co zastaje, rośnie w reakcji na ludzkie zachowania i w końcu przerasta przestrzeń, w której ją trzymano. Pochłanianie świata chcę pokazać symbolicznie, w duchu polskiej szkoły plakatu, na przykład jako grę w badmintona przez drut kolczasty na granicy. Nie chcę pokazywać makabry, dużo dzieje się w domyśle i poza kadrem. Następnie kostka zaczyna odbierać filmowi kolejne warstwy: dźwięk, kolor, płynność ruchu i głębię. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni.
 
 <!-- Slide number: 12 -->
 Dwie części: realna i redukcyjna

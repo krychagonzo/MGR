@@ -4,8 +4,7 @@ Na podstawie: opis filmu dla promotora, monolog z 12.10 i przemyślenia autora z
 [I] = przemyślenia autora; [Z] = fakt ze źródła; [P] = propozycja Claude'a do decyzji autora.
 
 ## Slajd 5.1. Idea filmu (ok. 2 min)
-- **Czarna skrzynka jako kostka:** ludzie przychodzą do niej ze swoimi problemami, zwierzają się jej;
-  kostka karmi się ludzkim głosem, emocjami i doświadczeniem, więc rośnie. Ludzie się od niej uzależniają [I].
+- **Czarna skrzynka jako kostka:** kostka uczy się na podstawie tego, co zastaje, i rośnie w reakcji na ludzkie zachowania [I, korekta autora 2026-11-30].
 - **Komentarz o reprodukcji:** zestawienie spuścizny ludzkiej z pseudoludzką — kostka oddaje to, co dostała,
   ale uśrednione [I]. Teoria: obraz AI jako średnia (Steyerl, „Mean Images”) [Z].
 - **Kierunek:** dążenie do zero-jedynkowości — na końcu czerń i biel, *Czarny kwadrat* Malewicza [I].
