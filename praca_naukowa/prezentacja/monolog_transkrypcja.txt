@@ -1,0 +1,148 @@
+[00:01] OK.
+[00:03] Dzień dobry wszystkim.
+[00:07] To jest monolog, który jest reprezentacją prezentacji, którą będę prezentował na najbliższych zajęciach.
+[00:20] I
+[00:24] tak, przejdźmy w takim razie do
+[00:28] samej prezentacji.
+[00:31] Więc tak.
+[00:39] Estetyka błędów animacji, ślad ręki, a ślad maszyny.
+[00:48] Tak będzie się nazywała moja praca teoretyczna.
+[00:54] Teraz w ogóle nie wiem czy część praktyczna również ma posiadać tą nazwę czy nie.
+[01:02] Część praktyczna jest nazwana nowe dzieło.
+[01:13] Może zacznę od impulsów.
+[01:17] Impulsem przede wszystkim do wzięcia się za ten temat jest sztuczna inteligencja.
+[01:26] Jest to co prawda bardzo głośny temat w tych czasach.
+[01:31] Wiem o tym, ale tematem tak bardzo się zainteresowałem, że nie jestem w stanie
+[01:48] zrobić coś innego. Nie chciałbym tego robić.
+[01:52] Po prostu zainteresowałem się tym i będę pisał na ten temat.
+[01:56] Oczywiście będę zestawiał go
+[02:01] właśnie z innymi technologiami.
+[02:04] No właśnie, bo początkowo sztuczna inteligencja była dla mnie czymś,
+[02:13] co nie do końca uważałem za za dobro.
+[02:19] Było to coś, które na coś, co na początku zrobiło wielki, wielki boom.
+[02:25] Natomiast nie było to coś, co rzeczywiście uważałem, że może
+[02:30] wyręczyć postać ludzką osobę odpowiedzialną za jakąś rzecz.
+[02:37] Sztuczna inteligencja była w tamtych czasach jeszcze w powijakach, kiedy tak myślałem.
+[02:45] Rewolucja nastąpiła wraz z wejściem modelu od Google.
+[02:51] Wraz z wejściem modelu od Google.
+[02:55] VEO 3, podajże, albo 2. Mniejsza.
+[03:03] Wraz z wejściem tego modelu, był to model do generacji wideo,
+[03:08] ja miałem pewne obawy, co z moją przeszłością.
+[03:15] Przez bardzo długi okres pracowem jako 3D designer,
+[03:27] jako gość, który robi animacje 3D dla różnych firm, głównie z branży beauty.
+[03:36] Ze względu na to, że VEO 3, albo 1, albo nie, ale 2,
+[03:45] wypuściło reklamówkę, taką jakby zapowiedź tego modelu,
+[03:52] która była w ogóle przekosmiczna.
+[03:57] Ona zapewniała takie rezultaty, które na tamten moment były niewyobrażalnie dobre.
+[04:11] Wraz z wejściem, wypuszczeniem reklamówki, tego takiego wideo, które pokazywało ten model,
+[04:23] było to dla mnie coś, co właściwie uważałem za pewnik, że to idzie w tą stronę,
+[04:34] że za niedługo moje kompetencje, które zdobywałem na przestrzeni kilku lat,
+[04:41] nie będą już tak wartościowe, na rynku pracy być może.
+[04:46] Ale wraz z tym zacząłem się również tym coraz bardziej interesować.
+[04:56] Zrozumiałem, że to do końca nie jest tak, jak producenci zapowiadają.
+[05:06] To co pierwotnie miało tworzyć obraz, który jest właściwie,
+[05:13] nie do rozróżnienia niż jakiś film aktorski, to tak nie było.
+[05:20] Ja zacząłem się wdrażać w te kwestie i zdecydowanie nie było tak, jak to zapowiadali.
+[05:29] Rezultat nie były tak dobre.
+[05:33] Co mnie trochę może nie ucieszyło, na tamten moment uważałem,
+[05:39] że może po prostu nie potrafię.
+[05:43] Wraz z nabywaniem doświadczenia w tych kwestiach zacząłem uważać,
+[05:51] że to narzędzie jest naprawdę super, że oczywiście nie jest to coś,
+[06:01] co jest w stanie wyręczyć ludzką rękę.
+[06:04] Coś, co w stanie zastąpić człowieka po prostu.
+[06:10] Nie uważałem tak i do teraz tak nie uważam.
+[06:14] Natomiast jest to moim zdaniem na ten moment świetne narzędzie, które należy używać.
+[06:23] Zgodnie oczywiście ze sobą i z tym, co się dzieje.
+[06:30] Zgodnie ze samym sobą i z tym, co chcemy uzyskać.
+[06:41] Dla mnie stanowi to wielką pomoc w niektórych kwestiach.
+[06:46] Również ze sztucznej inteligencji.
+[06:49] Powiem otwarcie, że będę korzystał.
+[06:53] Może lepiej tego nie mówić. Mniejsza.
+[06:57] Więc była to dla mnie bardzo ucząca rzecz.
+[07:09] Można powiedzieć.
+[07:13] Więc tak, muszę pomyśleć co powiedzieć.
+[07:27] Była to dla mnie na tyle ucząca rzecz, że zrozumiałem,
+[07:30] co można z nią zrobić, a czego nie można, w czym jest dobra, w czym nie.
+[07:38] Wraz z nabywaniem doświadczenia również zrozumiałem, gdzie są błędy w tym wszystkim.
+[07:55] Jak to wszystko, może nie, że działa, bo do tej pory nie wiem jak to działa.
+[08:05] Znaczy ja wiem po myślnikach, ale nie jest to tak, że jestem zagłębiony w cały proces.
+[08:14] Wiem mniej więcej, ale nadal jest to właśnie czarna skrzynka.
+[08:22] Co również znajduje odzwierciedlenie w mojej pracy praktycznej.
+[08:28] Natomiast w pracy teoretycznej powołując się na książkę pani Menkman, również będę o tym wspominał.
+[08:39] Praca teoretyczna, właśnie.
+[08:45] Praca teoretyczna, w pracy teoretycznej będę najprawdopodobniej robił po prostu,
+[08:55] będę zagłębiał się w temat estetyki błędu w animacji.
+[09:01] Bo właśnie wraz z postępem mojego doświadczenia zrozumiałem też, jakie błędy robi sztuczna inteligencja.
+[09:13] I oczywiście przy tworzeniu ruchomego obrazu, tak jak każde inne medium, potrafi zrobić jakiś błąd.
+[09:25] Na przestrzeni lat, zaczynając od bardziej analogowych form, gdzie błąd wynikał z pomyłki człowieka, być może zaniedbania człowieka,
+[09:39] przechodząc przez już takie bardziej technologiczne kwestie jak taśma, rysa, przechodząc dalej do chociażby kompresji wideo, czyli data machine'u, przechodząc do właśnie sztucznej inteligencji.
+[10:00] Ja to będę chciał właśnie przeprowadzić od trochę takich starszych lat do teraźniejszości, gdzie teraźniejszością jest sztuczna inteligencja.
+[10:11] Oczywiście nie mówię o tym w taki sposób, że teraz tylko jest sztuczna inteligencja i nie ma nic poza tym.
+[10:19] Raczej chodzi mi o to, żeby też to jakoś chronologicznie rozłożyć i zacząć od właśnie tego błędu ludzkiego w animacji, czyli od właśnie może chociażby tej migającej kreski,
+[10:42] ze względu na to, że klatki były rysowane odręcznie, co prawda z kalki, ale nadal można było zauważyć pewne drgania, co dawało w dzisiejszych czasach, myślę tak jak wiele innych osób, myśli, że jest to efekt, który jest świetny.
+[11:05] Natomiast w tamtych czasach oni chcieli dążyć do tego, aby ta kreska była coraz to bardziej sztywna, aby to skręcało bardziej w taką wygłaskaną formę, która być może na tamten moment lepiej się sprzedawała.
+[11:33] Nie można zapomnieć o tym, że oprócz tej wartości artystycznej w parze musi iść pewnego rodzaju zdanie tłumu. Były to wielkie firmy, które robiły filmy i one wyznaczały pewnego rodzaju kierunek.
+[11:50] Tak, przechodząc dalej, wychodząc trochę za samą animację jako taką rysunkową, również jest sama taśma, błąd w taśmie, coś co było również błędem nieoczekiwanym lub oczekiwanym.
+[12:14] Błędem, który w pewien sposób odsłaniało medium, dochodząc do sztucznej inteligencji chociażby, która również odsłania medium, to wszystko będzie zapisane.
+[12:35] Nie wiem czy o tym nowym medium wspominać już teraz. Może nie, może tak.
+[12:51] Wspominając o tej czarnej skrzynce, o której będę wspominał w pracy teoretycznej, będę również wspominał o niej właśnie w pracy praktycznej.
+[13:09] Nie będę wspominał, ale koncepcja czarnej skrzynki stanowi w moim filmie analogię do czarnej bryły, która będzie odpowiadała za nowoczesną spuściznę artystyczną.
+[13:31] Będzie ona wkomponowana w taką tkankę miejską, w park wraz z innymi rzeźbami, które będą poniekąd przedstawiały tą spuściznę dawną, klasyczne, rzemiosło itd.
+[13:59] No i właśnie, pokazanie kontrastu jest dla mnie bardzo ważne, ponieważ film będzie opierał się lekko na kontrastach. Ja sam film dzielę na dwie części.
+[14:29] Natomiast z perspektywy widzenia nie będzie to istotne, a nawet wolałbym, żeby nie było, ponieważ chciałbym, aby dwie części bardzo płynnie przeszły w siebie.
+[14:42] Chciałbym, aby właśnie pierwsza część była tylko i wyłącznie takim odzwierciedleniem realiów. Oczywiście nie będzie to możliwe z względu na technologię, którą używam właśnie.
+[15:02] I aby zachować to spójne przejście, uważam, że najlepiej jest to zrobić. I tak sobie zdecydowałem, żeby zrobić to w CGI, czyli w grafice komputerowo wygenerowanej.
+[15:21] Nie mówię tu AI, mówię tu po prostu o renderingu, czyli o programach 3D, robienie w nich wszelkiej scenografii, ruchu.
+[15:33] I tam chciałbym osadzić pierwszą część, upodamniając ją coraz bardziej do tego realistycznego wydźwięku.
+[15:48] Chciałbym, żeby to tak było, natomiast też zdaję sobie sprawę z niemożliwości niektórych.
+[15:56] Ponieważ, tak jak ujęcia, w których widzimy miasto, które jest pozbawione ludzi, tak w przypadku miasta, które jest pełnych ludzi, totalnie się odwraca obraz.
+[16:24] Ja mam wrażenie, że bardzo łatwo jest zrobić, może inaczej. Ja uważam, że ciężko jest uzyskać po prostu efekt realizmu wtedy, kiedy ludzie są w kadrze.
+[17:00] Bo właśnie ten ruch ludzki, tekstura człowieka i ubrania, chociażby to wszystko, jest możliwe do wykonania, ale przez wielkie studia.
+[17:15] Ja jestem osobą, która sama działa nad filmem, więc nie będę w stanie zrobić tego najprawdopodobniej tak, jak bym tego oczekiwał.
+[17:29] Natomiast będę chciał się zbliżyć jak najbardziej do takiego efektu.
+[17:34] Więc jest to dla mnie takie otwarte wyzwanie. Tak samo jak druga sama część, ona też jest dla mnie wyzwaniem.
+[17:44] Ze względu na to, że druga część będzie opierała się na degradacji obrazu, aż do zero-jedynkowego obrazu, można powiedzieć do czerni i bieli.
+[17:56] Chciałbym zagrać tą kostką w taki sposób, aby ona degradowała poniekąd świat do czerni i bieli, do zero i jeden.
+[18:19] W jaki sposób ona będzie się powiększała, początkowo stanowiąca jeden z wielu rzeźb, monumentów, czegokolwiek.
+[18:35] Kostka, czarna kostka będzie się powiększała ze względu na jej przeznaczenie.
+[18:43] Jest to analogia do czarnej skrzynki, do czegoś nieznanego i do samej nazwy czarnej skrzynki, która nie wiadomo do końca czym jest.
+[18:58] Znamy wejście, znamy wyjście, ale nie znamy środka.
+[19:05] Wyjściem w tym wypadku będzie obraz poza kostką.
+[19:14] Czyli obraz jaki jest w zestawieniu z tą kostką.
+[19:21] To jest ciężka koncepcja, mam wrażenie, ciężko mi ją wytłumaczyć, zdecydowanie łatwiej mi by było ją pokazać.
+[19:26] Chodzi mi o to, żeby degradować obraz do zero i jeden.
+[19:33] Za pośrednictwem tej kostki, powiększania jej i estetyki błędu.
+[19:39] No właśnie, bo to też będzie bardzo istotny element w tym filmie.
+[19:43] Chciałbym aby ta estetyka błędu była poniekąd częścią narracji i dopełnieniem tego całego konceptu.
+[19:52] Bo niejako kostka, która nie wiadomo czym jest w środku i jakie procesy w niej są jest pewną zagadką.
+[20:11] Ale znamy input, znamy output. Inputem jest wszystko co jest zastane.
+[20:19] No i ta czarna kostka właściwie bez inputu nie będzie miała outputu.
+[20:26] Chodzi o to, że ona musi być czymś można powiedzieć kolokwialnie nakarmiona.
+[20:31] I ona będzie jadła całość filmu.
+[20:42] Całość zaprezentowanego urywka świata w filmie.
+[20:48] Oraz również będzie jadła samo medium jakim jest animacja.
+[20:58] Mówię tutaj o tym, że to jest na tyle otwarte pole, że chciałbym również wpływać na samo medium.
+[21:07] Czyli mój własny film, czyli klatkarz, czyli kolor, czyli poniekąd jakość, czyli muzykę, czyli aspekt ratio.
+[21:26] Więc tak, to by była koncepcja mniej więcej tego filmu bez jakichś głębszych wejść w to.
+[21:50] Co jest istotne, ta zero-jedynkowość, ona będzie poniekąd reprezentacją również obrazu Malewicza.
+[22:03] Czarny kwadrat na białym tle. Chciałbym doprowadzić do tego, że ten obraz zamknie ten film.
+[22:13] Również poniekąd stanowią klamrę dla pierwszych ujęć filmu, ponieważ tam kostka, czyli ten czarny kwadrat,
+[22:26] w takiej perspektywie z góry rzucając po prostu kamerę na tę kostkę od góry, ona będzie stanowiła pewnego rodzaju reprezentację tego obrazu,
+[22:40] ale w bardziej naturalnej formie. Czyli jest to już jeszcze, jak na początek filmu,
+[22:49] czarna kostka z góry ujęta, więc czarny kwadrat na trawniku, czyli na czymś można powiedzieć naturalnym, wiem, że to CGI, reprezentacja itd.,
+[23:06] ale są pewne rzeczy, które coś kosztują czegoś.
+[23:15] To będzie stanowiło pewnego rodzaju klamrę. No i też wydaje mi się, że będzie to takie ładne zakończenia, bardzo znaczeniowe i spinało by się to wszystko w całość.
+[23:32] Przejdźmy może do teraz części jeszcze technologicznej. Ja to tak sobie nazwałem, ale tak jak mówiłem, będzie to dla mnie duże wyzwanie na tle technologicznym, można powiedzieć,
+[23:52] bo w zależności od tego, nawet na tą drugą część mam kilka pomysłów, ale one są jeszcze takie do rozbrojenia. One jeszcze potrzebują na pewno mojej opieki.
+[24:07] Nie wiadomo czy one w ogóle zaistnieją, ale powiem tak, druga część jest bardzo w rozsypce. Nie do końca wiem, co tam wrzucić, czego nie wrzucać.
+[24:19] To jest jeszcze w procesie i najprawdopodobniej będę freestylował, jeżeli o to chodzi. Ale tak, druga część, to jak pierwsza część jest dla mnie po prostu wyzwaniem, żeby doprowadzić do jak największego realizmu,
+[24:42] to przekłada się na bardzo duże zapotrzebowanie nowej technologii, jak dla mnie. No bo tak, pomieniając fakt samego programu, którego będę używał, jest to Blender,
+[25:05] ale jest bardzo dużo pobocznych narzędzi, które będę musiał wykorzystywać. W niektórych wypadkach są to narzędzie w oparciu o sztuczną inteligencję. Mowa tutaj chociażby o narzędziach do tworzenia postaci,
+[25:26] żeby, tak, ze względu na to, że będzie bardzo dużo tych postaci, aktualne adony, które posiadam i nie są, lub adony, które nie są drogie, nie zapewniają mi takich postaci ludzkich, jakich bym oczekiwał, jeżeli chodzi o realizm.
+[25:47] Po prostu są za słabe, więc nie mogę korzystać z gotowych adonów, nie mogę korzystać z gotowych presetów, tych darmowych, bo one są za słabe.
+[26:01] Ja będę musiał ewentualnie zapłacić albo właśnie wykorzystać narzędzia. Ja na podstawie informacji znalezionych w internecie oraz mojej mocy obliczeniowej stworzyłem taki workflow, który jest odpowiedzialny za zamienianie zdjęć na dosyć OK siatkę, która może mi posłużyć za model 3D do zanimowania.
+[26:31] Przechodząc dalej, żeby tutaj nie zanudzać aż tak, chociażby wykorzystanie MCP serwerów Cloda, z Cloda, MCP serwerów narzędzi, programów, których wcześniej nie byłem w stanie opanować,
+[26:56] ponieważ brakuje mi czasu lub chęci w tych czasach poznając sam interfejs i mniej więcej jak to powinno działać, jak powinno chodzić. Jesteś w stanie zrobić naprawdę wiele rzeczy,
+[27:16] zgodne do MCP serwerów, które w połączeniu z Clodem tworzy się coś, co wcześniej nie zrobiłbyś sam. Czyli jest to poniekąd taki asystent do prowadzenia projektu w danym programie.
+[27:39] Ja go będę wykorzystywał chociażby w Tarz Designersze. Jest taki program proceduralny, można powiedzieć, który odpowiada za generatywną obrazek.
+[28:04] Często można nie wiem co o tej technologii powiedzieć.
