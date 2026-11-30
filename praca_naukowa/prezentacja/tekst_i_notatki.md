@@ -118,23 +118,23 @@ Na tym etapie mam roboczą tezę. Błąd ręki jest śladem obecności, bo ktoś
 
 <!-- Slide number: 9 -->
 Część praktyczna: film animowany
-Czarna kostka, która uczy się od ludzi
+Nowe dzieło — czarna kostka, która uczy się od ludzi
 9
 
 ### Notes:
-Przechodzę do części praktycznej, czyli filmu animowanego.
+Przechodzę do części praktycznej, czyli filmu animowanego, który nosi tytuł Nowe dzieło.
 
 <!-- Slide number: 10 -->
 Zarys filmu
-Czarna kostka to czarna skrzynka: uczy się na podstawie tego, co zastaje.
+Czarna kostka to czarna skrzynka: nowa rzeźba w parku, wśród architektury i rzeźb dawnych epok.
 
-Rośnie w reakcji na ludzkie zachowania.
+Uczy się z tego, co zastaje, i rośnie w reakcji na ludzkie zachowania.
 
-Oddaje to, czego się nauczyła, ale uśrednione: ludzka spuścizna zestawiona z pseudoludzką.
+Wejście to wszystko, co zastane. Kostka zjada świat filmu i samo medium.
 10
 
 ### Notes:
-Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Kostka uczy się na podstawie tego, co zastaje wokół siebie, i rośnie w reakcji na ludzkie zachowania. Im więcej od nas bierze, tym jest większa. To dla mnie komentarz o reprodukcji: kostka oddaje to, czego się nauczyła, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co sami rozwijamy, a co w końcu nas przerasta.
+Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Stoi w parku na Starym Mieście, gdzie przetrwała dawna architektura, wśród klasycznych rzeźb. Architektura i rzeźby to ludzka spuścizna, a kostka jest nową, współczesną rzeźbą, która stoi z nimi w kontraście. Znamy jej wejście i wyjście, ale nie wiemy, co dzieje się w środku. Wejściem jest wszystko, co zastane. Kostka uczy się z tego i rośnie w reakcji na ludzkie zachowania. Mówiąc kolokwialnie, musi zostać nakarmiona: zjada świat przedstawiony w filmie, a w końcu także samo medium, czyli mój film. Wyjściem jest obraz, który zostaje po niej. To dla mnie komentarz o reprodukcji: kostka oddaje to, czego się nauczyła, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co sami rozwijamy, a co w końcu nas przerasta.
 
 <!-- Slide number: 11 -->
 Kluczowe momenty
@@ -144,23 +144,23 @@ Kluczowe momenty
 4
 5
 6
-Codzienność
-Pokój i mała kostka
+Park
+Ludzie i kostka
 Kostka rośnie
 Pochłanianie
 Redukcja medium
 Czarny kwadrat
-blok, huśtawki, lotka, pociąg
-obserwacja, notowanie
-przerasta przestrzeń
-symboliczne ujęcia
-dźwięk, kolor, klatkaż, głębia
+stare miasto, rzeźby, kostka wśród nich
+zdjęcia, zabawa, miłość, smutek
+uczy się z zastanego
+zjada świat filmu
+klatkaż, kolor, dźwięk, kadr
 człowiek wędruje po czerni
-Makabra i śmierć postaci — poza kadrem. Pochłanianie pokazane symbolicznie, w duchu polskiej szkoły plakatu.
+Klamra: pierwsze ujęcie z góry to czarna kostka na trawniku, ostatnie to Czarny kwadrat Malewicza.
 11
 
 ### Notes:
-Film ma kilka kluczowych momentów. Zaczyna się od spokojnych, statycznych ujęć codzienności: blok mieszkalny, poruszające się huśtawki, lotka do badmintona odbijana przez dzieci poza kadrem, przejeżdżający pociąg. Potem kamera prowadzi nas za człowiekiem do sterylnego pomieszczenia, w którym na postumencie stoi mała czarna kostka. Człowiek obserwuje ją i coś notuje. Kostka uczy się z tego, co zastaje, rośnie w reakcji na ludzkie zachowania i w końcu przerasta przestrzeń, w której ją trzymano. Pochłanianie świata chcę pokazać symbolicznie, w duchu polskiej szkoły plakatu, na przykład jako grę w badmintona przez drut kolczasty na granicy. Nie chcę pokazywać makabry, dużo dzieje się w domyśle i poza kadrem. Następnie kostka zaczyna odbierać filmowi kolejne warstwy: dźwięk, kolor, płynność ruchu i głębię. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni.
+Film ma kilka kluczowych momentów. Zaczyna się ujęciem z góry: czarna kostka na trawniku wygląda jak czarny kwadrat, tylko w naturalnej scenerii. Akcja początkowa dzieje się w parku na Starym Mieście, wśród dawnej architektury i rzeźb. Wokół kostki toczy się życie: dzieci robią zdjęcia i wchodzą na nią, ktoś się przy niej zwierza, są sceny miłosne, załamania, chwile smutne i wesołe. Kostka uczy się z tego wszystkiego i rośnie, aż przerasta park. Potem zaczyna pochłaniać świat filmu, a w końcu samo medium: odbiera mu klatkaż, kolor, dźwięk, jakość i proporcje kadru. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni. Pierwsze i ostatnie ujęcie tworzą więc klamrę: od kostki na trawie do Czarnego kwadratu.
 
 <!-- Slide number: 12 -->
 Dwie części: realna i redukcyjna

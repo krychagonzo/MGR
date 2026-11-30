@@ -1,6 +1,6 @@
 # Opis filmu dla promotora części praktycznej (2026-10-13)
 
-**Tytuł roboczy:** *Czarna skrzynka*
+**Tytuł:** *Nowe dzieło*
 **Forma:** krótki metraż animowany, bez dialogów, technika mieszana
 
 ## Idea
@@ -13,22 +13,23 @@ technologia, ale też uzależnienie czy jakikolwiek problem, który z czasem sta
 
 ## Przebieg filmu
 
-Film otwierają spokojne, statyczne ujęcia codzienności: blok mieszkalny, poruszające się huśtawki, lotka do
-badmintona na tle nieba odbijana przez dzieci poza kadrem, przejeżdżający pociąg jako obraz toczącego się życia.
+Film otwiera ujęcie z góry: czarna kostka na trawniku wygląda jak czarny kwadrat, tylko osadzony w naturalnej
+scenerii. Początkowa akcja rozgrywa się w parku, który jest częścią tkanki Starego Miasta. Przetrwała tam dawna
+architektura, a w parku stoją rzeźby. Architektura i rzeźby są odzwierciedleniem ludzkiej spuścizny. Czarna
+kostka jest wśród nich nową, współczesną rzeźbą i stoi z nimi w kontraście.
 
-Kamera podąża potem za człowiekiem, który wchodzi do sterylnego pomieszczenia. Na postumencie stoi mała czarna
-kostka. Człowiek obserwuje ją i notuje. Kostka uczy się na podstawie tego, co zastaje, i rośnie w reakcji
-na ludzkie zachowania.
+Wokół kostki toczy się życie. Dzieci robią przy niej zdjęcia i wchodzą na nią, pojawiają się grupy, które się
+nią fascynują, ktoś się przy niej zwierza, są sceny miłosne, załamania, chwile smutne i wesołe. Kostka uczy się
+na podstawie tego, co zastaje, i rośnie w reakcji na ludzkie zachowania. Znamy jej wejście i wyjście, ale nie
+wiemy, co dzieje się w środku. Wejściem jest wszystko, co zastane: kostka musi zostać nakarmiona.
 
-W pewnym momencie kostka przestaje mieścić się w przestrzeni, w której ją trzymano, i zaczyna pochłaniać świat.
-Nie chcę pokazywać makabry. Wiele dzieje się w domyśle i poza kadrem. Pochłanianie chcę pokazać w ujęciach
-symbolicznych, inspirowanych polską szkołą plakatu, które odnoszą się do niepewności dzisiejszego świata.
-Przykładem jest gra w badmintona przez drut kolczasty na granicy.
+W pewnym momencie kostka przerasta park i zaczyna pochłaniać świat przedstawiony. Nie chcę pokazywać makabry.
+Wiele dzieje się w domyśle i poza kadrem.
 
 ## Medium jako treść
 
-Kostka wpływa nie tylko na świat przedstawiony, ale na sam film. Stopniowo odbiera mu materialność: dźwięk,
-kolor, płynność ruchu (klatkaż), trójwymiarowość i perspektywę. Redukcja prowadzi aż do czerni i bieli, co
+Kostka zjada nie tylko świat przedstawiony, ale też sam film. Stopniowo odbiera mu materialność: dźwięk,
+kolor, płynność ruchu (klatkaż), jakość obrazu, proporcje kadru, trójwymiarowość i perspektywę. Redukcja prowadzi aż do czerni i bieli, co
 w kontekście sztucznej inteligencji odczytuję jako zero-jedynkowość. Na końcu kostka staje się dwuwymiarowym
 czarnym kwadratem na białym tle, czyli odniesieniem do *Czarnego kwadratu* Malewicza. Sam Malewicz nazywał go
 „zerem formy”, punktem, od którego miało zacząć się nowe. Kwadrat był jednak też zakończeniem, nową ikoną i
@@ -36,7 +37,7 @@ zakryciem tego, co było pod spodem. Ta dwuznaczność końca i początku jest d
 odczytanie.
 
 W ostatniej scenie człowiek wchodzi na czarną płaszczyznę kwadratu i po niej wędruje. To obraz przystosowania
-się do nowej rzeczywistości.
+się do nowej rzeczywistości. Pierwsze i ostatnie ujęcie tworzą klamrę: od kostki na trawie do *Czarnego kwadratu*.
 
 ## Strona wizualna i technika
 
@@ -54,7 +55,6 @@ tego tematu: degradacja medium, którą przeprowadza kostka, jest w nim środkie
 ## Odniesienia
 
 - Kazimierz Malewicz, *Czarny kwadrat*
-- polska szkoła plakatu (metafora wizualna)
 - *Siedem* D. Finchera: siła tego, czego nie pokazano
 - Władysław Strzemiński, *Teoria widzenia*
 - glitch art i estetyka błędu (m.in. Rosa Menkman)

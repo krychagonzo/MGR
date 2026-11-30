@@ -89,3 +89,14 @@
   praca_naukowa/prezentacja/prezentacja_mgr.pptx, tekst w notatkach prelegenta i w tekst_i_notatki.md.
 - **Korekta konceptu filmu (autor):** NIE zwierzenia. Kostka rośnie w reakcji na ludzkie zachowania — uczy się
   na podstawie tego, co zastaje. Starsze notatki/raporty mówiące o zwierzeniach są nieaktualne w tym punkcie.
+
+## 2026-11-30 (cd.) — monolog próbny + zmiany w koncepcie filmu
+- Transkrypcja i analiza monologu: praca_naukowa/prezentacja/monolog_transkrypcja.txt, analiza_monologu.md.
+- **Tytuł filmu: *Nowe dzieło*** (zastępuje roboczy *Czarna skrzynka*).
+- **Początek filmu: park w tkance Starego Miasta** (przetrwała architektura + rzeźby = ludzka spuścizna); czarna
+  kostka = nowa, współczesna rzeźba w kontraście. Ludzie wokół kostki: dzieci robią zdjęcia, wchodzą na nią,
+  fascynacja, zwierzenia, sceny miłosne, załamania, smutne i wesołe. Sterylny pokój z postumentem — NIEAKTUALNE.
+- Wejście = wszystko, co zastane; kostka „zjada” świat filmu i samo medium (klatkaż, kolor, dźwięk, jakość, proporcje kadru).
+- **Klamra:** pierwsze ujęcie z góry — kostka na trawniku jak czarny kwadrat; koniec — *Czarny kwadrat* Malewicza.
+- Badminton przez drut kolczasty / sekwencja w duchu plakatu — STARY KONCEPT, porzucony.
+- Zostaje: człowiek wędrujący po czarnym kwadracie na końcu.

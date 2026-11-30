@@ -175,17 +175,17 @@ s.addNotes(`Na tym etapie mam roboczą tezę. Błąd ręki jest śladem obecnoś
 
 // 9 Film: zarys
 pres.addSection({ title: "Część praktyczna" });
-s = divider("Część praktyczna", "Część praktyczna: film animowany", "Czarna kostka, która uczy się od ludzi");
-s.addNotes(`Przechodzę do części praktycznej, czyli filmu animowanego.`);
+s = divider("Część praktyczna", "Część praktyczna: film animowany", "Nowe dzieło — czarna kostka, która uczy się od ludzi");
+s.addNotes(`Przechodzę do części praktycznej, czyli filmu animowanego, który nosi tytuł Nowe dzieło.`);
 
 s = content("Część praktyczna", "Zarys filmu");
 glitchSquare(s, 0.9, 1.5, 2.3);
-txt(s, "Czarna kostka to czarna skrzynka: uczy się na podstawie tego, co zastaje.\n\nRośnie w reakcji na ludzkie zachowania.\n\nOddaje to, czego się nauczyła, ale uśrednione: ludzka spuścizna zestawiona z pseudoludzką.", { x: 4.0, y: 1.35, w: 5.4, h: 3.4, fontSize: 16 });
-s.addNotes(`Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Kostka uczy się na podstawie tego, co zastaje wokół siebie, i rośnie w reakcji na ludzkie zachowania. Im więcej od nas bierze, tym jest większa. To dla mnie komentarz o reprodukcji: kostka oddaje to, czego się nauczyła, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co sami rozwijamy, a co w końcu nas przerasta.`);
+txt(s, "Czarna kostka to czarna skrzynka: nowa rzeźba w parku, wśród architektury i rzeźb dawnych epok.\n\nUczy się z tego, co zastaje, i rośnie w reakcji na ludzkie zachowania.\n\nWejście to wszystko, co zastane. Kostka zjada świat filmu i samo medium.", { x: 4.0, y: 1.35, w: 5.4, h: 3.4, fontSize: 16 });
+s.addNotes(`Film opowiada o czarnej kostce, która jest odpowiednikiem czarnej skrzynki. Stoi w parku na Starym Mieście, gdzie przetrwała dawna architektura, wśród klasycznych rzeźb. Architektura i rzeźby to ludzka spuścizna, a kostka jest nową, współczesną rzeźbą, która stoi z nimi w kontraście. Znamy jej wejście i wyjście, ale nie wiemy, co dzieje się w środku. Wejściem jest wszystko, co zastane. Kostka uczy się z tego i rośnie w reakcji na ludzkie zachowania. Mówiąc kolokwialnie, musi zostać nakarmiona: zjada świat przedstawiony w filmie, a w końcu także samo medium, czyli mój film. Wyjściem jest obraz, który zostaje po niej. To dla mnie komentarz o reprodukcji: kostka oddaje to, czego się nauczyła, ale uśrednione, więc ludzka spuścizna zostaje zestawiona z pseudoludzką. Nie chcę jednak, żeby film był wyłącznie o sztucznej inteligencji. Kostka może być też metaforą czegokolwiek, co sami rozwijamy, a co w końcu nas przerasta.`);
 
 // 10 Kluczowe momenty
 s = content("Część praktyczna", "Kluczowe momenty");
-const km = [["Codzienność", "blok, huśtawki, lotka, pociąg"], ["Pokój i mała kostka", "obserwacja, notowanie"], ["Kostka rośnie", "przerasta przestrzeń"], ["Pochłanianie", "symboliczne ujęcia"], ["Redukcja medium", "dźwięk, kolor, klatkaż, głębia"], ["Czarny kwadrat", "człowiek wędruje po czerni"]];
+const km = [["Park", "stare miasto, rzeźby, kostka wśród nich"], ["Ludzie i kostka", "zdjęcia, zabawa, miłość, smutek"], ["Kostka rośnie", "uczy się z zastanego"], ["Pochłanianie", "zjada świat filmu"], ["Redukcja medium", "klatkaż, kolor, dźwięk, kadr"], ["Czarny kwadrat", "człowiek wędruje po czerni"]];
 s.addShape(pres.shapes.LINE, { x: 0.9, y: 2.0, w: 8.2, h: 0, line: { color: C.accent5, width: 2 }, objectName: oid("axis") });
 km.forEach((k, i) => {
   const x = 0.9 + i * 1.64;
@@ -195,8 +195,8 @@ km.forEach((k, i) => {
   txt(s, k[0], { x: x - 0.78, y: 2.4, w: 1.56, h: 0.7, fontSize: 13, bold: true, align: "center" });
   txt(s, k[1], { x: x - 0.78, y: 3.1, w: 1.56, h: 0.9, fontSize: 12, color: C.text2, align: "center" });
 });
-txt(s, "Makabra i śmierć postaci — poza kadrem. Pochłanianie pokazane symbolicznie, w duchu polskiej szkoły plakatu.", { x: 0.6, y: 4.3, w: 8.8, h: 0.6, fontSize: 14, italic: true, color: C.text2 });
-s.addNotes(`Film ma kilka kluczowych momentów. Zaczyna się od spokojnych, statycznych ujęć codzienności: blok mieszkalny, poruszające się huśtawki, lotka do badmintona odbijana przez dzieci poza kadrem, przejeżdżający pociąg. Potem kamera prowadzi nas za człowiekiem do sterylnego pomieszczenia, w którym na postumencie stoi mała czarna kostka. Człowiek obserwuje ją i coś notuje. Kostka uczy się z tego, co zastaje, rośnie w reakcji na ludzkie zachowania i w końcu przerasta przestrzeń, w której ją trzymano. Pochłanianie świata chcę pokazać symbolicznie, w duchu polskiej szkoły plakatu, na przykład jako grę w badmintona przez drut kolczasty na granicy. Nie chcę pokazywać makabry, dużo dzieje się w domyśle i poza kadrem. Następnie kostka zaczyna odbierać filmowi kolejne warstwy: dźwięk, kolor, płynność ruchu i głębię. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni.`);
+txt(s, "Klamra: pierwsze ujęcie z góry to czarna kostka na trawniku, ostatnie to Czarny kwadrat Malewicza.", { x: 0.6, y: 4.3, w: 8.8, h: 0.6, fontSize: 14, italic: true, color: C.text2 });
+s.addNotes(`Film ma kilka kluczowych momentów. Zaczyna się ujęciem z góry: czarna kostka na trawniku wygląda jak czarny kwadrat, tylko w naturalnej scenerii. Akcja początkowa dzieje się w parku na Starym Mieście, wśród dawnej architektury i rzeźb. Wokół kostki toczy się życie: dzieci robią zdjęcia i wchodzą na nią, ktoś się przy niej zwierza, są sceny miłosne, załamania, chwile smutne i wesołe. Kostka uczy się z tego wszystkiego i rośnie, aż przerasta park. Potem zaczyna pochłaniać świat filmu, a w końcu samo medium: odbiera mu klatkaż, kolor, dźwięk, jakość i proporcje kadru. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, a człowiek wędruje po jego czarnej powierzchni. Pierwsze i ostatnie ujęcie tworzą więc klamrę: od kostki na trawie do Czarnego kwadratu.`);
 
 // 11 Dwie części
 s = content("Część praktyczna", "Dwie części: realna i redukcyjna");
