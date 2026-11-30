@@ -57,6 +57,5 @@ researchu; [?] do sprawdzenia przed pokazaniem; [I] interpretacja autora (oznacz
 - Pointa wprowadzenia: każde narzędzie — ołówek, taśma, kompresja, AI — zostawia swój błąd i swój styl.
   To, co uznajemy za „błąd”, zależy od umowy i od tego, czy potrafimy go ukryć albo czy chcemy go pokazać [I].
 
-## Do potwierdzenia z autorem
-- Ostatnie zdanie potoku myśli („zakładam zwykłe rusztowanie tego, co może być uważane za błędne”)
-  zinterpretowane jako: *to, co uznajemy za błąd, jest umowne*. Czy o to chodziło?
+## Potwierdzone z autorem (2026-11-30)
+- Pointa: *to, co uznajemy za błąd, jest umowne* — potwierdzone.
