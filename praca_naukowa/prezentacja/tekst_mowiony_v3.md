@@ -1,15 +1,42 @@
-# Tekst mówiony: slajdy 8–15 (prezentacja v3)
-Plik `prezentacja_mgr_v3.pptx` to Twoja wersja z poprawkami: slajdy „Trzy źródła inspiracji” i „Technologia” usunięte, poprawione slajdy 8, 13 (Idea filmu) i 15. Poniższe teksty są też w notatkach prelegenta. Numeracja według nowego pliku. Mów własnymi słowami, a tekst traktuj jako podpowiedź.
-Szacunkowo: slajdy 1–7 to ok. 10–11 min, slajdy 8–11 ok. 7–8 min, slajdy 12–15 ok. 7–8 min, razem ok. 26–28 min + pytania.
+# Tekst mówiony: prezentacja v3 (wszystkie slajdy)
+
+To samo jest w notatkach prelegenta i w `prezentacja_mgr_v3_tekst_mowiony.pdf`. Tekst traktuj jako podpowiedź, mów własnymi słowami.
+
+## Slajd 1. Estetyka błędu w animacji. Ślad ręki a ślad maszyny
+
+Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej, czyli estetykę błędu w animacji. W największym skrócie interesuje mnie to, czym różni się błąd pozostawiony przez rękę człowieka od błędu wytworzonego przez maszynę, a szczególnie przez sztuczną inteligencję. Prezentacja składa się z pięciu części: najpierw opowiem, skąd wziął się pomysł, potem pokażę, jak błąd zmieniał się wraz z kolejnymi narzędziami, następnie przejdę do części teoretycznej, inspiracji, a na końcu do filmu, który jest praktyczną częścią dyplomu.
+
+## Slajd 2. ‹#›
+
+Impulsem do tej pracy było moje wejście w temat sztucznej inteligencji. Najpierw była to zwykła ciekawość: jak to działa, co potrafi i jakie daje możliwości. Szybko pojawiła się jednak obawa. Ulegając dość mocno narracji, która wtedy dominowała, zacząłem myśleć, że to coś, co może wyprzeć umiejętności, których uczyłem się przez długi czas, i że moja wiedza przestanie mieć wartość. Rzeczywiście powstało wiele narzędzi, które w niektórych zadaniach mogą mnie wyręczyć. Z czasem jednak przywykłem do nich i dziś traktuję je po prostu jako narzędzia.
+
+## Slajd 3. BŁĄD
+
+Sztuczną inteligencję wszyscy dobrze znamy od strony błędu. W internecie krążyła masa obrazów i filmików z charakterystycznymi pomyłkami: ludzie z sześcioma palcami, morfujące postacie, przedmioty, które tylko złudnie przypominały coś, co mogłoby istnieć. Głośny był filmik z Willem Smithem jedzącym spaghetti z 2023 roku, który stał się nieoficjalnym testem kolejnych modeli. Dziś tych błędów jest mniej, ale obraz z AI nadal ma swój specyficzny charakter, zarówno wizualny, jak i ruchowy. Mam wrażenie, że niektóre modele mają wręcz własną stylistykę i czasem da się rozpoznać, z jakiego narzędzia pochodzi dane ujęcie, choć to raczej moja obserwacja niż twardy fakt.
+
+## Slajd 4. TELEDYSK
+
+Dobrze widać to na przykładzie teledysków, bo to gatunek, w którym nowe narzędzia i ich błędy pojawiają się najwcześniej. W 2009 roku powstały teledyski Kanye Westa Welcome to Heartbreak i zespołu Chairlift Evident Utensil, oparte na datamoshingu, czyli celowym psuciu kompresji wideo tak, że jedno ujęcie płynnie przenika w drugie. Piętnaście lat później Paul Trillo zrobił teledysk dla Washed Out w całości w modelu Sora i świadomie wykorzystał jego błędy jako obraz zawodnej pamięci. Ten sam gatunek, ale dwa zupełnie różne rodzaje błędu: jeden wywołany ręką człowieka, drugi wytworzony przez model.
+
+## Slajd 5. Każde medium ma swoje „odciski palców niedoskonałości”
+
+Od tego błędu sztucznej inteligencji chciałbym przejść do pytania szerszego: czy to w ogóle coś nowego? Okazuje się, że każde narzędzie do tworzenia ruchomego obrazu miało swój charakterystyczny błąd.
+
+## Slajd 6. Odsłania medium
+
+Pierwsza rzecz to samo pojęcie błędu. Wydaje mi się, że błąd ma trzy ważne cechy. Po pierwsze odsłania medium: na co dzień obraz ma być przezroczysty, nie zauważamy, że jest skompresowany albo narysowany, i dopiero błąd nam o tym przypomina. Po drugie zależy od odbiorcy: dla technika będzie usterką do naprawienia, a dla widza może być czymś, co trzeba odczytać. Po trzecie błąd może być prawdziwy, czyli przypadkowy, albo zaprojektowany, czyli świadomie wywołany. Ta ostatnia kwestia jest dla animacji bardzo ważna, bo w animacji prawie wszystko jest decyzją twórcy.
+
+## Slajd 7. Każde nowe medium ma swój błąd
+
+Jeśli spojrzymy szerzej, każde nowe medium miało swój błąd. W animacji rysunkowej była to drgająca linia, bo nie da się dwa razy narysować identycznej kreski. Taśma filmowa miała rysy i kurz, kserografia, użyta w Stu jeden dalmatyńczykach w 1961 roku, jednolitą czarną kreskę i ślady tonera, telewizja zakłócenia obrazu, kompresja cyfrowa bloki i datamosh, a dziś modele generatywne mają morfing i migotanie. Ciekawe jest to, że w animacji rysunkowej ślad ręki był trudny do ukrycia, a z czasem studia starały się go coraz bardziej usuwać, choć dziś niektóre znowu celowo go udają, jak w Spider-Man Uniwersum. Dlatego uważam, że to, co uznajemy za błąd, jest w dużej mierze umowne.
 
 ## Slajd 8. Ślad ręki
-*Zmiana na slajdzie:* „Płynna przemiana formy” i „Niedopowiedzenie” zastąpione przez **Ręka ukrywana** i **Ręka podrabiana**. To Twoja myśl z monologu (studia wygładzały kreskę, dziś ją udają), łatwiej o niej mówić.
 
 Przechodzę teraz do pierwszego obszaru, czyli śladu ręki w animacji rysunkowej. Najbardziej oczywistym przykładem jest drgająca linia. Animator rysował kolejne klatki, odrysowując je z poprzednich na podświetlanym stole, ale nigdy nie da się narysować dwa razy dokładnie tej samej kreski. Linia lekko pulsuje, a widz odbiera to jako życie rysunku.
 
 Druga rzecz to fakt, że w animacji studyjnej ręka nie należała do jednej osoby. Jedną postać rysował animator, potem kolejne osoby robiły czystopis, tusz i kolor. Ślad ręki był więc tak naprawdę śladem wielu rąk.
 
-I tu dochodzę do czegoś, co wydaje mi się ciekawe. Przez długi czas studia starały się ten ślad ukryć. Kreska miała być coraz czystsza, coraz bardziej wygładzona, bo taka forma lepiej się sprzedawała. Nie można zapominać, że obok wartości artystycznej zawsze stał rynek i to wielkie studia wyznaczały kierunek. Dziś jest odwrotnie: drgająca linia, którą kiedyś usuwano, uchodzi za coś wartościowego, a duże produkcje, takie jak Spider-Man Uniwersum czy Arcane, celowo udają ślad ręki. To, co było usterką, stało się stylem.
+I tu dochodzę do czegoś, co wydaje mi się ciekawe. Przez długi czas studia starały się ten ślad ukryć. Kreska miała być coraz czystsza, coraz bardziej wygładzona, bo taka forma lepiej się sprzedawała. Nie można zapominać, że obok wartości artystycznej zawsze stał rynek i to wielkie studia wyznaczały kierunek. Dziś jest odwrotnie: drgająca linia, którą kiedyś usuwano, uchodzi za coś wartościowego, a duże produkcje, takie jak Spider-Man Uniwersum czy Arcane, świadomie do śladu ręki wracają. Są w dużej mierze zrobione w 3D, ale artyści ręcznie dorysowują na nich kreskę i malują tekstury. Ślad ręki przestał być koniecznością wynikającą z techniki, a stał się wyborem estetycznym. To, co było usterką, stało się stylem.
 
 ## Slajd 9. Ślad dawnej technologii
 
@@ -40,21 +67,22 @@ I tu wracam do czarnej skrzynki, od której zacząłem. Kiedy wszystko działa, 
 Przechodzę teraz do części praktycznej, czyli mojego filmu, który nosi tytuł Nowe dzieło. To, o czym mówiłem w części teoretycznej, czyli czarna skrzynka, błąd oraz ślad ręki i maszyny, w filmie przestaje być tematem rozważań i staje się narracją.
 
 ## Slajd 13. Idea filmu: Nowe dzieło
-*Zmiana na slajdzie:* nowy tekst, zgodny z aktualnym konceptem (park, kostka uczy się z zastanego, zjada świat i medium).
 
-Film zaczyna się ujęciem z góry. Widzimy czarną kostkę stojącą na trawniku, więc z tej perspektywy wygląda jak czarny kwadrat, tylko osadzony w naturalnej scenerii.
+Film nosi tytuł Nowe dzieło i zaczyna się od ujęcia z lotu ptaka. Widzimy czarną kostkę na trawniku. Z góry wygląda jak czarny kwadrat, tyle że nie namalowany, a postawiony w zieleni. Do tego obrazu wrócę na końcu.
 
-Akcja początkowa dzieje się w parku, który jest częścią Starego Miasta. Przetrwała tam dawna architektura, a w parku stoją rzeźby. Architektura i rzeźby są dla mnie odzwierciedleniem ludzkiej spuścizny, a czarna kostka jest wśród nich nową, współczesną rzeźbą i stoi z nimi w kontraście.
+Akcja rozgrywa się w parku na Starym Mieście, w miejscu, gdzie przetrwała dawna architektura, a między drzewami stoją klasyczne rzeźby. Traktuję je jako ślad ludzkiej spuścizny: rzemiosła, pracy rąk, wielu pokoleń. Czarna kostka jest wśród nich nową, współczesną rzeźbą, czyli tytułowym nowym dziełem. Jako jedyna rzecz w filmie jest geometrycznie doskonała, więc od początku odstaje od otoczenia.
 
-Wokół kostki toczy się życie. Dzieci robią przy niej zdjęcia i wchodzą na nią, są ludzie, którzy się nią fascynują, ktoś się przy niej zwierza, są sceny miłosne, załamania, chwile smutne i wesołe.
+Park żyje swoim rytmem, a kostka szybko staje się jego częścią. Dzieci robią sobie przy niej zdjęcia i wspinają się na nią, gromadzą się wokół niej ludzie, którzy są nią zafascynowani. Ktoś przychodzi się przy niej zwierzyć, ktoś przeżywa przy niej miłość, ktoś inny załamanie. Są chwile wesołe i smutne, a kostka jest świadkiem tego wszystkiego.
 
-Kostka jest w filmie odpowiednikiem czarnej skrzynki. Znamy jej wejście i wyjście, ale nie wiemy, co dzieje się w środku. Wejściem jest wszystko, co zastane. Kostka uczy się z tego i rośnie w reakcji na ludzkie zachowania. Mówiąc kolokwialnie, musi zostać nakarmiona. Z czasem przerasta park i zaczyna zjadać świat przedstawiony w filmie, a w końcu także samo medium, czyli mój film: klatkaż, kolor, dźwięk, jakość obrazu i proporcje kadru.
+To jest kluczowy mechanizm filmu. Kostka jest czarną skrzynką: widzimy, co do niej trafia, i widzimy, co z niej wychodzi, ale nie wiemy, co dzieje się w środku. Trafia do niej wszystko, co zastaje: ludzkie zachowania, emocje, otoczenie. Kostka się z tego uczy i z każdą reakcją rośnie.
 
-Wyjściem jest obraz, który po niej zostaje, sprowadzony do zera i jedynki, czyli do czerni i bieli. Na końcu zostaje czarny kwadrat na białym tle, odniesienie do Malewicza, który nazywał swój obraz zerem formy. Po tej czarnej powierzchni wędruje człowiek, który próbuje odnaleźć się w nowej rzeczywistości. Pierwsze i ostatnie ujęcie tworzą więc klamrę: od kostki na trawie do Czarnego kwadratu.
+W pewnym momencie przerasta park i zaczyna pochłaniać świat przedstawiony. Na tym jednak nie poprzestaje, bo pochłania także sam film. Odbiera mu po kolei to, z czego jest zbudowany: płynność ruchu, kolor, dźwięk, jakość obrazu, proporcje kadru i głębię. Obraz upraszcza się, aż zostają tylko dwie wartości, czerń i biel, zero i jeden.
 
-Nie chcę, żeby był to film wyłącznie o sztucznej inteligencji. Kostka może być metaforą czegokolwiek, co sami karmimy i rozwijamy, a co w końcu nas przerasta.
+Na końcu widzimy czarny kwadrat na białym tle, odniesienie do obrazu Malewicza, który sam nazywał go zerem formy. Po tej czarnej powierzchni wędruje człowiek, który próbuje odnaleźć się w nowej rzeczywistości. Film zamyka się więc klamrą: zaczynamy od kostki na trawie widzianej z góry, a kończymy na Czarnym kwadracie.
 
-## Slajd 14. Dwie części: realna i redukcyjna (+ technologia)
+Choć punktem wyjścia była dla mnie sztuczna inteligencja, nie chcę, żeby film był wyłącznie o niej. Kostka może być metaforą wszystkiego, co sami karmimy i rozwijamy, a co w końcu zaczyna nas przerastać.
+
+## Slajd 14. Dwie części: realna i redukcyjna
 
 Formalnie film dzieli się na dwie części, realną i redukcyjną, choć widz nie powinien odczuć tego podziału, bo jedna ma płynnie przejść w drugą.
 
@@ -66,8 +94,7 @@ Część redukcyjna jest jeszcze w procesie i jest moim placem zabaw. Chcę tam 
 
 W ten sposób pytanie z części teoretycznej przenosi się do mojego warsztatu: część rzeczy robię ręcznie, część oddaję maszynie, a błędy obu staram się wykorzystać.
 
-## Slajd 15. Podsumowanie i podziękowanie
-*Zmiana na slajdzie:* zamiast długiego zdania dwa pytania: teoria i film.
+## Slajd 15. Teoria: czym różni się błąd ręki od błędu maszyny?
 
 Podsumowując: w części teoretycznej pytam, czym różni się błąd ręki od błędu maszyny i co każdy z nich mówi o tym, jak powstał obraz. W filmie sprawdzam, co zostanie z obrazu, kiedy maszyna, czyli kostka, zabierze mu po kolei wszystko, aż zostaje zero i jeden.
 
