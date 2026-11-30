@@ -8,17 +8,13 @@ Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej, czyli est
 
 ## Slajd 2. ‹#›
 
-Impulsem do tej pracy było moje zainteresowanie sztuczną inteligencją, ale żeby wyjaśnić, skąd się wzięło, muszę powiedzieć kilka słów o sobie.
+Punktem wyjścia tej pracy jest sztuczna inteligencja, a dokładniej to, jak w ostatnich latach weszła do świata ruchomego obrazu. Sam przez lata zajmowałem się animacją 3D, więc obserwowałem to z bliska.
 
-Przez długi czas pracowałem jako 3D designer. Robiłem animacje 3D dla różnych firm, głównie z branży beauty: produkty, płyny, materiały, wszystko, co ma wyglądać idealnie. Kiedy sztuczna inteligencja zaczęła być głośnym tematem, nie traktowałem jej poważnie. Była jeszcze w powijakach i nie wierzyłem, że może wyręczyć człowieka, który odpowiada za konkretną pracę.
+Kiedy pojawiły się pierwsze modele do generowania wideo, takie jak Veo od Google czy Sora od OpenAI, ich zapowiedzi robiły ogromne wrażenie. Obraz wyglądał tak, że trudno było go odróżnić od nagrania. W branży pojawiła się obawa, że umiejętności zdobywane przez lata szybko stracą wartość.
 
-Zmieniło się to, kiedy Google pokazał swój model do generowania wideo, Veo. Zapowiedź tego modelu była na tamten moment niewyobrażalnie dobra. Obraz wyglądał tak, że trudno było go odróżnić od nagrania. Dla mnie był to moment, w którym uznałem za pewnik, że to idzie w jedną stronę i że kompetencje, które zdobywałem przez kilka lat, niedługo przestaną mieć wartość na rynku pracy.
+Kiedy jednak zaczęło się z tych narzędzi korzystać w praktyce, okazywało się, że nie jest tak, jak zapowiadali producenci. Wyniki były nierówne, trudne do kontrolowania i dalekie od tego, co pokazywały reklamy. Sztuczna inteligencja jest już używana w produkcjach, ale nadal jest to raczej łatka, którą trzeba umiejętnie przyszyć, niż całe ubranie. Żeby efekt był zgodny z zamierzeniem, potrzebna jest wiedza i warsztat. Traktuję ją więc jako narzędzie i mówię otwarcie, że korzystam z niej także przy tym dyplomie.
 
-Ta obawa sprawiła jednak, że zacząłem się tym coraz bardziej interesować i sam zacząłem z tych narzędzi korzystać. Szybko okazało się, że nie jest tak, jak zapowiadali producenci. Rezultaty nie były tak dobre jak w reklamie. Na początku myślałem nawet, że to ja nie potrafię. Z czasem, wraz z doświadczeniem, zrozumiałem, co da się z tymi narzędziami zrobić, a czego nie, w czym są dobre, a w czym zawodzą.
-
-Dziś uważam, że to świetne narzędzie, ale nie coś, co zastąpi człowieka. Sztuczna inteligencja jest już używana w produkcjach, ale nadal jest to raczej łatka, którą trzeba umiejętnie przyszyć, niż całe ubranie. Żeby efekt był zgodny z zamierzeniem, potrzebna jest wiedza i warsztat. Mówię też otwarcie, że korzystam z AI w swojej pracy i będę z niej korzystał, także przy tym dyplomie, jako z narzędzia.
-
-Najważniejsze było dla mnie jednak co innego. Pracując z tymi narzędziami, zacząłem dostrzegać, gdzie i jak się mylą. I właśnie od tego błędu zaczyna się ta praca.
+Najciekawsze okazało się dla mnie jednak co innego. Pracując z tymi narzędziami, widać bardzo wyraźnie, gdzie i jak się mylą. I właśnie od tego błędu zaczyna się ta praca.
 
 ## Slajd 3. BŁĄD
 
