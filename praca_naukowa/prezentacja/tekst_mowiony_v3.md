@@ -8,7 +8,17 @@ Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej, czyli est
 
 ## Slajd 2. ‹#›
 
-Impulsem do tej pracy było moje wejście w temat sztucznej inteligencji. Najpierw była to zwykła ciekawość: jak to działa, co potrafi i jakie daje możliwości. Szybko pojawiła się jednak obawa. Ulegając dość mocno narracji, która wtedy dominowała, zacząłem myśleć, że to coś, co może wyprzeć umiejętności, których uczyłem się przez długi czas, i że moja wiedza przestanie mieć wartość. Rzeczywiście powstało wiele narzędzi, które w niektórych zadaniach mogą mnie wyręczyć. Z czasem jednak przywykłem do nich i dziś traktuję je po prostu jako narzędzia.
+Impulsem do tej pracy było moje zainteresowanie sztuczną inteligencją, ale żeby wyjaśnić, skąd się wzięło, muszę powiedzieć kilka słów o sobie.
+
+Przez długi czas pracowałem jako 3D designer. Robiłem animacje 3D dla różnych firm, głównie z branży beauty: produkty, płyny, materiały, wszystko, co ma wyglądać idealnie. Kiedy sztuczna inteligencja zaczęła być głośnym tematem, nie traktowałem jej poważnie. Była jeszcze w powijakach i nie wierzyłem, że może wyręczyć człowieka, który odpowiada za konkretną pracę.
+
+Zmieniło się to, kiedy Google pokazał swój model do generowania wideo, Veo. Zapowiedź tego modelu była na tamten moment niewyobrażalnie dobra. Obraz wyglądał tak, że trudno było go odróżnić od nagrania. Dla mnie był to moment, w którym uznałem za pewnik, że to idzie w jedną stronę i że kompetencje, które zdobywałem przez kilka lat, niedługo przestaną mieć wartość na rynku pracy.
+
+Ta obawa sprawiła jednak, że zacząłem się tym coraz bardziej interesować i sam zacząłem z tych narzędzi korzystać. Szybko okazało się, że nie jest tak, jak zapowiadali producenci. Rezultaty nie były tak dobre jak w reklamie. Na początku myślałem nawet, że to ja nie potrafię. Z czasem, wraz z doświadczeniem, zrozumiałem, co da się z tymi narzędziami zrobić, a czego nie, w czym są dobre, a w czym zawodzą.
+
+Dziś uważam, że to świetne narzędzie, ale nie coś, co zastąpi człowieka. Sztuczna inteligencja jest już używana w produkcjach, ale nadal jest to raczej łatka, którą trzeba umiejętnie przyszyć, niż całe ubranie. Żeby efekt był zgodny z zamierzeniem, potrzebna jest wiedza i warsztat. Mówię też otwarcie, że korzystam z AI w swojej pracy i będę z niej korzystał, także przy tym dyplomie, jako z narzędzia.
+
+Najważniejsze było dla mnie jednak co innego. Pracując z tymi narzędziami, zacząłem dostrzegać, gdzie i jak się mylą. I właśnie od tego błędu zaczyna się ta praca.
 
 ## Slajd 3. BŁĄD
 
@@ -16,7 +26,15 @@ Sztuczną inteligencję wszyscy dobrze znamy od strony błędu. W internecie kr�
 
 ## Slajd 4. TELEDYSK
 
-Dobrze widać to na przykładzie teledysków, bo to gatunek, w którym nowe narzędzia i ich błędy pojawiają się najwcześniej. W 2009 roku powstały teledyski Kanye Westa Welcome to Heartbreak i zespołu Chairlift Evident Utensil, oparte na datamoshingu, czyli celowym psuciu kompresji wideo tak, że jedno ujęcie płynnie przenika w drugie. Piętnaście lat później Paul Trillo zrobił teledysk dla Washed Out w całości w modelu Sora i świadomie wykorzystał jego błędy jako obraz zawodnej pamięci. Ten sam gatunek, ale dwa zupełnie różne rodzaje błędu: jeden wywołany ręką człowieka, drugi wytworzony przez model.
+Bardzo dobrze widać to na przykładzie teledysków. To gatunek, w którym nowe narzędzia i ich błędy pojawiają się zwykle najwcześniej. Teledysk jest krótki, budżety bywają niewielkie, a twórcy mają dużo swobody, więc eksperyment jest tu czymś naturalnym.
+
+W 2009 roku powstały dwa teledyski oparte na datamoshingu: Welcome to Heartbreak Kanye Westa w reżyserii Nabila Elderkina i Evident Utensil zespołu Chairlift w reżyserii Raya Tintoriego. [Tu pokazuję krótki fragment.] Datamosh polega na celowym psuciu kompresji wideo. Plik skompresowany nie zapisuje każdej klatki w całości. Zapisuje co jakiś czas pełny obraz, a pomiędzy nimi tylko informację o tym, co się zmieniło i jak się przesunęło. Jeśli usuniemy pełną klatkę, ruch z kolejnego ujęcia zaczyna przesuwać piksele poprzedniego. Obrazy przelewają się jeden w drugi, rozpływają się i rozpadają na bloki.
+
+Ciekawe jest to, że wcześniej tę technikę rozwijali artyści związani z glitch artem i pokazywali ją w galeriach. Kiedy trafiła do teledysku jednej z największych gwiazd, bardzo szybko stała się modnym efektem i wielu z tych artystów miało poczucie, że coś im zabrano. To dobry przykład tego, jak błąd zamienia się w styl.
+
+Piętnaście lat później, w 2024 roku, Paul Trillo zrobił teledysk do utworu The Hardest Part zespołu Washed Out, w całości wygenerowany w modelu Sora. [Tu pokazuję krótki fragment.] Kamera przelatuje przez kolejne etapy życia jednej pary, a twarze, miejsca i przedmioty stale się zmieniają i płyną. Trillo nie ukrywał tych niespójności, tylko wykorzystał je jako obraz zawodnej, przekształcającej się pamięci.
+
+Mamy więc ten sam gatunek, ale dwa zupełnie różne rodzaje błędu. W datamoshu to człowiek świadomie psuje algorytm i decyduje, gdzie obraz ma się rozpaść. W teledysku z Sory błąd wytwarza sam model, a twórca może go co najwyżej wybrać i zaakceptować. To prowadzi mnie do pytania, kto właściwie jest autorem błędu.
 
 ## Slajd 5. Każde medium ma swoje „odciski palców niedoskonałości”
 
@@ -28,7 +46,21 @@ Pierwsza rzecz to samo pojęcie błędu. Wydaje mi się, że błąd ma trzy waż
 
 ## Slajd 7. Każde nowe medium ma swój błąd
 
-Jeśli spojrzymy szerzej, każde nowe medium miało swój błąd. W animacji rysunkowej była to drgająca linia, bo nie da się dwa razy narysować identycznej kreski. Taśma filmowa miała rysy i kurz, kserografia, użyta w Stu jeden dalmatyńczykach w 1961 roku, jednolitą czarną kreskę i ślady tonera, telewizja zakłócenia obrazu, kompresja cyfrowa bloki i datamosh, a dziś modele generatywne mają morfing i migotanie. Ciekawe jest to, że w animacji rysunkowej ślad ręki był trudny do ukrycia, a z czasem studia starały się go coraz bardziej usuwać, choć dziś niektóre znowu celowo go udają, jak w Spider-Man Uniwersum. Dlatego uważam, że to, co uznajemy za błąd, jest w dużej mierze umowne.
+Jeśli spojrzymy szerzej, okaże się, że każde nowe medium miało swój charakterystyczny błąd.
+
+W animacji rysunkowej była to drgająca linia, bo nie da się dwa razy narysować identycznej kreski. Za chwilę opowiem o niej więcej.
+
+Taśma filmowa ma rysy, kurz i ziarno, czyli ślady swojego fizycznego życia: kopiowania, projekcji, starzenia się. Co ciekawe, twórcy animacji szybko zrobili z tego narzędzie. Norman McLaren czy Len Lye rysowali i drapali bezpośrednio po taśmie, więc to, co w kinie było uszkodzeniem, stało się u nich techniką.
+
+Kserografia, użyta w Stu jeden dalmatyńczykach w 1961 roku, przeniosła na ekran szkicową kreskę animatora razem ze śladami tonera. Do tego przykładu też jeszcze wrócę.
+
+Telewizja i kineskop miały swoje zakłócenia: szum, pasy, rozjeżdżający się obraz. Nam June Paik, jeden z pionierów sztuki wideo, przykładał do telewizorów magnesy i celowo wyginał obraz, więc tu również usterka stała się środkiem wyrazu.
+
+Kompresja cyfrowa ma swoje bloki, rozmycia i wspomniany już datamosh.
+
+A dziś modele generatywne mają morfing, migotanie i przedmioty, które tylko udają istniejące.
+
+Widać tu pewien powtarzający się schemat. Najpierw nowe medium ma swój błąd, który traktujemy jako usterkę i staramy się go usunąć. Potem ktoś zaczyna go świadomie używać, a z czasem błąd staje się rozpoznawalnym stylem, a nawet gotowym filtrem. Dlatego uważam, że to, co uznajemy za błąd, jest w dużej mierze umowne.
 
 ## Slajd 8. Ślad ręki
 
