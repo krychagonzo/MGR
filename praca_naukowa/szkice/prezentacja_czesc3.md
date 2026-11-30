@@ -1,5 +1,10 @@
 # Prezentacja (30 min) — część 3: teoria (ok. 8–9 min, 5 slajdów)
 
+> **AKTUALIZACJA 2026-11-30:** autor nie przeczytał jeszcze większości lektur → w prezentacji opowiada
+> o zjawiskach i własnych obserwacjach (na przykładach, które zna z praktyki), a książki tylko wskazuje jako
+> punkty odniesienia, z których będzie korzystać w pracy. Wersja do mówienia: sekcja „Wersja bez opowiadania
+> o lekturach” na końcu pliku. Niżej zostaje wersja pełna — do pracy pisemnej.
+
 Układ odpowiada rozdziałom pracy (1 → 4) i kończy się tezą. [Z] potwierdzone; [Z-PDF] sprawdzone
 w PDF książki; [?] do sprawdzenia; [I] Twoja interpretacja.
 Na slajdach: mało tekstu, jedno hasło + obraz; cytaty krótkie, z autorem i stroną.
@@ -56,3 +61,28 @@ Zdanie na koniec: „Błąd to moment, w którym czarna skrzynka na chwilę się
 Okładki z jednym zdaniem: Menkman (glitch odsłania medium), Frank (ślady pracy w animacji), Flusser
 (aparat jako czarna skrzynka), Steyerl (obraz jako średnia), Mihailova (błąd AI w animacji), Virilio
 (wypadek wpisany w technologię).
+
+
+---
+
+## Wersja bez opowiadania o lekturach (do prezentacji)
+
+Zasada: mówisz o tym, co widzisz i znasz z warsztatu; nazwiska pojawiają się tylko jako drobny podpis
+„punkt odniesienia” w rogu slajdu. Na pytanie o książkę: „to lektura, na której zamierzam oprzeć rozdział X”.
+
+| Slajd | O czym mówisz (własnymi słowami) | Drobny podpis na slajdzie |
+|---|---|---|
+| 3.1 Czym jest błąd | błąd zauważamy wtedy, gdy medium przestaje być niewidoczne; ten sam błąd bywa usterką albo środkiem wyrazu; może być przypadkowy albo zaprojektowany | Menkman, Moradi, Virilio |
+| 3.2 Ślad ręki | z praktyki: drgająca linia, nierówne fazy, animacja na dwójkach, widz dopowiada ruch | Torre, Frank, Eisenstein |
+| 3.3 Ślad technologii | kserografia w *101 dalmatyńczykach*, rysa na taśmie, datamosh — błąd jako ślad nośnika, który staje się stylem | Frank, Menkman |
+| 3.4 Ślad maszyny (AI) | z obserwacji: sześć palców, morfing, „plastikowy” ruch, uśrednienie; czy maszyna w ogóle się myli? | Steyerl, Mihailova |
+| 3.5 Teza | ślad obecności / wypadek nośnika / ślad nieobecności | — (własna teza) |
+
+**Zdanie przejściowe na początek części:** „Na razie buduję tę część na własnych obserwacjach z pracy
+animatora; w pracy pisemnej oprę je na literaturze, którą pokażę na koniec.”
+
+**Opcjonalny slajd końcowy „Lektury, na których się oprę”:** okładki 4–6 książek bez omawiania.
+
+**Gdy zostanie trochę czasu przed prezentacją — dwie najkrótsze lektury:**
+1. Mihailova, „To Err Is Generative” — 7 stron, najbliżej tematu.
+2. Menkman, s. 9, 11, 14, 27–31 — fragmenty z cytatami są już wybrane w `wazne_lektury/menkman_cytaty.md`.
