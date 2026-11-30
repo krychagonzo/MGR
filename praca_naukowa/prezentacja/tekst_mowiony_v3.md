@@ -66,19 +66,17 @@ Przechodzę teraz do części praktycznej, czyli mojego filmu, który nosi tytu�
 
 ## Slajd 13. Idea filmu: Nowe dzieło
 
-Film nosi tytuł Nowe dzieło i zaczyna się od ujęcia z lotu ptaka. Widzimy czarną kostkę na trawniku. Z góry wygląda jak czarny kwadrat, tyle że nie namalowany, a postawiony w zieleni. Do tego obrazu wrócę na końcu.
+Film nosi tytuł Nowe dzieło. Jego punktem wyjścia jest koncepcja czarnej skrzynki, którą w filmie reprezentuje czarna kostka.
 
-Akcja rozgrywa się w parku na Starym Mieście, w miejscu, gdzie przetrwała dawna architektura, a między drzewami stoją klasyczne rzeźby. Traktuję je jako ślad ludzkiej spuścizny: rzemiosła, pracy rąk, wielu pokoleń. Czarna kostka jest wśród nich nową, współczesną rzeźbą, czyli tytułowym nowym dziełem. Jako jedyna rzecz w filmie jest geometrycznie doskonała, więc od początku odstaje od otoczenia.
+Kostka pojawia się jako nowe dzieło w przestrzeni pełnej ludzkiej spuścizny: dawnej architektury, rzeźb, śladów pracy wielu pokoleń. Od początku stoi z nimi w kontraście.
 
-Park żyje swoim rytmem, a kostka szybko staje się jego częścią. Dzieci robią sobie przy niej zdjęcia i wspinają się na nią, gromadzą się wokół niej ludzie, którzy są nią zafascynowani. Ktoś przychodzi się przy niej zwierzyć, ktoś przeżywa przy niej miłość, ktoś inny załamanie. Są chwile wesołe i smutne, a kostka jest świadkiem tego wszystkiego.
+Ludzie żyją wokół niej, a kostka uczy się z tego, co zastaje, i rośnie w reakcji na ludzkie zachowania. Tak jak w przypadku czarnej skrzynki, wiemy, co do niej trafia, i widzimy, co z niej wychodzi, ale nie wiemy, co dzieje się w środku.
 
-To jest kluczowy mechanizm filmu. Kostka jest czarną skrzynką: widzimy, co do niej trafia, i widzimy, co z niej wychodzi, ale nie wiemy, co dzieje się w środku. Trafia do niej wszystko, co zastaje: ludzkie zachowania, emocje, otoczenie. Kostka się z tego uczy i z każdą reakcją rośnie.
+Z czasem kostka zaczyna pochłaniać nie tylko świat przedstawiony, ale też sam film, czyli medium. Obraz traci kolejne warstwy, aż zostaje sprowadzony do zera i jedynki, do czerni i bieli. Punktem, do którego film zmierza, jest Czarny kwadrat Malewicza, a na końcu zostaje człowiek, który musi odnaleźć się w nowej rzeczywistości.
 
-W pewnym momencie przerasta park i zaczyna pochłaniać świat przedstawiony. Na tym jednak nie poprzestaje, bo pochłania także sam film. Odbiera mu po kolei to, z czego jest zbudowany: płynność ruchu, kolor, dźwięk, jakość obrazu, proporcje kadru i głębię. Obraz upraszcza się, aż zostają tylko dwie wartości, czerń i biel, zero i jeden.
+Wiele rzeczy jest jeszcze w procesie i nie wiem jeszcze dokładnie, jak je rozegram. Najważniejszy jest dla mnie sam koncept: błąd i degradacja medium nie są tu efektem specjalnym, tylko częścią opowieści.
 
-Na końcu widzimy czarny kwadrat na białym tle, odniesienie do obrazu Malewicza, który sam nazywał go zerem formy. Po tej czarnej powierzchni wędruje człowiek, który próbuje odnaleźć się w nowej rzeczywistości. Film zamyka się więc klamrą: zaczynamy od kostki na trawie widzianej z góry, a kończymy na Czarnym kwadracie.
-
-Choć punktem wyjścia była dla mnie sztuczna inteligencja, nie chcę, żeby film był wyłącznie o niej. Kostka może być metaforą wszystkiego, co sami karmimy i rozwijamy, a co w końcu zaczyna nas przerastać.
+Punktem wyjścia była sztuczna inteligencja, ale nie chcę, żeby film był wyłącznie o niej. Kostka może być metaforą wszystkiego, co sami karmimy i rozwijamy, a co w końcu zaczyna nas przerastać.
 
 ## Slajd 14. Dwie części: realna i redukcyjna
 
