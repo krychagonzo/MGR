@@ -34,9 +34,7 @@ Jeśli spojrzymy szerzej, każde nowe medium miało swój błąd. W animacji rys
 
 Przechodzę teraz do pierwszego obszaru, czyli śladu ręki w animacji rysunkowej. Najbardziej oczywistym przykładem jest drgająca linia. Animator rysował kolejne klatki, odrysowując je z poprzednich na podświetlanym stole, ale nigdy nie da się narysować dwa razy dokładnie tej samej kreski. Linia lekko pulsuje, a widz odbiera to jako życie rysunku.
 
-Druga rzecz to fakt, że w animacji studyjnej ręka nie należała do jednej osoby. Jedną postać rysował animator, potem kolejne osoby robiły czystopis, tusz i kolor. Ślad ręki był więc tak naprawdę śladem wielu rąk.
-
-I tu dochodzę do czegoś, co wydaje mi się ciekawe. Przez długi czas studia starały się ten ślad ukryć. Kreska miała być coraz czystsza, coraz bardziej wygładzona, bo taka forma lepiej się sprzedawała. Nie można zapominać, że obok wartości artystycznej zawsze stał rynek i to wielkie studia wyznaczały kierunek. Dziś jest odwrotnie: drgająca linia, którą kiedyś usuwano, uchodzi za coś wartościowego, a duże produkcje, takie jak Spider-Man Uniwersum czy Arcane, świadomie do śladu ręki wracają. Są w dużej mierze zrobione w 3D, ale artyści ręcznie dorysowują na nich kreskę i malują tekstury. Ślad ręki przestał być koniecznością wynikającą z techniki, a stał się wyborem estetycznym. To, co było usterką, stało się stylem.
+Tu dochodzę do czegoś, co wydaje mi się ciekawe. Przez długi czas studia starały się ten ślad ukryć. Kreska miała być coraz czystsza, coraz bardziej wygładzona, bo taka forma lepiej się sprzedawała. Nie można zapominać, że obok wartości artystycznej zawsze stał rynek i to wielkie studia wyznaczały kierunek. Dziś jest odwrotnie: drgająca linia, którą kiedyś usuwano, uchodzi za coś wartościowego, a duże produkcje, takie jak Spider-Man Uniwersum czy Arcane, świadomie do śladu ręki wracają. Są w dużej mierze zrobione w 3D, ale artyści ręcznie dorysowują na nich kreskę i malują tekstury. Ślad ręki przestał być koniecznością wynikającą z techniki, a stał się wyborem estetycznym. To, co było usterką, stało się stylem.
 
 ## Slajd 9. Ślad dawnej technologii
 
