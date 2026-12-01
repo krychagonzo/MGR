@@ -84,8 +84,10 @@ został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kole
 Ta obserwacja łączy się z jeszcze jednym wątkiem mojej pracy. Współczesne
 narzędzia generatywne, w tym modele tworzące ruchomy obraz, działają w dużej mierze na zasadzie czarnej
 skrzynki. Widzimy, co do nich wprowadzamy, i widzimy wynik, jednak proces prowadzący od jednego do
-drugiego pozostaje dla użytkownika nieczytelny. Pojęcie czarnej skrzynki zapożyczam od Viléma Flussera,
-który w ten sposób opisywał aparat fotograficzny: fotograf panuje nad tym, co do aparatu wprowadza,
+drugiego pozostaje dla użytkownika nieczytelny. Pojęcie czarnej skrzynki wywodzi się z cybernetyki,
+gdzie oznaczało układ badany wyłącznie przez to, co do niego wchodzi i co z niego wychodzi, bez
+zaglądania do środka[^12z]. Na obraz przeniósł je Vilém Flusser, który w ten sposób opisywał aparat
+fotograficzny: fotograf panuje nad tym, co do aparatu wprowadza,
 i nad obrazem, który z niego otrzymuje, ale nie nad tym, co dzieje się wewnątrz[^12a]. Narzędzia
 generatywne są w tym sensie najnowszym przypadkiem dawnego problemu. W mojej pracy traktuję błąd jako moment, w którym ta
 skrzynka na chwilę się uchyla. Nie zostaje ona otwarta, ponieważ odsłonięcie szybko przemija, jednak
@@ -116,6 +118,7 @@ generowanym przez sztuczną inteligencję.
 [^9b]: Ibidem.
 [^9c]: Ibidem, s. 8.
 [^10]: Por. ibidem, s. 55.
+[^12z]: Zob. W.R. Ashby, *An Introduction to Cybernetics*, Chapman & Hall, London 1956, rozdz. 6 („The Black Box”).
 [^12a]: Zob. V. Flusser, *Ku filozofii fotografii*, przeł. J. Maniecki, Akademia Sztuk Pięknych w Katowicach, Katowice 2004.
 [^11]: R. Menkman, op. cit., s. 11.
 
@@ -143,6 +146,7 @@ generowanym przez sztuczną inteligencję.
 | Każda forma glitchu staje się modą | s. 8 („Every form of glitch (…) will eventually become a new fashion”) | parafraza z przypisem (2026-12-01) |
 | Chwilowość odsłonięcia | s. 31 | jedno zdanie odwołania + przypis; przykład datamoshingu własny (Menkman pisze o modzie na datamosh na s. 55, ale nie o wtyczkach w tym ujęciu) |
 | Czarna skrzynka | — | własna teza pracy |
+| Czarna skrzynka z cybernetyki (układ badany przez wejście i wyjście) | Ashby 1956, rozdz. 6 | odwołanie „Zob.” bez cytatu (2026-12-01); zdanie własne; rozdziału nie czytaliśmy w oryginale — sprawdzić |
 | Flusser: aparat jako czarna skrzynka (fotograf panuje nad wejściem i wyjściem, nie nad wnętrzem) | Flusser 2004 | odwołanie „Zob.” bez cytatu (2026-12-01); **strona do uzupełnienia** po lekturze; zdanie własne |
 | Drgająca linia: „Jako animator wiem…” | — | własna praktyka, bez przypisu (decyzja 2026-12-01) |
 | „odciski palców niedoskonałości” | s. 11 | cytat + przypis; rozszerzenie metafory oznaczone jako własne |
