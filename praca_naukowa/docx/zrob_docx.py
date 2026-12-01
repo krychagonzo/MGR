@@ -31,6 +31,16 @@ if not ref.exists():
             pass
     d.save(str(ref))
 
+# Przypisy dolne: mniejsze niż tekst główny (10 pt, pojedyncza interlinia, bez wcięcia akapitowego)
+d = Document(str(ref))
+fn = d.styles["Footnote Text"]
+fn.font.name = "Times New Roman"; fn.font.size = Pt(10)
+fn.paragraph_format.line_spacing = 1.0
+fn.paragraph_format.first_line_indent = Cm(0)
+fn.paragraph_format.space_before = Pt(0)
+fn.paragraph_format.space_after = Pt(2)
+d.save(str(ref))
+
 out = here / (src.stem + ".docx")
 with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as t:
     t.write(md)
