@@ -10,9 +10,11 @@ Błąd w ruchomym obrazie najczęściej kojarzony jest z czymś niepożądanym. 
 rozpadający się na kwadratowe bloki kadr czy nagłe zniekształcenie dźwięku odbieramy jako sygnał, że coś
 przestało działać tak, jak powinno. Rozwój technologii obrazu można opisać jako stopniowe eliminowanie
 takich zakłóceń: każde kolejne urządzenie ma przekazywać obraz wierniej od poprzedniego, a za idealne
-uznaje się medium, którego widz w ogóle nie zauważa[^1]. W tym podrozdziale podejmę się określenia, czym
-jest błąd w kontekście mediów technicznych i dlaczego w sztuce przestał być traktowany wyłącznie jako
-przeszkoda. Oprę się przede wszystkim na pracy Rosy Menkman *The Glitch Moment(um)*[^2], artystki
+uznaje się medium, którego widz w ogóle nie zauważa[^1]. W tym podrozdziale przyjrzę się
+pojęciu glitchu, które powstało w odniesieniu do mediów technicznych, czyli takich, w których obraz
+zapisuje, przetwarza i odtwarza urządzenie. Postaram się określić, dlaczego błąd przestał być w sztuce
+traktowany wyłącznie jako przeszkoda, oraz sprawdzić, na ile to pojęcie da się przenieść na animację,
+także rysunkową. Oprę się przede wszystkim na pracy Rosy Menkman *The Glitch Moment(um)*[^2], artystki
 i badaczki, której książka należy do podstawowych publikacji dotyczących estetyki błędu w mediach
 cyfrowych.
 
@@ -29,16 +31,20 @@ oczekiwanego lub konwencjonalnego przepływu informacji albo znaczenia w (cyfrow
 komunikacji, które skutkuje dostrzeżonym wypadkiem lub błędem*”[^5]. W tej definicji szczególnie
 istotne wydają się dwa elementy. Pierwszym jest to, że o istnieniu glitchu decyduje odbiorca, który
 dostrzega zerwanie, a nie wyłącznie stan urządzenia. Drugim jest dopuszczenie zerwania symulowanego,
-czyli takiego, które zostało świadomie zaprojektowane. Ta druga kwestia ma szczególne znaczenie
+czyli takiego, które zostało świadomie zaprojektowane. Ta druga kwestia ma duże znaczenie
 w kontekście animacji, w której niemal każdy element obrazu jest wynikiem decyzji twórcy. Szerzej
 omówię ją w kolejnym podrozdziale, poświęconym różnicy między błędem prawdziwym a intencjonalnym.
+Zwracam uwagę także na to, że słowo „*cyfrowych*” autorka umieściła w nawiasie. Definicja nie wiąże
+więc glitchu na stałe z technologią cyfrową, co pozwala mi odnieść ją również do błędu, który powstaje
+w rysunku.
 
 Ważne jest również odróżnienie glitchu od zwykłej awarii. Menkman ujmuje to krótko: „*awaria to
 zjawisko, które trzeba przezwyciężyć, natomiast glitch zostaje włączony w dalsze procesy technologiczne
 lub interpretacyjne*”[^6]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
 zależy od tego, kto na nie patrzy i co o nim wie. Ten sam rozpadający się kadr dla technika będzie
 usterką do naprawienia, natomiast dla widza, który nie zna jego przyczyny, może stać się obrazem
-wymagającym odczytania. W animacji rysunkowej podobnie działa drgająca linia. Animator wie, że wynika
+wymagającym odczytania. Spróbuję przenieść to rozróżnienie na animację rysunkową, w której podobnie
+działa drgająca linia. Animator wie, że wynika
 ona z niemożności narysowania dwa razy tej samej kreski, natomiast widz odbiera ją jako cechę rysunku,
 dzięki której postać wydaje się żywa. O tym, czy błąd zostanie zauważony i zinterpretowany, decyduje więc
 w dużej mierze wiedza, a raczej niewiedza odbiorcy na temat procesu, który doprowadził do jego
@@ -99,6 +105,8 @@ sztuczną inteligencję.
 | Cascone: „porażka” jako estetyka, kontrola nad technologią to złudzenie | Menkman s. 33 (motto) | **poprawione przy kontroli**: pierwsza wersja była niemal tłumaczeniem zdania bez cudzysłowu → zamienione na cytat dosłowny z przypisem; kontekst (muzyka elektroniczna, trzaski) własny |
 | Definicja glitchu | s. 9 | cytat w cudzysłowie + przypis |
 | Dwa elementy definicji (odbiorca, „symulowane”) | — | własna analiza definicji |
+| Nawias przy „(cyfrowych)” → definicja otwarta na błąd w rysunku | s. 9 (słowo z cytowanej definicji) | **własna interpretacja** (dodane 2026-12-01) |
+| Zdanie zapowiadające: glitch jako pojęcie z mediów technicznych, przeniesienie na animację rysunkową | — | własny tekst (2026-12-01) |
 | Awaria a glitch | s. 27 | cytat + przypis; dalej **własny wniosek** (technik vs widz) i własny przykład (drgająca linia). Tok wywodu Menkman o „raporcie o usterce” celowo pominięty |
 | „nie udaje mu się zniknąć” | s. 14 | cytat + przypis |
 | Trzy przykłady: kompresja, rysa, drgająca linia; „warstwa interpretacyjna” | — | własne przykłady i wniosek |
