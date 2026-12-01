@@ -59,9 +59,24 @@ skompresowany. Rysa na taśmie przypomina, że film jest fizycznym przedmiotem. 
 że każdą klatkę narysował człowiek. W każdym z tych przypadków błąd tworzy dodatkową warstwę
 interpretacyjną: obok tego, co obraz przedstawia, widzimy również to, z czego i w jaki sposób powstał.
 
-Według autorki glitch pozwala „*zajrzeć w zwykle zakryty język maszyny*”, a zamiast podtrzymywać
+Według Menkman glitch pozwala „*zajrzeć w zwykle zakryty język maszyny*”, a zamiast podtrzymywać
 złudzenie sprawnie działającego interfejsu, „*chwyta maszynę w chwili, gdy sama się odsłania*”[^8].
-Menkman zaznacza jednak, że takie odsłonięcie ma charakter chwilowy[^9]. Dobrze widać to na przykładzie
+Przez język maszyny rozumiem tu wszystko, co urządzenie robi z obrazem, zanim ten trafi do widza:
+zapis, kompresję, przesyłanie sygnału. Na co dzień ta warstwa pozostaje ukryta, ponieważ technologia
+jest projektowana tak, aby użytkownik o niej zapomniał. Wspomniany już kadr rozpadający się na bloki
+pokazuje nie tylko to, że obraz został skompresowany, lecz także to, w jaki sposób kodek go dzieli
+i zapisuje. Istotne jest przy tym, że maszyna odsłania się
+sama. To nie odbiorca ją otwiera i bada, lecz zakłócenie przyłapuje ją w chwili, w której przestaje
+ukrywać swoje działanie.
+
+Menkman podkreśla jednak, że takie odsłonięcie trwa krótko. Opisuje je pojęciem moment(um), od którego
+pochodzi tytuł jej książki. Łączy ono dwa angielskie słowa: moment, czyli chwilę, oraz momentum, czyli
+rozpęd. Pierwszą częścią jest chwila szoku, w której obraz przestaje cokolwiek znaczyć, a widz nie wie,
+co się właściwie dzieje. Ta chwila uruchamia dalszy proces: zakłócenie może okazać się zwykłą awarią
+albo przynieść nową wiedzę o tym, jak działa medium[^9]. Kiedy glitch zostaje nazwany i zrozumiany,
+traci swoją siłę. Przestaje być zaskoczeniem, a staje się rozpoznawalną formą, co autorka ujmuje
+krótko: „*glitch stał się nowym trybem*”[^9b]. Już na początku książki Menkman stwierdza zresztą, że
+każda forma glitchu prędzej czy później staje się modą[^9c]. Dobrze widać to na przykładzie
 datamoshingu. Efekt płynnego przenikania się ujęć, który jeszcze kilkanaście lat temu zaskakiwał
 widzów teledysków, dziś jest dostępny jako gotowa wtyczka do programów montażowych[^10]. Błąd, który raz
 został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kolejnym efektem do wyboru.
@@ -93,6 +108,8 @@ sztuczną inteligencję.
 [^7]: Ibidem, s. 14.
 [^8]: Ibidem, s. 29-30.
 [^9]: Ibidem, s. 31.
+[^9b]: Ibidem.
+[^9c]: Ibidem, s. 8.
 [^10]: Por. ibidem, s. 55.
 [^11]: Ibidem, s. 11.
 
@@ -114,6 +131,10 @@ sztuczną inteligencję.
 | „nie udaje mu się zniknąć” | s. 14 | cytat + przypis |
 | Trzy przykłady: kompresja, rysa, drgająca linia; „warstwa interpretacyjna” | — | własne przykłady i wniosek |
 | „zakryty język maszyny”, „chwyta maszynę…” | s. 29–30 | cytaty + przypis |
+| Język maszyny = zapis, kompresja, sygnał; przykład kodeka; „maszyna odsłania się sama” | — | **własne objaśnienie** cytatów z s. 29–30 (dodane 2026-12-01) |
+| Moment(um): chwila szoku + rozpęd (awaria albo nowa wiedza) | s. 31 | parafraza z przypisem, sformułowania własne (2026-12-01) |
+| „glitch stał się nowym trybem” | s. 31 („The glitch has become a new mode”) | cytat + przypis (2026-12-01) |
+| Każda forma glitchu staje się modą | s. 8 („Every form of glitch (…) will eventually become a new fashion”) | parafraza z przypisem (2026-12-01) |
 | Chwilowość odsłonięcia | s. 31 | jedno zdanie odwołania + przypis; przykład datamoshingu własny (Menkman pisze o modzie na datamosh na s. 55, ale nie o wtyczkach w tym ujęciu) |
 | Czarna skrzynka | — | własna teza pracy |
 | „odciski palców niedoskonałości” | s. 11 | cytat + przypis; rozszerzenie metafory oznaczone jako własne |
