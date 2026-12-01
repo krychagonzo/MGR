@@ -34,7 +34,8 @@ dostrzega zerwanie, a nie wyłącznie stan urządzenia. Drugim jest dopuszczenie
 czyli takiego, które zostało świadomie zaprojektowane. Ta druga kwestia ma duże znaczenie
 w kontekście animacji, w której niemal każdy element obrazu jest wynikiem decyzji twórcy. Szerzej
 omówię ją w kolejnym podrozdziale, poświęconym różnicy między błędem prawdziwym a intencjonalnym.
-Zwracam uwagę także na to, że słowo „*cyfrowych*” autorka umieściła w nawiasie. Definicja nie wiąże
+Zwracam uwagę także na to, że słowo „*cyfrowych*” autorka umieściła w nawiasie. Potwierdza to sama Menkman, pisząc tuż po definicji, że
+„*glitch, tak jak go rozumiem, nie zawsze jest wyłącznie skutkiem usterki technicznej*”[^5b]. Definicja nie wiąże
 więc glitchu na stałe z technologią cyfrową, co pozwala mi odnieść ją również do błędu, który powstaje
 w rysunku.
 
@@ -87,6 +88,7 @@ sztuczną inteligencję.
 [^3]: Zob. K. Cascone, „The Aesthetics of Failure: Post-Digital Tendencies in Contemporary Computer Music”, „Computer Music Journal”, vol. 24, nr 4, 2000, s. 12-18.
 [^4]: Ibidem, s. 13, cyt. za: R. Menkman, op. cit., s. 33.
 [^5]: R. Menkman, op. cit., s. 9.
+[^5b]: Ibidem.
 [^6]: Ibidem, s. 27.
 [^7]: Ibidem, s. 14.
 [^8]: Ibidem, s. 29-30.
@@ -105,7 +107,8 @@ sztuczną inteligencję.
 | Cascone: „porażka” jako estetyka, kontrola nad technologią to złudzenie | Menkman s. 33 (motto) | **poprawione przy kontroli**: pierwsza wersja była niemal tłumaczeniem zdania bez cudzysłowu → zamienione na cytat dosłowny z przypisem; kontekst (muzyka elektroniczna, trzaski) własny |
 | Definicja glitchu | s. 9 | cytat w cudzysłowie + przypis |
 | Dwa elementy definicji (odbiorca, „symulowane”) | — | własna analiza definicji |
-| Nawias przy „(cyfrowych)” → definicja otwarta na błąd w rysunku | s. 9 (słowo z cytowanej definicji) | **własna interpretacja** (dodane 2026-12-01) |
+| Nawias przy „(cyfrowych)” → definicja otwarta na błąd w rysunku | s. 9 (słowo z cytowanej definicji) | **własna interpretacja** (dodane 2026-12-01); „(digital)” w nawiasie sprawdzone w PDF, s. 9 |
+| „glitch, tak jak go rozumiem, nie zawsze jest wyłącznie skutkiem usterki technicznej” | s. 9 („a glitch, as I see it, is not always strictly a result of a technical malfunction”) | cytat + przypis (Ibidem), dodane 2026-12-01 |
 | Zdanie zapowiadające: glitch jako pojęcie z mediów technicznych, przeniesienie na animację rysunkową | — | własny tekst (2026-12-01) |
 | Awaria a glitch | s. 27 | cytat + przypis; dalej **własny wniosek** (technik vs widz) i własny przykład (drgająca linia). Tok wywodu Menkman o „raporcie o usterce” celowo pominięty |
 | „nie udaje mu się zniknąć” | s. 14 | cytat + przypis |
