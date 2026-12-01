@@ -84,8 +84,8 @@ został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kole
 Ta obserwacja łączy się z jeszcze jednym wątkiem mojej pracy. Współczesne
 narzędzia generatywne, w tym modele tworzące ruchomy obraz, działają w dużej mierze na zasadzie czarnej
 skrzynki. Widzimy, co do nich wprowadzamy, i widzimy wynik, jednak proces prowadzący od jednego do
-drugiego pozostaje dla użytkownika nieczytelny. Pojęcie czarnej skrzynki wywodzi się z cybernetyki,
-gdzie oznaczało układ badany wyłącznie przez to, co do niego wchodzi i co z niego wychodzi, bez
+drugiego pozostaje dla użytkownika nieczytelny. Pojęcie czarnej skrzynki wypracowano w połowie
+XX wieku w inżynierii i cybernetyce, gdzie oznaczało układ badany wyłącznie przez to, co do niego wchodzi i co z niego wychodzi, bez
 zaglądania do środka[^12z]. Na obraz przeniósł je Vilém Flusser, który w ten sposób opisywał aparat
 fotograficzny: fotograf panuje nad tym, co do aparatu wprowadza,
 i nad obrazem, który z niego otrzymuje, ale nie nad tym, co dzieje się wewnątrz[^12a]. Narzędzia
@@ -118,7 +118,7 @@ generowanym przez sztuczną inteligencję.
 [^9b]: Ibidem.
 [^9c]: Ibidem, s. 8.
 [^10]: Por. ibidem, s. 55.
-[^12z]: Zob. W.R. Ashby, *An Introduction to Cybernetics*, Chapman & Hall, London 1956, rozdz. 6 („The Black Box”).
+[^12z]: Zob. np. W.R. Ashby, *An Introduction to Cybernetics*, Chapman & Hall, London 1956, rozdz. 6 („The Black Box”).
 [^12a]: Zob. V. Flusser, *Ku filozofii fotografii*, przeł. J. Maniecki, Akademia Sztuk Pięknych w Katowicach, Katowice 2004.
 [^11]: R. Menkman, op. cit., s. 11.
 
