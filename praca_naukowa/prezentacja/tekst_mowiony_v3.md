@@ -2,9 +2,11 @@
 
 To samo jest w notatkach prelegenta i w `prezentacja_mgr_v3_tekst_mowiony.pdf`. Tekst traktuj jako podpowiedź, mów własnymi słowami.
 
-## Slajd 1. Estetyka błędu w animacji. Ślad ręki a ślad maszyny
+## Slajd 1. Estetyka błędu w animacji. Od usterki do stylu
 
-Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej, czyli estetykę błędu w animacji. W największym skrócie interesuje mnie to, czym różni się błąd pozostawiony przez rękę człowieka od błędu wytworzonego przez maszynę, a szczególnie przez sztuczną inteligencję. Prezentacja składa się z pięciu części: najpierw opowiem, skąd wziął się pomysł, potem pokażę, jak błąd zmieniał się wraz z kolejnymi narzędziami, następnie przejdę do części teoretycznej, inspiracji, a na końcu do filmu, który jest praktyczną częścią dyplomu.
+Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej: Estetyka błędu w animacji. Od usterki do stylu. Interesuje mnie to, jak błąd, który na początku jest usterką do usunięcia, z czasem staje się świadomym środkiem wyrazu, a nawet stylem, i jak kolejne media przejmują błędy poprzednich.
+
+Najpierw opowiem, skąd wziął się pomysł, potem pokażę, jak błąd zmieniał się wraz z kolejnymi narzędziami, od ręki animatora po sztuczną inteligencję. Następnie przedstawię roboczą tezę, a na końcu film, który jest praktyczną częścią dyplomu.
 
 ## Slajd 2. AI
 
