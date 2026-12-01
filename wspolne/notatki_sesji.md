@@ -100,3 +100,15 @@
 - **Klamra:** pierwsze ujęcie z góry — kostka na trawniku jak czarny kwadrat; koniec — *Czarny kwadrat* Malewicza.
 - Badminton przez drut kolczasty / sekwencja w duchu plakatu — STARY KONCEPT, porzucony.
 - Zostaje: człowiek wędrujący po czarnym kwadracie na końcu.
+
+## 2026-12-01 — praca teoretyczna: redakcja 1.1 + zmiana osi pracy
+- 1.1 (`praca_naukowa/szkice/rozdzial1_1_glitch.md`): cytaty w cudzysłowie i kursywą (decyzja autora, odbiega
+  od wskazówek uczelni — potwierdzić z promotorem); przypisy w docx 10 pt; glitch opisany jako pojęcie z mediów
+  technicznych, przeniesione na rysunek (nawias „(digital)” i cytat s. 9); objaśniony moment(um) (s. 8, 29–31).
+- Czarna skrzynka: na razie bez źródła — propozycja oparcia: Latour (blackboxing) + Flusser w 1.1, Ashby + Burrell
+  w rozdz. 4. Niezrobione.
+- **Zmiana osi pracy (decyzja autora):** zamiast porównania „ślad ręki vs ślad maszyny” — **obieg błędu**:
+  jak błąd przechodzi od usterki do stylu i jak kolejne media przejmują błędy poprzednich (silnik: moment(um)
+  Menkman). Rozdz. 2–4 (ręka, dawna technologia, AI) zostają, zmienia się oś. Teza obecność/nieobecność —
+  najwyżej jeden z wątków. Do zrobienia: sformułować pytanie i tezę, nowy tytuł, przepisać koniec 1.1.
+- Autor ma wrażenie, że 1.1 brzmi „aż za dobrze” — do przejrzenia pod kątem własnego głosu.
