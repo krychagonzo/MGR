@@ -4,7 +4,6 @@ Format wg `praca_naukowa/zasady_redakcyjne.md`. Układ alfabetyczny. Kolumna „
 wchodzi do pracy.
 
 ## Literatura
-- Ashby W.R., *An Introduction to Cybernetics*, Chapman & Hall, London 1956. — *użyte: 1.1 (Zob., rozdz. 6)* — [polski przekład do sprawdzenia w katalogu BN]
 - Cascone K., „The Aesthetics of Failure: Post-Digital Tendencies in Contemporary Computer Music”, „Computer
   Music Journal”, vol. 24, nr 4, 2000, s. 12-18. — *użyte: 1.1 (cyt. za Menkman)* — [zakres stron do potwierdzenia]
 - Flusser V., *Ku filozofii fotografii*, przeł. J. Maniecki, Akademia Sztuk Pięknych w Katowicach, Katowice 2004. — *użyte: 1.1 (Zob.)*
