@@ -6,7 +6,7 @@ To samo jest w notatkach prelegenta i w `prezentacja_mgr_v3_tekst_mowiony.pdf`. 
 
 Dzień dobry. Chciałbym przedstawić temat mojej pracy magisterskiej, czyli estetykę błędu w animacji. W największym skrócie interesuje mnie to, czym różni się błąd pozostawiony przez rękę człowieka od błędu wytworzonego przez maszynę, a szczególnie przez sztuczną inteligencję. Prezentacja składa się z pięciu części: najpierw opowiem, skąd wziął się pomysł, potem pokażę, jak błąd zmieniał się wraz z kolejnymi narzędziami, następnie przejdę do części teoretycznej, inspiracji, a na końcu do filmu, który jest praktyczną częścią dyplomu.
 
-## Slajd 2. ‹#›
+## Slajd 2. AI
 
 Punktem wyjścia tej pracy jest sztuczna inteligencja, a dokładniej to, jak w ostatnich latach weszła do świata ruchomego obrazu. Sam przez lata zajmowałem się animacją 3D, więc obserwowałem to z bliska.
 
@@ -36,13 +36,9 @@ Mamy więc ten sam gatunek, ale dwa zupełnie różne rodzaje błędu. W datamos
 
 Od tego błędu sztucznej inteligencji chciałbym przejść do pytania szerszego: czy to w ogóle coś nowego? Okazuje się, że każde narzędzie do tworzenia ruchomego obrazu miało swój charakterystyczny błąd.
 
-## Slajd 6. Odsłania medium
+## Slajd 6. Każde nowe medium ma swój błąd
 
-Pierwsza rzecz to samo pojęcie błędu. Wydaje mi się, że błąd ma trzy ważne cechy. Po pierwsze odsłania medium: na co dzień obraz ma być przezroczysty, nie zauważamy, że jest skompresowany albo narysowany, i dopiero błąd nam o tym przypomina. Po drugie zależy od odbiorcy: dla technika będzie usterką do naprawienia, a dla widza może być czymś, co trzeba odczytać. Po trzecie błąd może być prawdziwy, czyli przypadkowy, albo zaprojektowany, czyli świadomie wywołany. Ta ostatnia kwestia jest dla animacji bardzo ważna, bo w animacji prawie wszystko jest decyzją twórcy.
-
-## Slajd 7. Każde nowe medium ma swój błąd
-
-Jeśli spojrzymy szerzej, okaże się, że każde nowe medium miało swój charakterystyczny błąd.
+Jeśli spojrzymy szerzej, okaże się, że błąd nie jest wynalazkiem sztucznej inteligencji. Każde nowe medium miało swój charakterystyczny błąd, i to nie tylko maszyna, ale też ludzka ręka.
 
 W animacji rysunkowej była to drgająca linia, bo nie da się dwa razy narysować identycznej kreski. Za chwilę opowiem o niej więcej.
 
@@ -56,15 +52,15 @@ Kompresja cyfrowa ma swoje bloki, rozmycia i wspomniany już datamosh.
 
 A dziś modele generatywne mają morfing, migotanie i przedmioty, które tylko udają istniejące.
 
-Widać tu pewien powtarzający się schemat. Najpierw nowe medium ma swój błąd, który traktujemy jako usterkę i staramy się go usunąć. Potem ktoś zaczyna go świadomie używać, a z czasem błąd staje się rozpoznawalnym stylem, a nawet gotowym filtrem. Dlatego uważam, że to, co uznajemy za błąd, jest w dużej mierze umowne.
+Widać tu pewien powtarzający się schemat. Najpierw nowe medium ma swój błąd, który traktujemy jako usterkę i staramy się go usunąć. Potem ktoś zaczyna go świadomie używać, a z czasem błąd staje się rozpoznawalnym stylem, a nawet gotowym filtrem. W pracy przyjrzę się bliżej trzem z tych obszarów: ręce, dawnym technologiom i sztucznej inteligencji.
 
-## Slajd 8. Ślad ręki
+## Slajd 7. Ślad ręki
 
 Przechodzę teraz do pierwszego obszaru, czyli śladu ręki w animacji rysunkowej. Najbardziej oczywistym przykładem jest drgająca linia. Animator rysował kolejne klatki, odrysowując je z poprzednich na podświetlanym stole, ale nigdy nie da się narysować dwa razy dokładnie tej samej kreski. Linia lekko pulsuje, a widz odbiera to jako życie rysunku.
 
 Tu dochodzę do czegoś, co wydaje mi się ciekawe. Przez długi czas studia starały się ten ślad ukryć. Kreska miała być coraz czystsza, coraz bardziej wygładzona, bo taka forma lepiej się sprzedawała. Nie można zapominać, że obok wartości artystycznej zawsze stał rynek i to wielkie studia wyznaczały kierunek. Dziś jest odwrotnie: drgająca linia, którą kiedyś usuwano, uchodzi za coś wartościowego, a duże produkcje, takie jak Spider-Man Uniwersum czy Arcane, świadomie do śladu ręki wracają. Są w dużej mierze zrobione w 3D, ale artyści ręcznie dorysowują na nich kreskę i malują tekstury. Ślad ręki przestał być koniecznością wynikającą z techniki, a stał się wyborem estetycznym. To, co było usterką, stało się stylem.
 
-## Slajd 9. Ślad dawnej technologii
+## Slajd 8. Ślad dawnej technologii
 
 Drugi obszar to dawne technologie, czyli błąd, który nie pochodzi od człowieka, tylko od nośnika. Najciekawszym przykładem jest dla mnie kserografia w filmie Sto jeden dalmatyńczyków z 1961 roku. Wcześniej rysunki animatorów były ręcznie przenoszone na przezroczyste folie przez dział tuszowania. W Dalmatyńczykach kreskę animatora skopiowano na folię maszynowo, kserokopiarką. Efekt był ciekawy: maszyna usunęła jedną rękę, czyli osoby, która tuszowała, a wzmocniła drugą, czyli rękę animatora, bo na ekran trafiła jego szkicowa, nerwowa kreska. Do tego doszedł podpis samej maszyny: jednolita czarna linia i ślady tonera.
 
@@ -72,7 +68,7 @@ Podobnie działa taśma filmowa, na której zostają rysy i kurz, czy kompresja 
 
 I znowu powtarza się ten sam schemat: najpierw coś jest usterką, a potem staje się stylem. Dziś mamy filtry starej taśmy, a datamosh z teledysków zamienił się w efekt, który można kliknąć w programie. Rosa Menkman zauważa, że kiedy błąd zostaje nazwany i opanowany, przestaje zaskakiwać i staje się zwykłym efektem.
 
-## Slajd 10. Ślad maszyny: sztuczna inteligencja
+## Slajd 9. Ślad maszyny: sztuczna inteligencja
 
 Trzeci obszar to sztuczna inteligencja i tu sytuacja wygląda inaczej. Model uczy się na ogromnej liczbie obrazów, a to, co generuje, jest czymś w rodzaju średniej z tego wszystkiego, co widział. Hito Steyerl nazywa takie obrazy właśnie obrazami średnimi. Stąd bierze się ta charakterystyczna, trochę gładka i plastikowa estetyka.
 
@@ -81,6 +77,18 @@ Ciekawe jest też pytanie, czy maszyna w ogóle się myli. Kiedy model rysuje d�
 Mimo to artyści coraz częściej świadomie wykorzystują te błędy, tak jak Paul Trillo w teledysku, który pokazywałem na początku. Ja też zamierzam z nich korzystać w swoim filmie.
 
 Najbardziej interesuje mnie tu ruch. Błędy AI w wideo dzieją się w czasie, między klatkami: postać migocze, przedmiot płynnie zamienia się w inny. Migotanie AI z daleka wygląda podobnie do drgającej linii z animacji rysunkowej. Różnica polega na tym, że za drgającą linią stała czyjaś ręka, a za migotaniem AI nie stoi nikt. Właśnie temu chcę się przyjrzeć w pracy, patrząc na wideo z AI przez to, co wiemy o animacji.
+
+## Slajd 10. Odsłania medium
+
+Po przejściu przez rękę, dawne technologie i sztuczną inteligencję widać, że błąd w każdym z tych mediów ma kilka wspólnych cech.
+
+Po pierwsze odsłania medium. Na co dzień obraz ma być przezroczysty: nie zauważamy, że jest narysowany, nagrany na taśmę czy skompresowany. Dopiero błąd nam o tym przypomina, czy to drgająca linia, rysa, czy sześć palców.
+
+Po drugie zależy od odbiorcy. Ten sam błąd dla technika jest usterką do naprawienia, a dla widza czy artysty może być czymś, co warto odczytać albo świadomie wykorzystać.
+
+Po trzecie błąd może być prawdziwy, czyli przypadkowy, albo zaprojektowany, czyli świadomie wywołany. Dla animacji to szczególnie ważne, bo tu prawie wszystko jest decyzją twórcy, a ten sam efekt może powstać przez przypadek albo zostać starannie zaplanowany.
+
+Z tego wszystkiego wynika, że to, co uznajemy za błąd, jest w dużej mierze umowne. Zależy od tego, czy potrafimy go ukryć i czy chcemy go pokazać.
 
 ## Slajd 11. Teza
 
