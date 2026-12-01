@@ -117,7 +117,7 @@ generowanym przez sztuczną inteligencję.
 [^9b]: Ibidem.
 [^9c]: Ibidem, s. 8.
 [^10]: Por. ibidem, s. 55.
-[^12a]: Zob. V. Flusser, *Ku filozofii fotografii*, przeł. J. Maniecki, Akademia Sztuk Pięknych w Katowicach, Katowice 2004.
+[^12a]: Zob. V. Flusser, *Towards a Philosophy of Photography*, przeł. A. Mathews, Reaktion Books, London 2000, s. 27-28.
 [^11]: R. Menkman, op. cit., s. 11.
 
 ---
@@ -145,7 +145,7 @@ generowanym przez sztuczną inteligencję.
 | Chwilowość odsłonięcia | s. 31 | jedno zdanie odwołania + przypis; przykład datamoshingu własny (Menkman pisze o modzie na datamosh na s. 55, ale nie o wtyczkach w tym ujęciu) |
 | Czarna skrzynka | — | własna teza pracy |
 | Czarna skrzynka z inżynierii i cybernetyki | — | wiedza ogólna, bez przypisu (decyzja autora 2026-12-01; Ashby usunięty) |
-| Flusser przeniósł pojęcie na fotografię (aparat) | Flusser 2004 | odwołanie „Zob.” bez cytatu (2026-12-01); **strona do uzupełnienia** po lekturze; zdanie własne |
+| Flusser przeniósł pojęcie na fotografię (aparat) | Flusser 2000 (ang.), s. 27-28 („It is a black box”, s. 27; input/output, s. 27-28) | odwołanie „Zob.” bez cytatu; strona sprawdzona w PDF 2026-12-01; zdanie własne |
 | Drgająca linia: „Jako animator wiem…” | — | własna praktyka, bez przypisu (decyzja 2026-12-01) |
 | „odciski palców niedoskonałości” | s. 11 | cytat + przypis; rozszerzenie metafory oznaczone jako własne |
 

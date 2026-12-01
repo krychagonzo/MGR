@@ -6,7 +6,7 @@ wchodzi do pracy.
 ## Literatura
 - Cascone K., „The Aesthetics of Failure: Post-Digital Tendencies in Contemporary Computer Music”, „Computer
   Music Journal”, vol. 24, nr 4, 2000, s. 12-18. — *użyte: 1.1 (cyt. za Menkman)* — [zakres stron do potwierdzenia]
-- Flusser V., *Ku filozofii fotografii*, przeł. J. Maniecki, Akademia Sztuk Pięknych w Katowicach, Katowice 2004. — *użyte: 1.1 (Zob.)*
+- Flusser V., *Towards a Philosophy of Photography*, przeł. A. Mathews, Reaktion Books, London 2000. — *użyte: 1.1 (Zob., s. 27-28)* — [wyd. pol.: *Ku filozofii fotografii*, przeł. J. Maniecki, ASP Katowice 2004 — nieużyte, brak egzemplarza]
 - Menkman R., *The Glitch Moment(um)*, Institute of Network Cultures, Amsterdam 2011. — *użyte: 1.1*
 
 ## Do dodania, gdy zostaną użyte (lista roboczych źródeł)
