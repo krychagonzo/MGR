@@ -1,6 +1,11 @@
 # Propozycja spisu treści pracy teoretycznej (wersja robocza, 2026-11-04)
 
-**Temat:** Estetyka błędu w animacji. Ślad ręki a ślad maszyny
+> **Aktualizacja 2026-12-01:** oś pracy zmieniona z porównania „ręka vs maszyna” na **obieg błędu**
+> (od usterki do stylu). Układ rozdziałów 2–4 zostaje, ale każdy ma śledzić, jak błąd danego obszaru
+> zostaje oswojony i przejęty przez kolejne media. Tytuł do ustalenia.
+
+**Temat:** Estetyka błędu w animacji (podtytuł do ustalenia; propozycje: *Od usterki do stylu*;
+*Obieg błędu. Ręka, technologia i sztuczna inteligencja w animacji*). Dawny: *Ślad ręki a ślad maszyny*.
 **Objętość orientacyjna:** ok. 30 stron (do potwierdzenia z promotorem)
 Lektury z `praca_naukowa/wazne_lektury/TOP6_lektury.md`: [M] Mihailova, [F] Frank, [Fl] Flusser,
 [Me] Menkman, [S] Steyerl; [V] Virilio; rezerwa: Lem, Torre, Eisenstein, Hicks i in., Wójtowicz.
@@ -10,9 +15,13 @@ Lektury z `praca_naukowa/wazne_lektury/TOP6_lektury.md`: [M] Mihailova, [F] Fran
 ## Wstęp (ok. 3 s.)
 - Punkt wyjścia: czarna skrzynka — wiemy, co wchodzi i co wychodzi, nie wiemy, co dzieje się pomiędzy. [Fl], Lem
 - Dlaczego teraz: AI w animacji i spory wokół niej (krótko, 2016–2026).
-- Pytanie badawcze: czym różni się błąd ręki od błędu maszyny jako ślad procesu w animacji?
-- Teza robocza: błąd ręki jest śladem obecności, błąd dawnej technologii wypadkiem nośnika,
-  a błąd AI śladem nieobecności; błąd to moment, w którym czarna skrzynka się uchyla.
+- Pytanie badawcze (2026-12-01): jak błąd w animacji przechodzi od usterki do stylu i w jaki sposób
+  kolejne media przejmują błędy swoich poprzedników?
+- Teza robocza (2026-12-01): błąd nie znika wraz z doskonaleniem medium, lecz krąży — usterka jednego
+  medium, gdy zostanie zrozumiana, staje się stylem następnego (moment(um), Menkman). AI uczy się na obrazach
+  z całą tą historią błędów i oddaje je uśrednione, ale tworzy też błędy nowe (morfing, migotanie), które są
+  jeszcze na etapie „momentu”. Nazwanie ich pojęciami teorii animacji = własny wkład.
+- Dawna teza (ślad obecności / wypadek nośnika / ślad nieobecności) — najwyżej jeden z wątków.
 - Metoda: analiza porównawcza wybranych filmów, lektura teoretyczna, refleksja nad własnym filmem.
 
 ## Rozdział 1. Błąd jako pojęcie (ok. 5 s.)

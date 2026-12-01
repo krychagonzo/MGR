@@ -81,7 +81,7 @@ datamoshingu. Efekt płynnego przenikania się ujęć, który jeszcze kilkanaśc
 widzów teledysków, dziś jest dostępny jako gotowa wtyczka do programów montażowych[^10]. Błąd, który raz
 został zrozumiany i oswojony, przestaje cokolwiek odsłaniać i staje się kolejnym efektem do wyboru.
 
-Ta obserwacja stanowi punkt wyjścia dla pytania, które towarzyszy całej mojej pracy. Współczesne
+Ta obserwacja łączy się z jeszcze jednym wątkiem mojej pracy. Współczesne
 narzędzia generatywne, w tym modele tworzące ruchomy obraz, działają w dużej mierze na zasadzie czarnej
 skrzynki. Widzimy, co do nich wprowadzamy, i widzimy wynik, jednak proces prowadzący od jednego do
 drugiego pozostaje dla użytkownika nieczytelny. W mojej pracy traktuję błąd jako moment, w którym ta
@@ -91,10 +91,12 @@ przez moment widać, że za płynnym obrazem stoi określony mechanizm.
 Menkman zwraca również uwagę na to, że żadne medium nie jest od błędu wolne. W manifeście dołączonym
 do książki pisze, że każda kolejna, udoskonalona technika „*zawsze będzie miała własne, wpisane w nią
 odciski palców niedoskonałości*”[^11]. Autorka odnosi się tu do niedoskonałości samej technologii.
-W mojej pracy rozszerzam tę metaforę i zadaję pytanie, czym różni się odcisk pozostawiony przez rękę
-animatora od odcisku pozostawionego przez maszynę. Kolejne rozdziały są próbą odpowiedzi na to pytanie
-w odniesieniu do animacji rysunkowej, dawnych technologii obrazu oraz obrazu generowanego przez
-sztuczną inteligencję.
+Jeśli zestawić to z jej wcześniejszą obserwacją, że każdy glitch z czasem staje się modą, pojawia się
+pytanie, które towarzyszy całej mojej pracy: jak błąd w animacji przechodzi od usterki do stylu
+i w jaki sposób kolejne media przejmują błędy swoich poprzedników. Przypuszczam, że nowe media nie
+tyle usuwają niedoskonałości dawnych, ile przejmują je, często jako cytat albo gotowy efekt. Kolejne
+rozdziały śledzą ten proces w animacji rysunkowej, w dawnych technologiach obrazu oraz w obrazie
+generowanym przez sztuczną inteligencję.
 
 ---
 
