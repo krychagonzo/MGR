@@ -11,7 +11,10 @@
 ## W tekście
 - Tytuły książek, utworów, filmów, dzieł sztuki: **wielką literą, kursywą, bez cudzysłowu** (*Mary i Max*).
 - Tytuły czasopism: zwykłą czcionką, **w cudzysłowie** („Images”).
-- Cytaty: w cudzysłowie, **bez kursywy**, wplecione w akapit; każdy z podanym źródłem.
+- Cytaty: **w cudzysłowie i kursywą** („*tekst cytatu*”), wplecione w akapit; każdy z podanym źródłem.
+  Decyzja autora (2026-12-01), żeby cytat był od razu odróżnialny od własnego tekstu. **Odbiega od wskazówek
+  uczelni** (tam: cudzysłów, bez kursywy) — potwierdzić z promotorem. Cudzysłowu nie używamy do innych celów
+  (ironia, wyróżnienie słowa), żeby oznaczał wyłącznie cytat.
 - Opuszczenie w cytacie: **(…)** — wielokropek w nawiasie okrągłym. Wtrącenie autora: **[…]** w kwadratowym.
 
 ## Przypisy (dolne) — przyjęty system w tej pracy

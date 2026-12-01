@@ -18,42 +18,42 @@ cyfrowych.
 
 Zainteresowanie błędem nie pojawiło się w sztuce nagle. Pod koniec XX wieku twórcy muzyki
 elektronicznej zaczęli świadomie wykorzystywać trzaski, przeskoki i usterki sprzętu jako materiał
-kompozycji[^3]. Jak pisał Kim Cascone, kompozytor i teoretyk tego nurtu, „»porażka« stała się pod koniec
+kompozycji[^3]. Jak pisał Kim Cascone, kompozytor i teoretyk tego nurtu, „*»porażka« stała się pod koniec
 XX wieku istotną estetyką w wielu dziedzinach sztuki, przypominając nam, że nasza kontrola nad
-technologią jest złudzeniem”[^4]. To spostrzeżenie dobrze oddaje zmianę, która nastąpiła w podejściu do błędu: usterka,
+technologią jest złudzeniem*”[^4]. To spostrzeżenie dobrze oddaje zmianę, która nastąpiła w podejściu do błędu: usterka,
 dotąd ukrywana, zaczęła być pokazywana i analizowana.
 
 Menkman nazywa ten rodzaj zakłócenia glitchem i proponuje jego definicję, która wychodzi poza czysto
-techniczne rozumienie usterki. Jak pisze autorka, glitch to „(rzeczywiste i/lub symulowane) zerwanie
+techniczne rozumienie usterki. Jak pisze autorka, glitch to „*(rzeczywiste i/lub symulowane) zerwanie
 oczekiwanego lub konwencjonalnego przepływu informacji albo znaczenia w (cyfrowych) systemach
-komunikacji, które skutkuje dostrzeżonym wypadkiem lub błędem”[^5]. W tej definicji szczególnie
+komunikacji, które skutkuje dostrzeżonym wypadkiem lub błędem*”[^5]. W tej definicji szczególnie
 istotne wydają się dwa elementy. Pierwszym jest to, że o istnieniu glitchu decyduje odbiorca, który
-dostrzega zerwanie, a nie wyłącznie stan urządzenia. Drugim jest dopuszczenie zerwania „symulowanego”,
+dostrzega zerwanie, a nie wyłącznie stan urządzenia. Drugim jest dopuszczenie zerwania symulowanego,
 czyli takiego, które zostało świadomie zaprojektowane. Ta druga kwestia ma szczególne znaczenie
 w kontekście animacji, w której niemal każdy element obrazu jest wynikiem decyzji twórcy. Szerzej
 omówię ją w kolejnym podrozdziale, poświęconym różnicy między błędem prawdziwym a intencjonalnym.
 
-Ważne jest również odróżnienie glitchu od zwykłej awarii. Menkman ujmuje to krótko: „awaria to
+Ważne jest również odróżnienie glitchu od zwykłej awarii. Menkman ujmuje to krótko: „*awaria to
 zjawisko, które trzeba przezwyciężyć, natomiast glitch zostaje włączony w dalsze procesy technologiczne
-lub interpretacyjne”[^6]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
+lub interpretacyjne*”[^6]. Rozumiem to w ten sposób, że glitch nie jest cechą samego zdarzenia, lecz
 zależy od tego, kto na nie patrzy i co o nim wie. Ten sam rozpadający się kadr dla technika będzie
 usterką do naprawienia, natomiast dla widza, który nie zna jego przyczyny, może stać się obrazem
 wymagającym odczytania. W animacji rysunkowej podobnie działa drgająca linia. Animator wie, że wynika
 ona z niemożności narysowania dwa razy tej samej kreski, natomiast widz odbiera ją jako cechę rysunku,
-jego charakterystyczne „życie”. O tym, czy błąd zostanie zauważony i zinterpretowany, decyduje więc
+dzięki której postać wydaje się żywa. O tym, czy błąd zostanie zauważony i zinterpretowany, decyduje więc
 w dużej mierze wiedza, a raczej niewiedza odbiorcy na temat procesu, który doprowadził do jego
 powstania.
 
 Z tego wynika najważniejsza dla mnie właściwość glitchu, czyli jego zdolność do odsłaniania medium.
 Skoro idealne medium ma pozostać niewidoczne, to jego charakter ujawnia się dopiero wtedy, gdy przestaje
-spełniać to zadanie. Menkman zauważa, że „to, co czyni każde medium specyficznym, to sposób, w jaki nie
-udaje mu się zniknąć”[^7]. Kadr rozpadający się na bloki uświadamia widzowi, że oglądany obraz został
+spełniać to zadanie. Menkman zauważa, że „*to, co czyni każde medium specyficznym, to sposób, w jaki nie
+udaje mu się zniknąć*”[^7]. Kadr rozpadający się na bloki uświadamia widzowi, że oglądany obraz został
 skompresowany. Rysa na taśmie przypomina, że film jest fizycznym przedmiotem. Drgająca linia pokazuje,
 że każdą klatkę narysował człowiek. W każdym z tych przypadków błąd tworzy dodatkową warstwę
 interpretacyjną: obok tego, co obraz przedstawia, widzimy również to, z czego i w jaki sposób powstał.
 
-Według autorki glitch pozwala „zajrzeć w zwykle zakryty język maszyny”, a zamiast podtrzymywać
-złudzenie sprawnie działającego interfejsu, „chwyta maszynę w chwili, gdy sama się odsłania”[^8].
+Według autorki glitch pozwala „*zajrzeć w zwykle zakryty język maszyny*”, a zamiast podtrzymywać
+złudzenie sprawnie działającego interfejsu, „*chwyta maszynę w chwili, gdy sama się odsłania*”[^8].
 Menkman zaznacza jednak, że takie odsłonięcie ma charakter chwilowy[^9]. Dobrze widać to na przykładzie
 datamoshingu. Efekt płynnego przenikania się ujęć, który jeszcze kilkanaście lat temu zaskakiwał
 widzów teledysków, dziś jest dostępny jako gotowa wtyczka do programów montażowych[^10]. Błąd, który raz
@@ -67,8 +67,8 @@ skrzynka na chwilę się uchyla. Nie zostaje ona otwarta, ponieważ odsłonięci
 przez moment widać, że za płynnym obrazem stoi określony mechanizm.
 
 Menkman zwraca również uwagę na to, że żadne medium nie jest od błędu wolne. W manifeście dołączonym
-do książki pisze, że każda kolejna, udoskonalona technika „zawsze będzie miała własne, wpisane w nią
-odciski palców niedoskonałości”[^11]. Autorka odnosi się tu do niedoskonałości samej technologii.
+do książki pisze, że każda kolejna, udoskonalona technika „*zawsze będzie miała własne, wpisane w nią
+odciski palców niedoskonałości*”[^11]. Autorka odnosi się tu do niedoskonałości samej technologii.
 W mojej pracy rozszerzam tę metaforę i zadaję pytanie, czym różni się odcisk pozostawiony przez rękę
 animatora od odcisku pozostawionego przez maszynę. Kolejne rozdziały są próbą odpowiedzi na to pytanie
 w odniesieniu do animacji rysunkowej, dawnych technologii obrazu oraz obrazu generowanego przez
