@@ -24,7 +24,9 @@
 - Internet: jak wyżej + adres + `(dostęp: dd.mm.rrrr)`. Sam link nie jest przypisem.
 - **Konsekwencja skrótów (wybrane dla tej pracy):** `Ibidem` (to samo dzieło co w przypisie bezpośrednio wyżej),
   `op. cit.` (dzieło już cytowane wcześniej), `przeł.` (przekład), `tłum. własne` (cytaty przetłumaczone przez autora),
-  `cyt. za:` (gdy nie znamy bezpośredniego źródła), `zob.`, `por.`, `w:`, `s.`
+  `cyt. za:` (gdy nie znamy bezpośredniego źródła), `zob.`, `w:`, `s.`
+- **Nie używamy `por.`** (decyzja autora 2026-12-02): za duża drobiazgowość, brzmi nienaturalnie. Odwołanie do
+  źródła bez cytatu = zawsze `Zob.` ze stroną.
 - Cytaty z literatury obcojęzycznej: przy pierwszym przypisie adnotacja „Wszystkie cytaty z literatury anglojęzycznej
   podaję w tłumaczeniu własnym.”
 
