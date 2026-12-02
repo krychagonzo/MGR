@@ -116,7 +116,7 @@ generowanym przez sztuczną inteligencję.
 [^9]: Ibidem, s. 31.
 [^9b]: Ibidem.
 [^9c]: Ibidem, s. 8.
-[^10]: Por. ibidem, s. 55.
+[^10]: Zob. ibidem, s. 55.
 [^12a]: Zob. V. Flusser, *Towards a Philosophy of Photography*, przeł. A. Mathews, Reaktion Books, London 2000, s. 27-28.
 [^11]: R. Menkman, op. cit., s. 11.
 
@@ -142,7 +142,7 @@ generowanym przez sztuczną inteligencję.
 | Moment(um): chwila szoku + rozpęd (awaria albo nowa wiedza) | s. 31 | parafraza z przypisem, sformułowania własne (2026-12-01) |
 | „glitch stał się nowym trybem” | s. 31 („The glitch has become a new mode”) | cytat + przypis (2026-12-01) |
 | Każda forma glitchu staje się modą | s. 8 („Every form of glitch (…) will eventually become a new fashion”) | parafraza z przypisem (2026-12-01) |
-| Chwilowość odsłonięcia | s. 31 | jedno zdanie odwołania + przypis; przykład datamoshingu własny (Menkman pisze o modzie na datamosh na s. 55, ale nie o wtyczkach w tym ujęciu) |
+| Chwilowość odsłonięcia | s. 31 | jedno zdanie odwołania + przypis; zdanie o datamoshingu oparte na Menkman, s. 55 (teledyski z 2009 r., tutorial, wtyczki) — **poprawione 2026-12-02: „Por.” → „Zob.”**, bo autorka pisze o wtyczkach wprost; sformułowanie „dziś” własne |
 | Czarna skrzynka | — | własna teza pracy |
 | Czarna skrzynka z inżynierii i cybernetyki | — | wiedza ogólna, bez przypisu (decyzja autora 2026-12-01; Ashby usunięty) |
 | Flusser przeniósł pojęcie na fotografię (aparat) | Flusser 2000 (ang.), s. 27-28 („It is a black box”, s. 27; input/output, s. 27-28) | odwołanie „Zob.” bez cytatu; strona sprawdzona w PDF 2026-12-01; zdanie własne |
