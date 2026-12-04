@@ -64,9 +64,7 @@ Taśma, skaner i kompresja to już ślady nośnika, a nie czyjejś intencji. Ta�
 
 ## Slajd 9. Ślad maszyny: sztuczna inteligencja
 
-Ślad maszyny, czyli sztuczna inteligencja. To coś, co jest właściwie sumą wszystkiego. Żeby model był sprawny, dostaje ogromną ilość danych i jest na nich uczony. Wpuszczamy do niego bardzo dużo obrazów, a on je w pewien sposób uśrednia i pod nasze polecenie wypluwa wynik. To uśrednienie nie jest zawsze jednakowe, więc za każdym razem dostajemy inny wynik, ale nadal jest to coś, co zostało nakarmione, i jest pewnego rodzaju średnią. Stąd bierze się ta charakterystyczna, trochę gładka i plastikowa estetyka.
-
-Dla mnie jako animatora najciekawsze jest to, że błędy sztucznej inteligencji w wideo dzieją się w ruchu, między klatkami. Postać migocze, przedmiot płynnie zamienia się w inny. Takie migotanie z daleka przypomina drgającą linię z animacji rysunkowej. Różnica polega na tym, że za drgającą linią stała czyjaś ręka, a za migotaniem AI nie stoi nikt.
+Ślad maszyny, czyli sztuczna inteligencja. To coś, co jest właściwie sumą wszystkiego. Żeby model był sprawny, dostaje ogromną ilość danych i jest na nich uczony. Wpuszczamy do niego bardzo dużo obrazów, a on je w pewien sposób uśrednia i pod nasze polecenie wypluwa wynik. To uśrednienie nie jest zawsze jednakowe, więc za każdym razem dostajemy inny wynik, ale nadal jest to coś, co zostało nakarmione, i jest pewnego rodzaju średnią.
 
 Błąd jako zasób: artyści świadomie wykorzystują błędy sztucznej inteligencji i stanowią one dla nich pewnego rodzaju estetykę, tak jak w tych niepokojących, liminalnych obrazach, o których mówiłem na początku.
 
