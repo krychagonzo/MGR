@@ -64,15 +64,19 @@ Taśma, skaner i kompresja to już ślady nośnika, a nie czyjejś intencji. Ta�
 
 ## Slajd 9. Ślad maszyny: sztuczna inteligencja
 
-Ślad maszyny, czyli sztuczna inteligencja. To coś, co jest właściwie sumą wszystkiego. Żeby model był sprawny, dostaje ogromną ilość danych i jest na nich uczony. Wpuszczamy do niego bardzo dużo obrazów, a on je w pewien sposób uśrednia i pod nasze polecenie wypluwa wynik. To uśrednienie nie jest zawsze jednakowe, więc za każdym razem dostajemy inny wynik, ale nadal jest to coś, co zostało nakarmione, i jest pewnego rodzaju średnią.
+Ślad maszyny, czyli sztuczna inteligencja. To coś, co jest właściwie sumą wszystkiego. Żeby model był sprawny, dostaje ogromną ilość danych i jest na nich uczony. Wpuszczamy do niego bardzo dużo obrazów, a on je w pewien sposób uśrednia i pod nasze polecenie wypluwa wynik. To uśrednienie nie jest zawsze jednakowe, więc za każdym razem dostajemy inny wynik, ale nadal jest to coś, co zostało nakarmione, i jest pewnego rodzaju średnią. Stąd bierze się ta charakterystyczna, trochę gładka i plastikowa estetyka.
 
-Można też zadać pytanie, czy maszyna się myli, czy robi to specjalnie. Oczywiście nie robi tego specjalnie. Nie rządzi nią ludzki zamiar, nie ma emocji. Z założenia powinna działać idealnie i nie ma zamiaru się pomylić, a jednak się myli. Wynika to właśnie z uśrednienia.
+Dla mnie jako animatora najciekawsze jest to, że błędy sztucznej inteligencji w wideo dzieją się w ruchu, między klatkami. Postać migocze, przedmiot płynnie zamienia się w inny. Takie migotanie z daleka przypomina drgającą linię z animacji rysunkowej. Różnica polega na tym, że za drgającą linią stała czyjaś ręka, a za migotaniem AI nie stoi nikt.
 
 Błąd jako zasób: artyści świadomie wykorzystują błędy sztucznej inteligencji i stanowią one dla nich pewnego rodzaju estetykę, tak jak w tych niepokojących, liminalnych obrazach, o których mówiłem na początku.
 
 ## Slajd 10. Odsłania medium
 
-To, co uznajemy za błąd, jest umowne. Zależy od tego, czy potrafimy go ukryć i czy chcemy go pokazać. Zależy też od tego, czy widząc błąd, w ogóle wiemy, że to błąd. Żeby to wiedzieć, trzeba mieć o tym choćby minimalną wiedzę. Oglądając animację, często nie wiemy, czy coś wynika z koncepcji, czy po prostu się zepsuło.
+To, co uznajemy za błąd, jest umowne, i to z dwóch stron.
+
+Po stronie twórcy zależy od tego, czy potrafi i czy chce błąd ukryć, czy raczej go pokazać.
+
+Po stronie widza zależy od jego wiedzy. Jeśli znamy daną technikę, rozpoznajemy usterkę i wiemy, że coś poszło nie tak. Jeśli jej nie znamy, wliczamy błąd w całą koncepcję i zaczynamy go interpretować. Drgającą linię ktoś, kto nie zna procesu animacji, odbierze po prostu jako styl. A morfing w teledysku z AI widz może odczytać jako obraz snu albo zawodnej pamięci. Ten sam błąd jest więc dla jednego usterką, a dla drugiego znaczeniem.
 
 Sam błąd odsłania medium. Medium z założenia ma być coraz lepsze i niewidoczne, nie mamy zwracać na nie uwagi. Odsłania się w momencie, kiedy błąd wychodzi na pierwszy plan. Wtedy można powiedzieć, że zaglądamy do środka czarnej skrzynki i uchyla się nam rąbek tajemnicy, czyli procesu.
 
